@@ -689,6 +689,7 @@ This README is intended to work as a fast research index:
 <details close>
 <summary>3D Editing, Decomposition & Stylization</summary>
 
+- [Surf-Style: Surface-Based Scene Stylization](https://arxiv.org/abs/2611.34062), Wanrong Hong et al., Arxiv 2026 | [citation](./references/citations.bib#L4190-L4195) | [site]() | [code]() | ▲ citation count: unavailable
 - [RouTex: Multi-Reference 3D Texture Generation by Reprogramming Rotary Position Encoding](https://arxiv.org/abs/2611.06070), Chengyang Li et al., Arxiv 2026 | [citation](./references/citations.bib#L3961-L3966) | [site]() | [code]() | <a href="./references/internal-citations.md#s2-55bd2aae818996443d388eb46e45db9710d8b3da" title="No indexed papers cite this paper yet.">▲</a> citation count: 0
 - [Texture Consolidation of Generated Multi-View Renderings](https://arxiv.org/abs/2610.36098), Hongyi Liu et al., Arxiv 2026 | [citation](./references/citations.bib#L3947-L3952) | [site]() | [code](https://github.com/hliuw/TextureConsolidation) | <a href="./references/internal-citations.md#s2-846c744e2d51e6580f512c34acdd3e4bec2a37bc" title="No indexed papers cite this paper yet.">▲</a> citation count: 0
 
