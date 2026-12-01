@@ -31,6 +31,10 @@ This README is intended to work as a fast research index:
 <details close>
 <summary>X-to-3D</summary>
 
+- [GTR-Mesh: Geometry-Texture-Ready Mesh Reconstruction from Multiview Images](https://arxiv.org/abs/2611.37259), David Berger et al., Arxiv 2026 | [citation](./references/citations.bib#L4197-L4202) | [site]() | [code]() | ▲ citation count: unavailable
+
+- [Geometrically Accurate Feed-Forward Gaussian Splatting for Unbounded Scenes](https://arxiv.org/abs/2611.35287), César Díaz Blanco et al., ECCV 2026 S3DSGR Workshop | [citation](./references/citations.bib#L4218-L4223) | [site]() | [code](https://github.com/blancocd/GAFFGSUS) | ▲ citation count: unavailable
+
 - [FoundSurface: Feedforward Ray-Based 3D Scene Surface Reconstruction from Unposed Images](https://arxiv.org/abs/2611.34128), Shenxing Wei et al., NeurIPS 2026 | [citation](./references/citations.bib#L4169-L4174) | [site]() | [code]() | ▲ citation count: unavailable
 
 - [Zing-1.0: A Playable World System Built on Controllable Rendering](https://arxiv.org/abs/2611.27336), Wenbo Zhang et al., Arxiv 2026 | [citation](./references/citations.bib#L4155-L4160) | [site]() | [code]() | ▲ citation count: unavailable
@@ -917,6 +921,8 @@ This README is intended to work as a fast research index:
 <details close>
 <summary>Avatar Generation and Manupilation</summary>
 
+- [UniFoS: Unifying 3D Foundation Priors with Stereo Geometry for Real-Time Human Gaussian Splatting](https://arxiv.org/abs/2611.37087), Shunyuan Zheng et al., Arxiv 2026 | [citation](./references/citations.bib#L4204-L4209) | [site](https://shunyuanzheng.github.io/UniFoS) | [code]() | ▲ citation count: unavailable
+
 - [LuxAvatar: Real-Time Relightable Head Avatars via Causal Neural Shading of 3D Intrinsic Proxies](https://arxiv.org/abs/2611.34940), Yipengjing Sun et al., Arxiv 2026 | [citation](./references/citations.bib#L4183-L4188) | [site]() | [code]() | ▲ citation count: unavailable
 
 - [ZARA: Zero-shot Animatable and Relightable 3D Avatar reconstruction from a single image](https://arxiv.org/abs/2611.10562), Yixiao Chen et al., Arxiv 2026 | [citation](./references/citations.bib#L3989-L3994) | [site]() | [code]() | <a href="./references/internal-citations.md#s2-8863a8c532fd570d4d076ba2ae3bb9540b6414fc" title="No indexed papers cite this paper yet.">▲</a> citation count: 0
@@ -1133,6 +1139,8 @@ This README is intended to work as a fast research index:
 <a id="world-models"></a>
 <details close>
 <summary>World Models</summary>
+
+- [MaLiang: Painting Playable Game Worlds from Numbers](https://arxiv.org/abs/2611.35782), Zhiyang Deng et al., Arxiv 2026 | [citation](./references/citations.bib#L4211-L4216) | [site](https://yeyinglab.github.io/MaLiang/) | [code](https://github.com/YeyingLab/MaLiang) | ▲ citation count: unavailable
 
 - [WorldDraft: If Code Builds the World, Can Video Models Just Render It?](https://arxiv.org/abs/2611.16217), Zhiyu Hou et al., Arxiv 2026 | [citation](./references/citations.bib#L4010-L4015) | [site](https://haroldchen19.github.io/WorldDraft-site/) | [code](https://github.com/KevinHuge/WorldDraft) | <a href="./references/internal-citations.md#s2-c046912e64fb876c049cc50ad502e7d84d637ac5" title="No indexed papers cite this paper yet.">▲</a> citation count: 0
 
