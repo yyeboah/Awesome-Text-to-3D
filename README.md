@@ -31,6 +31,8 @@ This README is intended to work as a fast research index:
 <details close>
 <summary>X-to-3D</summary>
 
+- [4K4World: Photorealistic Feed-Forward 3D Gaussian Splatting at 4K Resolution](https://arxiv.org/abs/2612.01299), Weiyi Xue et al., NeurIPS 2026 | [citation](./references/citations.bib#L4218-L4223) | [site](https://weiyixue999.github.io/4K4World.github.io/) | [code]() | ▲ citation count: unavailable
+
 - [FoundSurface: Feedforward Ray-Based 3D Scene Surface Reconstruction from Unposed Images](https://arxiv.org/abs/2611.34128), Shenxing Wei et al., NeurIPS 2026 | [citation](./references/citations.bib#L4169-L4174) | [site]() | [code]() | ▲ citation count: unavailable
 
 - [Zing-1.0: A Playable World System Built on Controllable Rendering](https://arxiv.org/abs/2611.27336), Wenbo Zhang et al., Arxiv 2026 | [citation](./references/citations.bib#L4155-L4160) | [site]() | [code]() | ▲ citation count: unavailable
@@ -689,6 +691,8 @@ This README is intended to work as a fast research index:
 <details close>
 <summary>3D Editing, Decomposition & Stylization</summary>
 
+- [Let It Glow: Controllable Emissification of Non-Emissive Textured 3D Assets with Video Diffusion Priors](https://arxiv.org/abs/2611.37798), Zhiyuan Zhang et al., Arxiv 2026 | [citation](./references/citations.bib#L4204-L4209) | [site]() | [code]() | ▲ citation count: unavailable
+
 - [Surf-Style: Surface-Based Scene Stylization](https://arxiv.org/abs/2611.34062), Wanrong Hong et al., Arxiv 2026 | [citation](./references/citations.bib#L4190-L4195) | [site]() | [code]() | ▲ citation count: unavailable
 - [RouTex: Multi-Reference 3D Texture Generation by Reprogramming Rotary Position Encoding](https://arxiv.org/abs/2611.06070), Chengyang Li et al., Arxiv 2026 | [citation](./references/citations.bib#L3961-L3966) | [site]() | [code]() | <a href="./references/internal-citations.md#s2-55bd2aae818996443d388eb46e45db9710d8b3da" title="No indexed papers cite this paper yet.">▲</a> citation count: 0
 - [Texture Consolidation of Generated Multi-View Renderings](https://arxiv.org/abs/2610.36098), Hongyi Liu et al., Arxiv 2026 | [citation](./references/citations.bib#L3947-L3952) | [site]() | [code](https://github.com/hliuw/TextureConsolidation) | <a href="./references/internal-citations.md#s2-846c744e2d51e6580f512c34acdd3e4bec2a37bc" title="No indexed papers cite this paper yet.">▲</a> citation count: 0
@@ -1133,6 +1137,10 @@ This README is intended to work as a fast research index:
 <a id="world-models"></a>
 <details close>
 <summary>World Models</summary>
+
+- [PlayRender: Streaming Neural Rendering for Interactive Worlds](https://arxiv.org/abs/2611.38025), Ruiqi Wang, Arxiv 2026 | [citation](./references/citations.bib#L4197-L4202) | [site]() | [code]() | ▲ citation count: unavailable
+
+- [Ref-Renderer: Beyond Geometric Proxies for Appearance-Aware Video Worlds](https://arxiv.org/abs/2611.41277), Anbang Wang et al., NeurIPS 2026 | [citation](./references/citations.bib#L4211-L4216) | [site](https://aawangas.github.io/ref-renderer/) | [code]() | ▲ citation count: unavailable
 
 - [WorldDraft: If Code Builds the World, Can Video Models Just Render It?](https://arxiv.org/abs/2611.16217), Zhiyu Hou et al., Arxiv 2026 | [citation](./references/citations.bib#L4010-L4015) | [site](https://haroldchen19.github.io/WorldDraft-site/) | [code](https://github.com/KevinHuge/WorldDraft) | <a href="./references/internal-citations.md#s2-c046912e64fb876c049cc50ad502e7d84d637ac5" title="No indexed papers cite this paper yet.">▲</a> citation count: 0
 
