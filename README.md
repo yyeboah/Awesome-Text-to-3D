@@ -31,6 +31,12 @@ This README is intended to work as a fast research index:
 <details close>
 <summary>X-to-3D</summary>
 
+- [VFOM-GS: Volumetric Fourier Opacity Maps for Relightable Gaussian Smoke Reconstruction](https://arxiv.org/abs/2612.03104), Youchen Xie et al., Arxiv 2026 | [citation](./references/citations.bib#L4225-L4230) | [site]() | [code]() | ▲ citation count: unavailable
+
+- [Splatting the Invisible: Geometry and Appearance Scene Completion from Sparse Views](https://arxiv.org/abs/2612.00753), Wesley Khademi and Li Fuxin, NeurIPS 2026 | [citation](./references/citations.bib#L4246-L4251) | [site]() | [code]() | ▲ citation count: unavailable
+
+- [RealRecon: Learning 3D Reconstruction on Real-World Data](https://arxiv.org/abs/2612.06201), Nicolas von Lützow et al., NeurIPS 2026 | [citation](./references/citations.bib#L4260-L4265) | [site]() | [code]() | ▲ citation count: unavailable
+
 - [4K4World: Photorealistic Feed-Forward 3D Gaussian Splatting at 4K Resolution](https://arxiv.org/abs/2612.01299), Weiyi Xue et al., NeurIPS 2026 | [citation](./references/citations.bib#L4218-L4223) | [site](https://weiyixue999.github.io/4K4World.github.io/) | [code]() | ▲ citation count: unavailable
 
 - [FoundSurface: Feedforward Ray-Based 3D Scene Surface Reconstruction from Unposed Images](https://arxiv.org/abs/2611.34128), Shenxing Wei et al., NeurIPS 2026 | [citation](./references/citations.bib#L4169-L4174) | [site]() | [code]() | ▲ citation count: unavailable
@@ -1077,6 +1083,8 @@ This README is intended to work as a fast research index:
 <details close>
 <summary>Dynamic Content Generation</summary>
 
+- [4DAnything: Generalizable Feed-Forward 4D Reconstruction In-The-Wild](https://arxiv.org/abs/2612.02443), Nathalie Claire Chang et al., Arxiv 2026 | [citation](./references/citations.bib#L4239-L4244) | [site]() | [code]() | ▲ citation count: unavailable
+- [GeoDYN: 4D Geometry-Grounded Video Diffusion for Dynamic View Synthesis](https://arxiv.org/abs/2612.03356), Minjun Kang et al., Arxiv 2026 | [citation](./references/citations.bib#L4253-L4258) | [site](https://minjunkang.github.io/GeoDYN/) | [code]() | ▲ citation count: unavailable
 - [A Mesh for Every Moment](https://arxiv.org/abs/2611.34939), Roy Or-El et al., Arxiv 2026 | [citation](./references/citations.bib#L4176-L4181) | [site](https://memo-4d.github.io) | [code]() | ▲ citation count: unavailable
 - [FlashRelight: Portrait Video Relighting with Dynamic Lighting](https://arxiv.org/abs/2611.06355), Jiahui Sheng et al., NeurIPS 2026 | [citation](./references/citations.bib#L3968-L3973) | [site]() | [code](https://github.com/vivoCameraResearch/FlashRelight) | <a href="./references/internal-citations.md#s2-def5b7cd1cdb62fad6d2fec9dfc6d4798f9f8eec" title="No indexed papers cite this paper yet.">▲</a> citation count: 0
 - [DynStream: Online Streaming 4D Gaussian Reconstruction of Dynamic Worlds from Unposed Video](https://arxiv.org/abs/2610.09720), Dingwei Xian et al., Arxiv 2026 | [citation](./references/citations.bib#L3875-L3880) | [site]() | [code]() | <a href="./references/internal-citations.md#s2-32e2f772b681122860a9b86ac1748bff33130f4c" title="No indexed papers cite this paper yet.">▲</a> citation count: 0
@@ -1137,6 +1145,8 @@ This README is intended to work as a fast research index:
 <a id="world-models"></a>
 <details close>
 <summary>World Models</summary>
+
+- [UnboundRun: Real-Time Endless Parkour Worlds with 3D Visibility-Guided Memory](https://arxiv.org/abs/2612.02942), Xiyao Deng et al., Arxiv 2026 | [citation](./references/citations.bib#L4232-L4237) | [site]() | [code]() | ▲ citation count: unavailable
 
 - [PlayRender: Streaming Neural Rendering for Interactive Worlds](https://arxiv.org/abs/2611.38025), Ruiqi Wang, Arxiv 2026 | [citation](./references/citations.bib#L4197-L4202) | [site]() | [code]() | ▲ citation count: unavailable
 
