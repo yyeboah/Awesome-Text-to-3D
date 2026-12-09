@@ -31,6 +31,12 @@ This README is intended to work as a fast research index:
 <details close>
 <summary>X-to-3D</summary>
 
+- [GeoFix: Repairing Sparse-View 3DGS Renders with Multi-View Geometric Diffusion](https://arxiv.org/abs/2612.08438), Tanushree Banerjee et al., NeurIPS 2026 | [citation](./references/citations.bib#L4267-L4272) | [site](https://tanushreebanerjee.github.io/geofix/) | [code]() | ▲ citation count: unavailable
+
+- [VSurf: Feed-forward Visual Surface Learning with Structured Scene States](https://arxiv.org/abs/2612.10398), Zipeng Wang et al., NeurIPS 2026 | [citation](./references/citations.bib#L4274-L4279) | [site](https://v-surf.github.io/) | [code](https://github.com/wzpscott/VSurf) | ▲ citation count: unavailable
+
+- [Scaffold3D: SfM-Conditioned Pointmap Prediction for Multi-View 3D Reconstruction](https://arxiv.org/abs/2611.41905), Frano Rajič et al., NeurIPS 2026 | [citation](./references/citations.bib#L4288-L4293) | [site](https://ethz-vlg.github.io/scaffold3d) | [code](https://github.com/ethz-vlg/scaffold3d) | ▲ citation count: unavailable
+
 - [VFOM-GS: Volumetric Fourier Opacity Maps for Relightable Gaussian Smoke Reconstruction](https://arxiv.org/abs/2612.03104), Youchen Xie et al., Arxiv 2026 | [citation](./references/citations.bib#L4225-L4230) | [site]() | [code]() | ▲ citation count: unavailable
 
 - [Splatting the Invisible: Geometry and Appearance Scene Completion from Sparse Views](https://arxiv.org/abs/2612.00753), Wesley Khademi and Li Fuxin, NeurIPS 2026 | [citation](./references/citations.bib#L4246-L4251) | [site]() | [code]() | ▲ citation count: unavailable
@@ -696,6 +702,8 @@ This README is intended to work as a fast research index:
 <a id="3d-editing-decomposition--stylization"></a>
 <details close>
 <summary>3D Editing, Decomposition & Stylization</summary>
+
+- [IntrinsicGrid: Fast Material-Aware 3D Intrinsic Decomposition and Editing on Sparse Voxel Grids](https://arxiv.org/abs/2612.10270), Zihang Zhang and Fumihiko Ino, NeurIPS 2026 | [citation](./references/citations.bib#L4281-L4286) | [site](https://www.zihangzh.com/igrid) | [code]() | ▲ citation count: unavailable
 
 - [Let It Glow: Controllable Emissification of Non-Emissive Textured 3D Assets with Video Diffusion Priors](https://arxiv.org/abs/2611.37798), Zhiyuan Zhang et al., Arxiv 2026 | [citation](./references/citations.bib#L4204-L4209) | [site]() | [code]() | ▲ citation count: unavailable
 
