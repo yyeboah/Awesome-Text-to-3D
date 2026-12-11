@@ -935,6 +935,8 @@ This README is intended to work as a fast research index:
 <details close>
 <summary>Avatar Generation and Manupilation</summary>
 
+- [PUG: Prior-Guided Anisotropy for Expressive 3D Gaussian Human Avatars](https://arxiv.org/abs/2612.14184), Zhaoxin Shi et al., AAAI 2027 | [citation](./references/citations.bib#L4302-L4307) | [site]() | [code](https://github.com/ZhaoxinShi-beep/PUG) | ▲ citation count: unavailable
+
 - [LuxAvatar: Real-Time Relightable Head Avatars via Causal Neural Shading of 3D Intrinsic Proxies](https://arxiv.org/abs/2611.34940), Yipengjing Sun et al., Arxiv 2026 | [citation](./references/citations.bib#L4183-L4188) | [site]() | [code]() | ▲ citation count: unavailable
 
 - [ZARA: Zero-shot Animatable and Relightable 3D Avatar reconstruction from a single image](https://arxiv.org/abs/2611.10562), Yixiao Chen et al., Arxiv 2026 | [citation](./references/citations.bib#L3989-L3994) | [site]() | [code]() | <a href="./references/internal-citations.md#s2-8863a8c532fd570d4d076ba2ae3bb9540b6414fc" title="No indexed papers cite this paper yet.">▲</a> citation count: 0
@@ -1091,6 +1093,7 @@ This README is intended to work as a fast research index:
 <details close>
 <summary>Dynamic Content Generation</summary>
 
+- [Mono4D: Lifting Single-Image 3D Gaussian Reconstruction to Coherent 4D Scenes from Monocular Videos](https://arxiv.org/abs/2612.14568), Jingrui Ye et al., Arxiv 2026 | [citation](./references/citations.bib#L4295-L4300) | [site]() | [code]() | ▲ citation count: unavailable
 - [4DAnything: Generalizable Feed-Forward 4D Reconstruction In-The-Wild](https://arxiv.org/abs/2612.02443), Nathalie Claire Chang et al., Arxiv 2026 | [citation](./references/citations.bib#L4239-L4244) | [site]() | [code]() | ▲ citation count: unavailable
 - [GeoDYN: 4D Geometry-Grounded Video Diffusion for Dynamic View Synthesis](https://arxiv.org/abs/2612.03356), Minjun Kang et al., Arxiv 2026 | [citation](./references/citations.bib#L4253-L4258) | [site](https://minjunkang.github.io/GeoDYN/) | [code]() | ▲ citation count: unavailable
 - [A Mesh for Every Moment](https://arxiv.org/abs/2611.34939), Roy Or-El et al., Arxiv 2026 | [citation](./references/citations.bib#L4176-L4181) | [site](https://memo-4d.github.io) | [code]() | ▲ citation count: unavailable
