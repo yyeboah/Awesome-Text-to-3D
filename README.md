@@ -31,6 +31,10 @@ This README is intended to work as a fast research index:
 <details close>
 <summary>X-to-3D</summary>
 
+- [NeuSOGA2.5D: Multi-View Neuro-Symbolic Implicit Geometric Abstraction](https://arxiv.org/abs/2612.16721), Qingde Li et al., Arxiv 2026 | [citation](./references/citations.bib#L4295-L4300) | [site]() | [code]() | ▲ citation count: unavailable
+
+- [Grog3D: 3D Grounded Generation of Complete Scenes from Sparse Views](https://arxiv.org/abs/2612.16782), Chinmay Talegaonkar et al., Arxiv 2026 | [citation](./references/citations.bib#L4302-L4307) | [site](https://chinmay0301.github.io/grog3d) | [code](https://github.com/facebookresearch/grog3d) | ▲ citation count: unavailable
+
 - [GeoFix: Repairing Sparse-View 3DGS Renders with Multi-View Geometric Diffusion](https://arxiv.org/abs/2612.08438), Tanushree Banerjee et al., NeurIPS 2026 | [citation](./references/citations.bib#L4267-L4272) | [site](https://tanushreebanerjee.github.io/geofix/) | [code]() | ▲ citation count: unavailable
 
 - [VSurf: Feed-forward Visual Surface Learning with Structured Scene States](https://arxiv.org/abs/2612.10398), Zipeng Wang et al., NeurIPS 2026 | [citation](./references/citations.bib#L4274-L4279) | [site](https://v-surf.github.io/) | [code](https://github.com/wzpscott/VSurf) | ▲ citation count: unavailable
@@ -1153,6 +1157,8 @@ This README is intended to work as a fast research index:
 <a id="world-models"></a>
 <details close>
 <summary>World Models</summary>
+
+- [WorldWithin: Native 3D Scene Generation in World Space with Video Diffusion Priors](https://arxiv.org/abs/2612.16406), Zeyi Zheng et al., Arxiv 2026 | [citation](./references/citations.bib#L4309-L4314) | [site]() | [code]() | ▲ citation count: unavailable
 
 - [UnboundRun: Real-Time Endless Parkour Worlds with 3D Visibility-Guided Memory](https://arxiv.org/abs/2612.02942), Xiyao Deng et al., Arxiv 2026 | [citation](./references/citations.bib#L4232-L4237) | [site]() | [code]() | ▲ citation count: unavailable
 
