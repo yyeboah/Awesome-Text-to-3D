@@ -32,6 +32,13 @@ This README is intended to work as a fast research index:
 <summary>X-to-3D</summary>
 
 - [NeuSOGA2.5D: Multi-View Neuro-Symbolic Implicit Geometric Abstraction](https://arxiv.org/abs/2612.16721), Qingde Li et al., Arxiv 2026 | [citation](./references/citations.bib#L4295-L4300) | [site]() | [code]() | ▲ citation count: unavailable
+- [Enabling VGGT for Pose-Free Sparse-View 3D Gaussian Splatting](https://arxiv.org/abs/2612.17828), Mahmoud Chick Zaouali et al., Arxiv 2026 | [citation](./references/citations.bib#L4274-L4279) | [site]() | [code]() | ▲ citation count: unavailable
+
+- [Faithful Observation-Grounded 3D Mesh Generation via Latent Forcing](https://arxiv.org/abs/2612.18731), Jonghoon Lee et al., Arxiv 2026 | [citation](./references/citations.bib#L4288-L4293) | [site]() | [code]() | ▲ citation count: unavailable
+
+- [Geometry-Aware Representation Denoising for Multi-view Image Restoration and 3D Reconstruction](https://arxiv.org/abs/2605.26230), Jin Hyeon Kim et al., NeurIPS 2026 | [citation](./references/citations.bib#L4267-L4272) | [site]() | [code](https://github.com/cvlab-kaist/GARD) | ▲ citation count: unavailable
+
+- [4K4World: Photorealistic Feed-Forward 3D Gaussian Splatting at 4K Resolution](https://arxiv.org/abs/2612.01299), Weiyi Xue et al., NeurIPS 2026 | [citation](./references/citations.bib#L4246-L4251) | [site](https://weiyixue999.github.io/4K4World.github.io/) | [code]() | ▲ citation count: unavailable
 
 - [Grog3D: 3D Grounded Generation of Complete Scenes from Sparse Views](https://arxiv.org/abs/2612.16782), Chinmay Talegaonkar et al., Arxiv 2026 | [citation](./references/citations.bib#L4302-L4307) | [site](https://chinmay0301.github.io/grog3d) | [code](https://github.com/facebookresearch/grog3d) | ▲ citation count: unavailable
 
@@ -48,6 +55,9 @@ This README is intended to work as a fast research index:
 - [RealRecon: Learning 3D Reconstruction on Real-World Data](https://arxiv.org/abs/2612.06201), Nicolas von Lützow et al., NeurIPS 2026 | [citation](./references/citations.bib#L4260-L4265) | [site]() | [code]() | ▲ citation count: unavailable
 
 - [4K4World: Photorealistic Feed-Forward 3D Gaussian Splatting at 4K Resolution](https://arxiv.org/abs/2612.01299), Weiyi Xue et al., NeurIPS 2026 | [citation](./references/citations.bib#L4218-L4223) | [site](https://weiyixue999.github.io/4K4World.github.io/) | [code]() | ▲ citation count: unavailable
+- [GTR-Mesh: Geometry-Texture-Ready Mesh Reconstruction from Multiview Images](https://arxiv.org/abs/2611.37259), David Berger et al., Arxiv 2026 | [citation](./references/citations.bib#L4197-L4202) | [site]() | [code]() | ▲ citation count: unavailable
+
+- [Geometrically Accurate Feed-Forward Gaussian Splatting for Unbounded Scenes](https://arxiv.org/abs/2611.35287), César Díaz Blanco et al., ECCV 2026 S3DSGR Workshop | [citation](./references/citations.bib#L4218-L4223) | [site]() | [code](https://github.com/blancocd/GAFFGSUS) | ▲ citation count: unavailable
 
 - [FoundSurface: Feedforward Ray-Based 3D Scene Surface Reconstruction from Unposed Images](https://arxiv.org/abs/2611.34128), Shenxing Wei et al., NeurIPS 2026 | [citation](./references/citations.bib#L4169-L4174) | [site]() | [code]() | ▲ citation count: unavailable
 
@@ -939,6 +949,9 @@ This README is intended to work as a fast research index:
 <details close>
 <summary>Avatar Generation and Manupilation</summary>
 
+- [UniFoS: Unifying 3D Foundation Priors with Stereo Geometry for Real-Time Human Gaussian Splatting](https://arxiv.org/abs/2611.37087), Shunyuan Zheng et al., Arxiv 2026 | [citation](./references/citations.bib#L4204-L4209) | [site](https://shunyuanzheng.github.io/UniFoS) | [code]() | ▲ citation count: unavailable
+- [PUG: Prior-Guided Anisotropy for Expressive 3D Gaussian Human Avatars](https://arxiv.org/abs/2612.14184), Zhaoxin Shi et al., AAAI 2027 | [citation](./references/citations.bib#L4302-L4307) | [site]() | [code](https://github.com/ZhaoxinShi-beep/PUG) | ▲ citation count: unavailable
+
 - [LuxAvatar: Real-Time Relightable Head Avatars via Causal Neural Shading of 3D Intrinsic Proxies](https://arxiv.org/abs/2611.34940), Yipengjing Sun et al., Arxiv 2026 | [citation](./references/citations.bib#L4183-L4188) | [site]() | [code]() | ▲ citation count: unavailable
 
 - [ZARA: Zero-shot Animatable and Relightable 3D Avatar reconstruction from a single image](https://arxiv.org/abs/2611.10562), Yixiao Chen et al., Arxiv 2026 | [citation](./references/citations.bib#L3989-L3994) | [site]() | [code]() | <a href="./references/internal-citations.md#s2-8863a8c532fd570d4d076ba2ae3bb9540b6414fc" title="No indexed papers cite this paper yet.">▲</a> citation count: 0
@@ -1095,8 +1108,12 @@ This README is intended to work as a fast research index:
 <details close>
 <summary>Dynamic Content Generation</summary>
 
+- [Mono4D: Lifting Single-Image 3D Gaussian Reconstruction to Coherent 4D Scenes from Monocular Videos](https://arxiv.org/abs/2612.14568), Jingrui Ye et al., Arxiv 2026 | [citation](./references/citations.bib#L4295-L4300) | [site]() | [code]() | ▲ citation count: unavailable
 - [4DAnything: Generalizable Feed-Forward 4D Reconstruction In-The-Wild](https://arxiv.org/abs/2612.02443), Nathalie Claire Chang et al., Arxiv 2026 | [citation](./references/citations.bib#L4239-L4244) | [site]() | [code]() | ▲ citation count: unavailable
 - [GeoDYN: 4D Geometry-Grounded Video Diffusion for Dynamic View Synthesis](https://arxiv.org/abs/2612.03356), Minjun Kang et al., Arxiv 2026 | [citation](./references/citations.bib#L4253-L4258) | [site](https://minjunkang.github.io/GeoDYN/) | [code]() | ▲ citation count: unavailable
+- [Mosaic4D: Ray-Anchored 4D Mesh Generation](https://arxiv.org/abs/2612.18685), Robin Borth and Matthias Nießner, Arxiv 2026 | [citation](./references/citations.bib#L4281-L4286) | [site](https://robinborth.com/mosaic4d/) | [code](https://github.com/robinborth/Mosaic4D) | ▲ citation count: unavailable
+- [GAMMA: A Feed-Forward 4D Gaussian Reconstruction Model for Novel View Synthesis of Monocular Videos](https://arxiv.org/abs/2612.04905), Weiqi Zhang et al., NeurIPS 2026 | [citation](./references/citations.bib#L4253-L4258) | [site](https://weiqi-zhang.github.io/GAMMA/) | [code]() | ▲ citation count: unavailable
+- [Ani4D: Animatable 4D Mesh Reconstruction from Monocular Video](https://arxiv.org/abs/2612.06393), Angel Y. He et al., NeurIPS 2026 | [citation](./references/citations.bib#L4260-L4265) | [site](https://7angel4.github.io/ani-4d/) | [code]() | ▲ citation count: unavailable
 - [A Mesh for Every Moment](https://arxiv.org/abs/2611.34939), Roy Or-El et al., Arxiv 2026 | [citation](./references/citations.bib#L4176-L4181) | [site](https://memo-4d.github.io) | [code]() | ▲ citation count: unavailable
 - [FlashRelight: Portrait Video Relighting with Dynamic Lighting](https://arxiv.org/abs/2611.06355), Jiahui Sheng et al., NeurIPS 2026 | [citation](./references/citations.bib#L3968-L3973) | [site]() | [code](https://github.com/vivoCameraResearch/FlashRelight) | <a href="./references/internal-citations.md#s2-def5b7cd1cdb62fad6d2fec9dfc6d4798f9f8eec" title="No indexed papers cite this paper yet.">▲</a> citation count: 0
 - [DynStream: Online Streaming 4D Gaussian Reconstruction of Dynamic Worlds from Unposed Video](https://arxiv.org/abs/2610.09720), Dingwei Xian et al., Arxiv 2026 | [citation](./references/citations.bib#L3875-L3880) | [site]() | [code]() | <a href="./references/internal-citations.md#s2-32e2f772b681122860a9b86ac1748bff33130f4c" title="No indexed papers cite this paper yet.">▲</a> citation count: 0
@@ -1165,6 +1182,7 @@ This README is intended to work as a fast research index:
 - [PlayRender: Streaming Neural Rendering for Interactive Worlds](https://arxiv.org/abs/2611.38025), Ruiqi Wang, Arxiv 2026 | [citation](./references/citations.bib#L4197-L4202) | [site]() | [code]() | ▲ citation count: unavailable
 
 - [Ref-Renderer: Beyond Geometric Proxies for Appearance-Aware Video Worlds](https://arxiv.org/abs/2611.41277), Anbang Wang et al., NeurIPS 2026 | [citation](./references/citations.bib#L4211-L4216) | [site](https://aawangas.github.io/ref-renderer/) | [code]() | ▲ citation count: unavailable
+- [MaLiang: Painting Playable Game Worlds from Numbers](https://arxiv.org/abs/2611.35782), Zhiyang Deng et al., Arxiv 2026 | [citation](./references/citations.bib#L4211-L4216) | [site](https://yeyinglab.github.io/MaLiang/) | [code](https://github.com/YeyingLab/MaLiang) | ▲ citation count: unavailable
 
 - [WorldDraft: If Code Builds the World, Can Video Models Just Render It?](https://arxiv.org/abs/2611.16217), Zhiyu Hou et al., Arxiv 2026 | [citation](./references/citations.bib#L4010-L4015) | [site](https://haroldchen19.github.io/WorldDraft-site/) | [code](https://github.com/KevinHuge/WorldDraft) | <a href="./references/internal-citations.md#s2-c046912e64fb876c049cc50ad502e7d84d637ac5" title="No indexed papers cite this paper yet.">▲</a> citation count: 0
 
