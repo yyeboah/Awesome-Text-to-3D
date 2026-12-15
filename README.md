@@ -31,6 +31,10 @@ This README is intended to work as a fast research index:
 <details close>
 <summary>X-to-3D</summary>
 
+- [Enabling VGGT for Pose-Free Sparse-View 3D Gaussian Splatting](https://arxiv.org/abs/2612.17828), Mahmoud Chick Zaouali et al., Arxiv 2026 | [citation](./references/citations.bib#L4274-L4279) | [site]() | [code]() | ▲ citation count: unavailable
+
+- [Faithful Observation-Grounded 3D Mesh Generation via Latent Forcing](https://arxiv.org/abs/2612.18731), Jonghoon Lee et al., Arxiv 2026 | [citation](./references/citations.bib#L4288-L4293) | [site]() | [code]() | ▲ citation count: unavailable
+
 - [Geometry-Aware Representation Denoising for Multi-view Image Restoration and 3D Reconstruction](https://arxiv.org/abs/2605.26230), Jin Hyeon Kim et al., NeurIPS 2026 | [citation](./references/citations.bib#L4267-L4272) | [site]() | [code](https://github.com/cvlab-kaist/GARD) | ▲ citation count: unavailable
 
 - [4K4World: Photorealistic Feed-Forward 3D Gaussian Splatting at 4K Resolution](https://arxiv.org/abs/2612.01299), Weiyi Xue et al., NeurIPS 2026 | [citation](./references/citations.bib#L4246-L4251) | [site](https://weiyixue999.github.io/4K4World.github.io/) | [code]() | ▲ citation count: unavailable
@@ -1085,6 +1089,7 @@ This README is intended to work as a fast research index:
 <details close>
 <summary>Dynamic Content Generation</summary>
 
+- [Mosaic4D: Ray-Anchored 4D Mesh Generation](https://arxiv.org/abs/2612.18685), Robin Borth and Matthias Nießner, Arxiv 2026 | [citation](./references/citations.bib#L4281-L4286) | [site](https://robinborth.com/mosaic4d/) | [code](https://github.com/robinborth/Mosaic4D) | ▲ citation count: unavailable
 - [GAMMA: A Feed-Forward 4D Gaussian Reconstruction Model for Novel View Synthesis of Monocular Videos](https://arxiv.org/abs/2612.04905), Weiqi Zhang et al., NeurIPS 2026 | [citation](./references/citations.bib#L4253-L4258) | [site](https://weiqi-zhang.github.io/GAMMA/) | [code]() | ▲ citation count: unavailable
 - [Ani4D: Animatable 4D Mesh Reconstruction from Monocular Video](https://arxiv.org/abs/2612.06393), Angel Y. He et al., NeurIPS 2026 | [citation](./references/citations.bib#L4260-L4265) | [site](https://7angel4.github.io/ani-4d/) | [code]() | ▲ citation count: unavailable
 - [A Mesh for Every Moment](https://arxiv.org/abs/2611.34939), Roy Or-El et al., Arxiv 2026 | [citation](./references/citations.bib#L4176-L4181) | [site](https://memo-4d.github.io) | [code]() | ▲ citation count: unavailable
