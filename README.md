@@ -31,6 +31,14 @@ This README is intended to work as a fast research index:
 <details close>
 <summary>X-to-3D</summary>
 
+- [PNFSurf: Gaussian Surface Reconstruction Guided by Projective Normal Fields](https://arxiv.org/abs/2612.24706), Jianan Zou et al., Arxiv 2026 | [citation](./references/citations.bib#L4419-L4424) | [site](https://elezou.github.io/PNFSurf/) | [code]() | ▲ citation count: unavailable
+
+- [Invers3R: Streaming Scene-scale Inverse Rendering](https://arxiv.org/abs/2612.23760), Jinnyeong Kim et al., Arxiv 2026 | [citation](./references/citations.bib#L4426-L4431) | [site]() | [code]() | ▲ citation count: unavailable
+
+- [PivotSplat: Geometrically Accurate Feed-Forward Gaussian Splatting from Dense Views](https://arxiv.org/abs/2612.23577), Yibin Zhao et al., Arxiv 2026 | [citation](./references/citations.bib#L4433-L4438) | [site]() | [code]() | ▲ citation count: unavailable
+
+- [Coloring Plato's Cave: Generative Single-View 3D Reconstruction from RGB and Two-Bounce LiDAR](https://arxiv.org/abs/2612.20292), Eli Underwood et al., Arxiv 2026 | [citation](./references/citations.bib#L4391-L4396) | [site]() | [code]() | ▲ citation count: unavailable
+
 - [NeuSOGA2.5D: Multi-View Neuro-Symbolic Implicit Geometric Abstraction](https://arxiv.org/abs/2612.16721), Qingde Li et al., Arxiv 2026 | [citation](./references/citations.bib#L4295-L4300) | [site]() | [code]() | ▲ citation count: unavailable
 - [Enabling VGGT for Pose-Free Sparse-View 3D Gaussian Splatting](https://arxiv.org/abs/2612.17828), Mahmoud Chick Zaouali et al., Arxiv 2026 | [citation](./references/citations.bib#L4274-L4279) | [site]() | [code]() | ▲ citation count: unavailable
 
@@ -949,6 +957,10 @@ This README is intended to work as a fast research index:
 <details close>
 <summary>Avatar Generation and Manupilation</summary>
 
+- [High-Speed Human Reconstruction with Events and Frames](https://arxiv.org/abs/2612.20969), Samuel Francis Wallace et al., Arxiv 2026 | [citation](./references/citations.bib#L4398-L4403) | [site]() | [code](https://github.com/uzh-rpg/EHR) | ▲ citation count: unavailable
+
+- [Free360Head: Continuous-View Full-Head Generation via 3D-Aware Guidance](https://arxiv.org/abs/2612.19307), Weichao Liu et al., Arxiv 2026 | [citation](./references/citations.bib#L4412-L4417) | [site]() | [code]() | ▲ citation count: unavailable
+
 - [UniFoS: Unifying 3D Foundation Priors with Stereo Geometry for Real-Time Human Gaussian Splatting](https://arxiv.org/abs/2611.37087), Shunyuan Zheng et al., Arxiv 2026 | [citation](./references/citations.bib#L4204-L4209) | [site](https://shunyuanzheng.github.io/UniFoS) | [code]() | ▲ citation count: unavailable
 - [PUG: Prior-Guided Anisotropy for Expressive 3D Gaussian Human Avatars](https://arxiv.org/abs/2612.14184), Zhaoxin Shi et al., AAAI 2027 | [citation](./references/citations.bib#L4302-L4307) | [site]() | [code](https://github.com/ZhaoxinShi-beep/PUG) | ▲ citation count: unavailable
 
@@ -1174,6 +1186,8 @@ This README is intended to work as a fast research index:
 <a id="world-models"></a>
 <details close>
 <summary>World Models</summary>
+
+- [UniDriveDreamer2: Geometry-Guided Dual-Stream Diffusion for Joint Driving Video and LiDAR Generation](https://arxiv.org/abs/2612.20349), Ziang Cui et al., Arxiv 2026 | [citation](./references/citations.bib#L4405-L4410) | [site]() | [code]() | ▲ citation count: unavailable
 
 - [WorldWithin: Native 3D Scene Generation in World Space with Video Diffusion Priors](https://arxiv.org/abs/2612.16406), Zeyi Zheng et al., Arxiv 2026 | [citation](./references/citations.bib#L4309-L4314) | [site]() | [code]() | ▲ citation count: unavailable
 
