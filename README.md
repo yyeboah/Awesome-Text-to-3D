@@ -31,6 +31,8 @@ This README is intended to work as a fast research index:
 <details close>
 <summary>X-to-3D</summary>
 
+- [Coloring Plato's Cave: Generative Single-View 3D Reconstruction from RGB and Two-Bounce LiDAR](https://arxiv.org/abs/2612.20292), Eli Underwood et al., Arxiv 2026 | [citation](./references/citations.bib#L4295-L4300) | [site]() | [code]() | ▲ citation count: unavailable
+
 - [Enabling VGGT for Pose-Free Sparse-View 3D Gaussian Splatting](https://arxiv.org/abs/2612.17828), Mahmoud Chick Zaouali et al., Arxiv 2026 | [citation](./references/citations.bib#L4274-L4279) | [site]() | [code]() | ▲ citation count: unavailable
 
 - [Faithful Observation-Grounded 3D Mesh Generation via Latent Forcing](https://arxiv.org/abs/2612.18731), Jonghoon Lee et al., Arxiv 2026 | [citation](./references/citations.bib#L4288-L4293) | [site]() | [code]() | ▲ citation count: unavailable
@@ -931,6 +933,10 @@ This README is intended to work as a fast research index:
 <details close>
 <summary>Avatar Generation and Manupilation</summary>
 
+- [High-Speed Human Reconstruction with Events and Frames](https://arxiv.org/abs/2612.20969), Samuel Francis Wallace et al., Arxiv 2026 | [citation](./references/citations.bib#L4302-L4307) | [site]() | [code](https://github.com/uzh-rpg/EHR) | ▲ citation count: unavailable
+
+- [Free360Head: Continuous-View Full-Head Generation via 3D-Aware Guidance](https://arxiv.org/abs/2612.19307), Weichao Liu et al., Arxiv 2026 | [citation](./references/citations.bib#L4316-L4321) | [site]() | [code]() | ▲ citation count: unavailable
+
 - [UniFoS: Unifying 3D Foundation Priors with Stereo Geometry for Real-Time Human Gaussian Splatting](https://arxiv.org/abs/2611.37087), Shunyuan Zheng et al., Arxiv 2026 | [citation](./references/citations.bib#L4204-L4209) | [site](https://shunyuanzheng.github.io/UniFoS) | [code]() | ▲ citation count: unavailable
 
 - [LuxAvatar: Real-Time Relightable Head Avatars via Causal Neural Shading of 3D Intrinsic Proxies](https://arxiv.org/abs/2611.34940), Yipengjing Sun et al., Arxiv 2026 | [citation](./references/citations.bib#L4183-L4188) | [site]() | [code]() | ▲ citation count: unavailable
@@ -1152,6 +1158,8 @@ This README is intended to work as a fast research index:
 <a id="world-models"></a>
 <details close>
 <summary>World Models</summary>
+
+- [UniDriveDreamer2: Geometry-Guided Dual-Stream Diffusion for Joint Driving Video and LiDAR Generation](https://arxiv.org/abs/2612.20349), Ziang Cui et al., Arxiv 2026 | [citation](./references/citations.bib#L4309-L4314) | [site]() | [code]() | ▲ citation count: unavailable
 
 - [PlayRender: Streaming Neural Rendering for Interactive Worlds](https://arxiv.org/abs/2611.38025), Ruiqi Wang, Arxiv 2026 | [citation](./references/citations.bib#L4225-L4230) | [site]() | [code]() | ▲ citation count: unavailable
 
