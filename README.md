@@ -31,6 +31,12 @@ This README is intended to work as a fast research index:
 <details close>
 <summary>X-to-3D</summary>
 
+- [PNFSurf: Gaussian Surface Reconstruction Guided by Projective Normal Fields](https://arxiv.org/abs/2612.24706), Jianan Zou et al., Arxiv 2026 | [citation](./references/citations.bib#L4323-L4328) | [site](https://elezou.github.io/PNFSurf/) | [code]() | ▲ citation count: unavailable
+
+- [Invers3R: Streaming Scene-scale Inverse Rendering](https://arxiv.org/abs/2612.23760), Jinnyeong Kim et al., Arxiv 2026 | [citation](./references/citations.bib#L4330-L4335) | [site]() | [code]() | ▲ citation count: unavailable
+
+- [PivotSplat: Geometrically Accurate Feed-Forward Gaussian Splatting from Dense Views](https://arxiv.org/abs/2612.23577), Yibin Zhao et al., Arxiv 2026 | [citation](./references/citations.bib#L4337-L4342) | [site]() | [code]() | ▲ citation count: unavailable
+
 - [Coloring Plato's Cave: Generative Single-View 3D Reconstruction from RGB and Two-Bounce LiDAR](https://arxiv.org/abs/2612.20292), Eli Underwood et al., Arxiv 2026 | [citation](./references/citations.bib#L4295-L4300) | [site]() | [code]() | ▲ citation count: unavailable
 
 - [Enabling VGGT for Pose-Free Sparse-View 3D Gaussian Splatting](https://arxiv.org/abs/2612.17828), Mahmoud Chick Zaouali et al., Arxiv 2026 | [citation](./references/citations.bib#L4274-L4279) | [site]() | [code]() | ▲ citation count: unavailable
