@@ -725,6 +725,8 @@ This README is intended to work as a fast research index:
 <details close>
 <summary>3D Editing, Decomposition & Stylization</summary>
 
+- [View-Consistent 3D Material Editing with Physically Based Inverse Rendering](https://arxiv.org/abs/2612.25265), Wen Cao et al., Arxiv 2026 | [citation](./references/citations.bib#L4454-L4459) | [site]() | [code]() | ▲ citation count: unavailable
+
 - [IntrinsicGrid: Fast Material-Aware 3D Intrinsic Decomposition and Editing on Sparse Voxel Grids](https://arxiv.org/abs/2612.10270), Zihang Zhang and Fumihiko Ino, NeurIPS 2026 | [citation](./references/citations.bib#L4281-L4286) | [site](https://www.zihangzh.com/igrid) | [code]() | ▲ citation count: unavailable
 
 - [Let It Glow: Controllable Emissification of Non-Emissive Textured 3D Assets with Video Diffusion Priors](https://arxiv.org/abs/2611.37798), Zhiyuan Zhang et al., Arxiv 2026 | [citation](./references/citations.bib#L4204-L4209) | [site]() | [code]() | ▲ citation count: unavailable
@@ -957,6 +959,8 @@ This README is intended to work as a fast research index:
 <details close>
 <summary>Avatar Generation and Manupilation</summary>
 
+- [RASplat: Reliability-Aware Gaussian Splatting for Generalizable Human Novel View Synthesis](https://arxiv.org/abs/2612.26485), Tao Wang et al., AAAI 2027 | [citation](./references/citations.bib#L4440-L4445) | [site]() | [code](https://github.com/polarisgithu/rasplat) | ▲ citation count: unavailable
+
 - [High-Speed Human Reconstruction with Events and Frames](https://arxiv.org/abs/2612.20969), Samuel Francis Wallace et al., Arxiv 2026 | [citation](./references/citations.bib#L4398-L4403) | [site]() | [code](https://github.com/uzh-rpg/EHR) | ▲ citation count: unavailable
 
 - [Free360Head: Continuous-View Full-Head Generation via 3D-Aware Guidance](https://arxiv.org/abs/2612.19307), Weichao Liu et al., Arxiv 2026 | [citation](./references/citations.bib#L4412-L4417) | [site]() | [code]() | ▲ citation count: unavailable
@@ -1186,6 +1190,8 @@ This README is intended to work as a fast research index:
 <a id="world-models"></a>
 <details close>
 <summary>World Models</summary>
+
+- [PanoWorld 2.0: Closing the Loop for Whole-House Reconstruction and Generation](https://arxiv.org/abs/2612.26339), Jinrang Jia et al., Arxiv 2026 | [citation](./references/citations.bib#L4447-L4452) | [site]() | [code]() | ▲ citation count: unavailable
 
 - [UniDriveDreamer2: Geometry-Guided Dual-Stream Diffusion for Joint Driving Video and LiDAR Generation](https://arxiv.org/abs/2612.20349), Ziang Cui et al., Arxiv 2026 | [citation](./references/citations.bib#L4405-L4410) | [site]() | [code]() | ▲ citation count: unavailable
 
