@@ -1,19 +1,404 @@
 {
   "source": "Semantic Scholar Academic Graph API",
   "sourceUrl": "https://api.semanticscholar.org/api-docs/graphs",
-  "generatedAt": "2026-11-20T13:50:48.824Z",
+  "generatedAt": "2026-12-19T16:43:42.513Z",
   "definition": "Distinct resolved papers in this README whose Semantic Scholar reference lists include the target paper.",
-  "resolvedRows": 573,
-  "citationBackedRows": 574,
-  "distinctResolvedWorks": 568,
+  "resolvedRows": 636,
+  "citationBackedRows": 637,
+  "distinctResolvedWorks": 630,
   "entries": [
     {
-      "title": "Direct3D-V3: Latent-Free Diffusion Transformers in the Native Voxel Domain",
+      "title": "PNFSurf: Gaussian Surface Reconstruction Guided by Projective Normal Fields",
       "section": "X-to-3D",
-      "identifier": "ARXIV:2611.26511",
-      "semanticScholarPaperId": "c8bae9ca8cbaecba2a9c1dc8fd08c9bf87fa8315",
-      "semanticScholarTitle": "Direct3D-V3: Latent-Free Diffusion Transformers in the Native Voxel Domain",
+      "identifier": "ARXIV:2612.24706",
+      "semanticScholarPaperId": "874fc16052217eb10b68c55884e395da320e6a1e",
+      "semanticScholarTitle": "PNFSurf: Gaussian Surface Reconstruction Guided by Projective Normal Fields",
+      "publicationDate": "2026-12-15",
+      "internalCitationCount": 0,
+      "citedBy": [],
+      "citedByIds": []
+    },
+    {
+      "title": "Invers3R: Streaming Scene-scale Inverse Rendering",
+      "section": "X-to-3D",
+      "identifier": "ARXIV:2612.23760",
+      "semanticScholarPaperId": "76b3f46337a65f77feeebc2f9ac2a734c787eda7",
+      "semanticScholarTitle": "Invers3R: Streaming Scene-scale Inverse Rendering",
+      "publicationDate": "2026-12-15",
+      "internalCitationCount": 0,
+      "citedBy": [],
+      "citedByIds": []
+    },
+    {
+      "title": "PivotSplat: Geometrically Accurate Feed-Forward Gaussian Splatting from Dense Views",
+      "section": "X-to-3D",
+      "identifier": "ARXIV:2612.23577",
+      "semanticScholarPaperId": "90969efd40c80d95bd0d053c2da863ce81da9006",
+      "semanticScholarTitle": "PivotSplat: Geometrically Accurate Feed-Forward Gaussian Splatting from Dense Views",
+      "publicationDate": "2026-12-15",
+      "internalCitationCount": 0,
+      "citedBy": [],
+      "citedByIds": []
+    },
+    {
+      "title": "Coloring Plato's Cave: Generative Single-View 3D Reconstruction from RGB and Two-Bounce LiDAR",
+      "section": "X-to-3D",
+      "identifier": "ARXIV:2612.20292",
+      "semanticScholarPaperId": "9b78b7446452c99915cd9a21650a2f8d04b50bcf",
+      "semanticScholarTitle": "Coloring Plato's Cave: Generative Single-View 3D Reconstruction from RGB and Two-Bounce LiDAR",
+      "publicationDate": "2026-12-12",
+      "internalCitationCount": 0,
+      "citedBy": [],
+      "citedByIds": []
+    },
+    {
+      "title": "NeuSOGA2.5D: Multi-View Neuro-Symbolic Implicit Geometric Abstraction",
+      "section": "X-to-3D",
+      "identifier": "ARXIV:2612.16721",
+      "semanticScholarPaperId": "ff35ceb18ba1d68395773513c5fbe3e2fa12e2f5",
+      "semanticScholarTitle": "NeuSOGA2.5D: Multi-View Neuro-Symbolic Implicit Geometric Abstraction",
+      "publicationDate": "2026-12-10",
+      "internalCitationCount": 0,
+      "citedBy": [],
+      "citedByIds": []
+    },
+    {
+      "title": "Enabling VGGT for Pose-Free Sparse-View 3D Gaussian Splatting",
+      "section": "X-to-3D",
+      "identifier": "ARXIV:2612.17828",
+      "semanticScholarPaperId": "f314062e98cc6a9988754d11d3fef20f53940106",
+      "semanticScholarTitle": "Enabling VGGT for Pose-Free Sparse-View 3D Gaussian Splatting",
+      "publicationDate": "2026-12-11",
+      "internalCitationCount": 0,
+      "citedBy": [],
+      "citedByIds": []
+    },
+    {
+      "title": "Faithful Observation-Grounded 3D Mesh Generation via Latent Forcing",
+      "section": "X-to-3D",
+      "identifier": "ARXIV:2612.18731",
+      "semanticScholarPaperId": "76a0f6ac89fced18aefd62acf1790d93e2c61abb",
+      "semanticScholarTitle": "Faithful Observation-Grounded 3D Mesh Generation via Latent Forcing",
+      "publicationDate": "2026-12-11",
+      "internalCitationCount": 0,
+      "citedBy": [],
+      "citedByIds": []
+    },
+    {
+      "title": "Geometry-Aware Representation Denoising for Multi-view Image Restoration and 3D Reconstruction",
+      "section": "X-to-3D",
+      "identifier": "ARXIV:2605.26230",
+      "semanticScholarPaperId": "6db1a534a96e836856df7b7b4bafce8e5e45c873",
+      "semanticScholarTitle": "Geometry-Aware Representation Denoising for Robust Multi-view 3D Reconstruction",
+      "publicationDate": "2026-05-25",
+      "internalCitationCount": 0,
+      "citedBy": [],
+      "citedByIds": []
+    },
+    {
+      "title": "4K4World: Photorealistic Feed-Forward 3D Gaussian Splatting at 4K Resolution",
+      "section": "X-to-3D",
+      "identifier": "ARXIV:2612.01299",
+      "semanticScholarPaperId": "39805f9019e9bf74bf716b3781429ce244944326",
+      "semanticScholarTitle": "4K4World: Photorealistic Feed-Forward 3D Gaussian Splatting at 4K Resolution",
+      "publicationDate": "2026-12-01",
+      "internalCitationCount": 0,
+      "citedBy": [],
+      "citedByIds": []
+    },
+    {
+      "title": "Grog3D: 3D Grounded Generation of Complete Scenes from Sparse Views",
+      "section": "X-to-3D",
+      "identifier": "ARXIV:2612.16782",
+      "semanticScholarPaperId": "d7643b20b4889c3b7011f1c620fc3fad3e566fa6",
+      "semanticScholarTitle": "Grog3D: 3D Grounded Generation of Complete Scenes from Sparse Views",
+      "publicationDate": "2026-12-10",
+      "internalCitationCount": 0,
+      "citedBy": [],
+      "citedByIds": []
+    },
+    {
+      "title": "GeoFix: Repairing Sparse-View 3DGS Renders with Multi-View Geometric Diffusion",
+      "section": "X-to-3D",
+      "identifier": "ARXIV:2612.08438",
+      "semanticScholarPaperId": "f7d91d6088a427d0b8b56f1788829cbb90c2b55c",
+      "semanticScholarTitle": "GeoFix: Repairing Sparse-View 3DGS Renders with Multi-View Geometric Diffusion",
+      "publicationDate": "2026-12-05",
+      "internalCitationCount": 0,
+      "citedBy": [],
+      "citedByIds": []
+    },
+    {
+      "title": "VSurf: Feed-forward Visual Surface Learning with Structured Scene States",
+      "section": "X-to-3D",
+      "identifier": "ARXIV:2612.10398",
+      "semanticScholarPaperId": "a217c520bf5efbc2c84c8ae69c08dbd5b13562bd",
+      "semanticScholarTitle": "VSurf: Feed-forward Visual Surface Learning with Structured Scene States",
+      "publicationDate": "2026-12-07",
+      "internalCitationCount": 0,
+      "citedBy": [],
+      "citedByIds": []
+    },
+    {
+      "title": "Scaffold3D: SfM-Conditioned Pointmap Prediction for Multi-View 3D Reconstruction",
+      "section": "X-to-3D",
+      "identifier": "ARXIV:2611.41905",
+      "semanticScholarPaperId": "eabb0e3dea7c3e3309d0ce82125f0b2918436ee5",
+      "semanticScholarTitle": "Scaffold3D: SfM-Conditioned Pointmap Prediction for Multi-View 3D Reconstruction",
+      "publicationDate": "2026-11-30",
+      "internalCitationCount": 0,
+      "citedBy": [],
+      "citedByIds": []
+    },
+    {
+      "title": "VFOM-GS: Volumetric Fourier Opacity Maps for Relightable Gaussian Smoke Reconstruction",
+      "section": "X-to-3D",
+      "identifier": "ARXIV:2612.03104",
+      "semanticScholarPaperId": "e671d1dc3eebc51aeb26dc033c9f4cb213b9a419",
+      "semanticScholarTitle": "VFOM-GS: Volumetric Fourier Opacity Maps for Relightable Gaussian Smoke Reconstruction",
+      "publicationDate": "2026-12-02",
+      "internalCitationCount": 0,
+      "citedBy": [],
+      "citedByIds": []
+    },
+    {
+      "title": "Splatting the Invisible: Geometry and Appearance Scene Completion from Sparse Views",
+      "section": "X-to-3D",
+      "identifier": "ARXIV:2612.00753",
+      "semanticScholarPaperId": "96f29a55a6fcaf4c0f1863f04835b1be991d390b",
+      "semanticScholarTitle": "Splatting the Invisible: Geometry and Appearance Scene Completion from Sparse Views",
+      "publicationDate": "2026-12-01",
+      "internalCitationCount": 0,
+      "citedBy": [],
+      "citedByIds": []
+    },
+    {
+      "title": "RealRecon: Learning 3D Reconstruction on Real-World Data",
+      "section": "X-to-3D",
+      "identifier": "ARXIV:2612.06201",
+      "semanticScholarPaperId": "400ba96dfdb6fcb1a16560ec556151f6ca98edb9",
+      "semanticScholarTitle": "RealRecon: Learning 3D Reconstruction on Real-World Data",
+      "publicationDate": "2026-12-03",
+      "internalCitationCount": 0,
+      "citedBy": [],
+      "citedByIds": []
+    },
+    {
+      "title": "4K4World: Photorealistic Feed-Forward 3D Gaussian Splatting at 4K Resolution",
+      "section": "X-to-3D",
+      "identifier": "ARXIV:2612.01299",
+      "semanticScholarPaperId": "39805f9019e9bf74bf716b3781429ce244944326",
+      "semanticScholarTitle": "4K4World: Photorealistic Feed-Forward 3D Gaussian Splatting at 4K Resolution",
+      "publicationDate": "2026-12-01",
+      "internalCitationCount": 0,
+      "citedBy": [],
+      "citedByIds": []
+    },
+    {
+      "title": "GTR-Mesh: Geometry-Texture-Ready Mesh Reconstruction from Multiview Images",
+      "section": "X-to-3D",
+      "identifier": "ARXIV:2611.37259",
+      "semanticScholarPaperId": "5a1b49e05e9fdb54c4b6e91a2fb63b81333566ee",
+      "semanticScholarTitle": "GTR-Mesh: Geometry-Texture-Ready Mesh Reconstruction from Multiview Images",
+      "publicationDate": "2026-11-27",
+      "internalCitationCount": 0,
+      "citedBy": [],
+      "citedByIds": []
+    },
+    {
+      "title": "Geometrically Accurate Feed-Forward Gaussian Splatting for Unbounded Scenes",
+      "section": "X-to-3D",
+      "identifier": "ARXIV:2611.35287",
+      "semanticScholarPaperId": "67ba4e7c36e7a73e3d1d2348f59554f52da60061",
+      "semanticScholarTitle": "Geometrically Accurate Feed-Forward Gaussian Splatting for Unbounded Scenes",
+      "publicationDate": "2026-11-25",
+      "internalCitationCount": 0,
+      "citedBy": [],
+      "citedByIds": []
+    },
+    {
+      "title": "FoundSurface: Feedforward Ray-Based 3D Scene Surface Reconstruction from Unposed Images",
+      "section": "X-to-3D",
+      "identifier": "ARXIV:2611.34128",
+      "semanticScholarPaperId": "8f6a378ce862e5dda23760c6d131e59d8926c349",
+      "semanticScholarTitle": "FoundSurface: Feedforward Ray-Based 3D Scene Surface Reconstruction from Unposed Images",
+      "publicationDate": "2026-11-25",
+      "internalCitationCount": 0,
+      "citedBy": [],
+      "citedByIds": []
+    },
+    {
+      "title": "Zing-1.0: A Playable World System Built on Controllable Rendering",
+      "section": "X-to-3D",
+      "identifier": "ARXIV:2611.27336",
+      "semanticScholarPaperId": "21c31cdc826c5dff699765699466904277053b23",
+      "semanticScholarTitle": "Zing-1.0: A Playable World System Built on Controllable Rendering",
+      "publicationDate": "2026-11-20",
+      "internalCitationCount": 0,
+      "citedBy": [],
+      "citedByIds": []
+    },
+    {
+      "title": "TSIR: Ray-Traced Triangle Splats for Inverse Rendering",
+      "section": "X-to-3D",
+      "identifier": "ARXIV:2611.27030",
+      "semanticScholarPaperId": "a62306aea8df51a88e3f5cf702ddb5cd508dae27",
+      "semanticScholarTitle": "TSIR: Ray-Traced Triangle Splats for Inverse Rendering",
+      "publicationDate": "2026-11-20",
+      "internalCitationCount": 0,
+      "citedBy": [],
+      "citedByIds": []
+    },
+    {
+      "title": "UltraTex: Aligning Physical Knowledge for High-Fidelity PBR Texture Generation",
+      "section": "X-to-3D",
+      "identifier": "ARXIV:2611.24941",
+      "semanticScholarPaperId": "2b3901e98e5be8e157b7fe19edd9ddc3a90fe12e",
+      "semanticScholarTitle": "UltraTex: Aligning Physical Knowledge for High-Fidelity PBR Texture Generation",
       "publicationDate": "2026-11-09",
+      "internalCitationCount": 0,
+      "citedBy": [],
+      "citedByIds": []
+    },
+    {
+      "title": "Ultimate3D: Teaching Multimodal LLMs 3D Camera-Object Relations by Large-Scale Visual Instruction Data",
+      "section": "X-to-3D",
+      "identifier": "ARXIV:2611.24795",
+      "semanticScholarPaperId": "b5bc8dab561ee4cb6e4ea51b6a609b814ed753ba",
+      "semanticScholarTitle": "Ultimate3D: teaching multimodal LLMs 3D camera-object relations by large-scale visual instruction data",
+      "publicationDate": "2026-11-18",
+      "internalCitationCount": 0,
+      "citedBy": [],
+      "citedByIds": []
+    },
+    {
+      "title": "Multi-Band Galaxy Novel-View Synthesis with Radiative Gaussian Fields",
+      "section": "X-to-3D",
+      "identifier": "ARXIV:2611.24723",
+      "semanticScholarPaperId": "a4e3b22b50dd9ad00a6165649d293aa1d607be54",
+      "semanticScholarTitle": "Multi-Band Galaxy Novel-View Synthesis with Radiative Gaussian Fields",
+      "publicationDate": "2026-11-18",
+      "internalCitationCount": 0,
+      "citedBy": [],
+      "citedByIds": []
+    },
+    {
+      "title": "Beyond Appearance: Evidence-Guided Programmatic 3D Scene Reconstruction with Agentic Lighting Reasoning",
+      "section": "X-to-3D",
+      "identifier": "ARXIV:2611.24565",
+      "semanticScholarPaperId": "b45dda818d57c91c8fbaa234ed95918872fae94c",
+      "semanticScholarTitle": "Beyond Appearance: Evidence-Guided Programmatic 3D Scene Reconstruction with Agentic Lighting Reasoning",
+      "publicationDate": "2026-11-18",
+      "internalCitationCount": 0,
+      "citedBy": [],
+      "citedByIds": []
+    },
+    {
+      "title": "RAPID: Reconstruction Accelerated by Polarization-Informed Depth for 2D Gaussian Splatting",
+      "section": "X-to-3D",
+      "identifier": "ARXIV:2611.24404",
+      "semanticScholarPaperId": "a7a04ccb844c41ba23444743c2315aa8c0ce9de8",
+      "semanticScholarTitle": "RAPID: Reconstruction Accelerated by Polarization-Informed Depth for 2D Gaussian Splatting",
+      "publicationDate": "2026-11-18",
+      "internalCitationCount": 0,
+      "citedBy": [],
+      "citedByIds": []
+    },
+    {
+      "title": "One Shot, Any View: High-Fidelity Video Reshooting with Geometry Guidance and Visual References",
+      "section": "X-to-3D",
+      "identifier": "ARXIV:2611.24253",
+      "semanticScholarPaperId": "f392e47403b3274ab0bd550ac1b3a745a5196972",
+      "semanticScholarTitle": "One Shot, Any View: High-Fidelity Video Reshooting with Geometry Guidance and Visual References",
+      "publicationDate": "2026-11-18",
+      "internalCitationCount": 0,
+      "citedBy": [],
+      "citedByIds": []
+    },
+    {
+      "title": "Freeforward4d: Annotation-free feed-forward 4d reconstruction of driving scenes",
+      "section": "X-to-3D",
+      "identifier": "ARXIV:2611.24007",
+      "semanticScholarPaperId": "63866116b46e748a1252e6848f1e524335f6a90f",
+      "semanticScholarTitle": "Freeforward4d: Annotation-free feed-forward 4d reconstruction of driving scenes",
+      "publicationDate": "2026-11-18",
+      "internalCitationCount": 0,
+      "citedBy": [],
+      "citedByIds": []
+    },
+    {
+      "title": "WaveView: The Novel View Is in the Noise",
+      "section": "X-to-3D",
+      "identifier": "ARXIV:2611.23994",
+      "semanticScholarPaperId": "c530c641473b0d8245358a8fea71739982774192",
+      "semanticScholarTitle": "WaveView: The Novel View Is in the Noise",
+      "publicationDate": "2026-11-18",
+      "internalCitationCount": 0,
+      "citedBy": [],
+      "citedByIds": []
+    },
+    {
+      "title": "TRoPE: Topology-aware Relative Positional Encoding for 4D Generation",
+      "section": "X-to-3D",
+      "identifier": "ARXIV:2611.23933",
+      "semanticScholarPaperId": "086eef13d7c5c7257bdd4583b0ef835d9aff291b",
+      "semanticScholarTitle": "TRoPE: Topology-aware Relative Positional Encoding for 4D Generation",
+      "publicationDate": "2026-11-18",
+      "internalCitationCount": 0,
+      "citedBy": [],
+      "citedByIds": []
+    },
+    {
+      "title": "ReflectScene: MLLM-Guided Closed-Loop Diffusion for 3D Indoor Scene Generation",
+      "section": "X-to-3D",
+      "identifier": "ARXIV:2611.23845",
+      "semanticScholarPaperId": "fd88885e3a0c5d97453f73bef7844b2caad407a2",
+      "semanticScholarTitle": "ReflectScene:MLLM-Guided Closed-Loop Diffusion for 3D Indoor Scene Generation",
+      "publicationDate": "2026-11-18",
+      "internalCitationCount": 0,
+      "citedBy": [],
+      "citedByIds": []
+    },
+    {
+      "title": "GTA: Generative Tower of Agents for Scalable Holonic Scene Generation",
+      "section": "X-to-3D",
+      "identifier": "ARXIV:2611.23727",
+      "semanticScholarPaperId": "61db105a6c6b09e07b3a9ae001757c756d5d0ca7",
+      "semanticScholarTitle": "GTA: Generative Tower of Agents for Scalable Holonic Scene Generation",
+      "publicationDate": "2026-11-18",
+      "internalCitationCount": 0,
+      "citedBy": [],
+      "citedByIds": []
+    },
+    {
+      "title": "NIRJALA: Draining the Sea out of Gaussian Splatting with Three-Path Optics and Reversible Physics",
+      "section": "X-to-3D",
+      "identifier": "ARXIV:2611.23450",
+      "semanticScholarPaperId": "4becd4d15d6175db44300b7d85ea7fcd3c258664",
+      "semanticScholarTitle": "NIRJALA: Draining the Sea out of Gaussian Splatting with Three-Path Optics and Reversible Physics",
+      "publicationDate": "2026-11-17",
+      "internalCitationCount": 0,
+      "citedBy": [],
+      "citedByIds": []
+    },
+    {
+      "title": "Autoregressive View Model",
+      "section": "X-to-3D",
+      "identifier": "ARXIV:2611.23417",
+      "semanticScholarPaperId": "d63823f2afce025934011e59d7895863d2614aad",
+      "semanticScholarTitle": "Autoregressive View Model",
+      "publicationDate": "2026-11-17",
+      "internalCitationCount": 0,
+      "citedBy": [],
+      "citedByIds": []
+    },
+    {
+      "title": "OCLDA-GS: Object-Centric Local Deformation-Aware Gaussian Streaming",
+      "section": "X-to-3D",
+      "identifier": "ARXIV:2611.23416",
+      "semanticScholarPaperId": "dfacbdf94beacdc3125b7cd87c61a4cc9dff9a68",
+      "semanticScholarTitle": "OCLDA-GS: Object-Centric Local Deformation-Aware Gaussian Streaming",
+      "publicationDate": "2026-11-17",
       "internalCitationCount": 0,
       "citedBy": [],
       "citedByIds": []
@@ -47,6 +432,17 @@
       "semanticScholarPaperId": "3f80fd5a44fd7bea9314088ee082606bffecff97",
       "semanticScholarTitle": "MatrixSplat: Matrix-Parallel and Feature-Scalable 3D Gaussian Splatting Rendering on GPUs",
       "publicationDate": "2026-11-11",
+      "internalCitationCount": 0,
+      "citedBy": [],
+      "citedByIds": []
+    },
+    {
+      "title": "Direct3D-V3: Latent-Free Diffusion Transformers in the Native Voxel Domain",
+      "section": "X-to-3D",
+      "identifier": "ARXIV:2611.26511",
+      "semanticScholarPaperId": "c8bae9ca8cbaecba2a9c1dc8fd08c9bf87fa8315",
+      "semanticScholarTitle": "Direct3D-V3: Latent-Free Diffusion Transformers in the Native Voxel Domain",
+      "publicationDate": "2026-11-09",
       "internalCitationCount": 0,
       "citedBy": [],
       "citedByIds": []
@@ -135,9 +531,13 @@
       "semanticScholarPaperId": "b068f56f94c74340160a15caa9e0d2f0c72ffb79",
       "semanticScholarTitle": "GenIA: Generative Reconstruction with Test-Time Input Alignment",
       "publicationDate": "2026-10-08",
-      "internalCitationCount": 0,
-      "citedBy": [],
-      "citedByIds": []
+      "internalCitationCount": 1,
+      "citedBy": [
+        "4DAnything: Generalizable Feed-Forward 4D Reconstruction In-The-Wild"
+      ],
+      "citedByIds": [
+        "0110fb0a8ddcbd35b6ac1ad00d9bb48afd559252"
+      ]
     },
     {
       "title": "NeRFifyMesh: Optimizing Neural Radiance Fields from Textured Meshes for Robotics Scene Building",
@@ -168,9 +568,13 @@
       "semanticScholarPaperId": "63958b8b74bb6e1cc40e07634a74c12011b32715",
       "semanticScholarTitle": "T3lescope: Arbitrary-Resolution High-Fidelity Generative Surface Reconstruction from Images",
       "publicationDate": "2026-10-02",
-      "internalCitationCount": 0,
-      "citedBy": [],
-      "citedByIds": []
+      "internalCitationCount": 1,
+      "citedBy": [
+        "RealRecon: Learning 3D Reconstruction on Real-World Data"
+      ],
+      "citedByIds": [
+        "400ba96dfdb6fcb1a16560ec556151f6ca98edb9"
+      ]
     },
     {
       "title": "Feedforward Novel View Synthesis for Heterogeneous Cameras",
@@ -524,9 +928,13 @@
       "semanticScholarPaperId": "eb33fe4db171c33a96cea4cf77bda7cff769a0c4",
       "semanticScholarTitle": "ExMesh++: From Multi-View Images to Relightable UV-PBR Mesh Assets via Topology-Adaptive Reconstruction and Decomposition",
       "publicationDate": "2026-08-25",
-      "internalCitationCount": 0,
-      "citedBy": [],
-      "citedByIds": []
+      "internalCitationCount": 1,
+      "citedBy": [
+        "TSIR: Ray-Traced Triangle Splats for Inverse Rendering"
+      ],
+      "citedByIds": [
+        "a62306aea8df51a88e3f5cf702ddb5cd508dae27"
+      ]
     },
     {
       "title": "FixAnything: 3D-Consistent Rendering Refinement via Video Generative Priors",
@@ -535,9 +943,15 @@
       "semanticScholarPaperId": "f25a8c4b795c7194916098baebf28eec5f1d591a",
       "semanticScholarTitle": "FixAnything: 3D-Consistent Rendering Refinement via Video Generative Priors",
       "publicationDate": "2026-08-24",
-      "internalCitationCount": 0,
-      "citedBy": [],
-      "citedByIds": []
+      "internalCitationCount": 2,
+      "citedBy": [
+        "Autoregressive View Model",
+        "GeoFix: Repairing Sparse-View 3DGS Renders with Multi-View Geometric Diffusion"
+      ],
+      "citedByIds": [
+        "d63823f2afce025934011e59d7895863d2614aad",
+        "f7d91d6088a427d0b8b56f1788829cbb90c2b55c"
+      ]
     },
     {
       "title": "TopoSurfel: Closing the Loop between Gaussian Surfels and Meshes for Surface Reconstruction",
@@ -671,9 +1085,13 @@
       "semanticScholarPaperId": "1fc11ee46cd6c241b376dcb9b6dd32457c27f2dc",
       "semanticScholarTitle": "Immediate 3D Gaussian Splat Reconstruction of Unordered Input with Global Consistency",
       "publicationDate": "2026-07-16",
-      "internalCitationCount": 0,
-      "citedBy": [],
-      "citedByIds": []
+      "internalCitationCount": 1,
+      "citedBy": [
+        "NeuSOGA2.5D: Multi-View Neuro-Symbolic Implicit Geometric Abstraction"
+      ],
+      "citedByIds": [
+        "ff35ceb18ba1d68395773513c5fbe3e2fa12e2f5"
+      ]
     },
     {
       "title": "MAGiSt3R: Multi-Agent Feed-forward 3D Reconstruction from Monocular RGB Videos",
@@ -842,11 +1260,13 @@
       "semanticScholarPaperId": "db1f54c08c8a1eb13eabf36eec69f40f38077e3c",
       "semanticScholarTitle": "Thinking in Blender: Staged Executable Inverse Graphics with Vision-Language Models",
       "publicationDate": "2026-06-01",
-      "internalCitationCount": 1,
+      "internalCitationCount": 2,
       "citedBy": [
+        "Beyond Appearance: Evidence-Guided Programmatic 3D Scene Reconstruction with Agentic Lighting Reasoning",
         "LEGO-Anything: Coding Agents for 3D Scene Reconstruction"
       ],
       "citedByIds": [
+        "b45dda818d57c91c8fbaa234ed95918872fae94c",
         "d9cb4f0e06417e50be3b192f38d70aacb8379ee3"
       ]
     },
@@ -857,12 +1277,14 @@
       "semanticScholarPaperId": "e2507bac701d3bdfa4c9655b1d54f1d7f4b2b9e5",
       "semanticScholarTitle": "VolFill: Single-View Amodal 3D Scene Reconstruction with Volumetric Flow Matching",
       "publicationDate": "2026-05-29",
-      "internalCitationCount": 1,
+      "internalCitationCount": 2,
       "citedBy": [
+        "Grog3D: 3D Grounded Generation of Complete Scenes from Sparse Views",
         "TriFold: Folding irregular 3D Gaussians into structured latents for 3D Scene Generation"
       ],
       "citedByIds": [
-        "35cfbe9b51e5ee4f13406f46d8c4893006da08b8"
+        "35cfbe9b51e5ee4f13406f46d8c4893006da08b8",
+        "d7643b20b4889c3b7011f1c620fc3fad3e566fa6"
       ]
     },
     {
@@ -900,12 +1322,18 @@
       "semanticScholarPaperId": "957304867a36e15ec6181d67e37a7b40058bd5a4",
       "semanticScholarTitle": "GenRecon: Bridging Generative Priors for Multi-View 3D Scene Reconstruction",
       "publicationDate": "2026-05-22",
-      "internalCitationCount": 1,
+      "internalCitationCount": 4,
       "citedBy": [
+        "Enabling VGGT for Pose-Free Sparse-View 3D Gaussian Splatting",
+        "Grog3D: 3D Grounded Generation of Complete Scenes from Sparse Views",
+        "Mosaic4D: Ray-Anchored 4D Mesh Generation",
         "WorldSculpt: Generating Compositional Worlds from Grounded Videos"
       ],
       "citedByIds": [
-        "961408fc53c3b1af2739e67f77256ecd2ae57b1b"
+        "54432e68bbdaa55062af4834ed85c756defec1b4",
+        "961408fc53c3b1af2739e67f77256ecd2ae57b1b",
+        "d7643b20b4889c3b7011f1c620fc3fad3e566fa6",
+        "f314062e98cc6a9988754d11d3fef20f53940106"
       ]
     },
     {
@@ -937,8 +1365,9 @@
       "semanticScholarPaperId": "3b90487328e1763863446086ec0e20cfa961e952",
       "semanticScholarTitle": "Articraft: An Agentic System for Scalable Articulated 3D Asset Generation",
       "publicationDate": "2026-05-14",
-      "internalCitationCount": 4,
+      "internalCitationCount": 5,
       "citedBy": [
+        "Ani4D: Animatable 4D Mesh Reconstruction from Monocular Video",
         "LEGO-Anything: Coding Agents for 3D Scene Reconstruction",
         "NeoWorld-Pro: Programming Interactive Scenes from Monocular Images for Embodied Simulation",
         "UnfoldArt: Zero-Shot Recovery of Full Articulated 3D Objects from Text or Image",
@@ -946,6 +1375,7 @@
       ],
       "citedByIds": [
         "128d893ce9c71599742ceb950656cc232b1b928e",
+        "92806260e5f556ff2d07bba9bc239072730e9f40",
         "96cfd37ec098eb68a1f978de16e45b82ff13589f",
         "d9cb4f0e06417e50be3b192f38d70aacb8379ee3",
         "e99e284aae4efd05302a99e94aa11be1074615b9"
@@ -969,16 +1399,18 @@
       "semanticScholarPaperId": "1f50fb9fffe17d660c8eaceb5f0fac8fd8bc071d",
       "semanticScholarTitle": "MV-SAM3D: Adaptive Multi-View Fusion for Layout-Aware 3D Generation",
       "publicationDate": "2026-03-12",
-      "internalCitationCount": 3,
+      "internalCitationCount": 4,
       "citedBy": [
         "GenIA: Generative Reconstruction with Test-Time Input Alignment",
         "GenRecon: Bridging Generative Priors for Multi-View 3D Scene Reconstruction",
+        "Grog3D: 3D Grounded Generation of Complete Scenes from Sparse Views",
         "ReconPlusGen: Injecting Reconstruction Prior into Multi-view 3D Generation through Noise Inversion and Modulation"
       ],
       "citedByIds": [
         "59cdaccfa70dd663c4a57291c4d502bea31745ed",
         "957304867a36e15ec6181d67e37a7b40058bd5a4",
-        "b068f56f94c74340160a15caa9e0d2f0c72ffb79"
+        "b068f56f94c74340160a15caa9e0d2f0c72ffb79",
+        "d7643b20b4889c3b7011f1c620fc3fad3e566fa6"
       ]
     },
     {
@@ -999,9 +1431,13 @@
       "semanticScholarPaperId": "31e0c05a785c7c41a53a0f922e11151577246a57",
       "semanticScholarTitle": "SceneReVis: A Self-Reflective Vision-Grounded Framework for 3D Indoor Scene Synthesis via Multi-turn RL",
       "publicationDate": "2026-02-10",
-      "internalCitationCount": 0,
-      "citedBy": [],
-      "citedByIds": []
+      "internalCitationCount": 1,
+      "citedBy": [
+        "ReflectScene:MLLM-Guided Closed-Loop Diffusion for 3D Indoor Scene Generation"
+      ],
+      "citedByIds": [
+        "fd88885e3a0c5d97453f73bef7844b2caad407a2"
+      ]
     },
     {
       "title": "RoamScene3D: Immersive Text-to-3D Scene Generation via Adaptive Object-aware Roaming",
@@ -1047,9 +1483,10 @@
       "semanticScholarPaperId": "b83f69213504e1e56c4ddcd2c1393a1c168f26a7",
       "semanticScholarTitle": "Vision-as-Inverse-Graphics Agent via Interleaved Multimodal Reasoning",
       "publicationDate": "2026-01-16",
-      "internalCitationCount": 7,
+      "internalCitationCount": 8,
       "citedBy": [
         "4DSynth: Controllable Procedural World Synthesis for Dynamic Embodied Simulation",
+        "Beyond Appearance: Evidence-Guided Programmatic 3D Scene Reconstruction with Agentic Lighting Reasoning",
         "LEGO-Anything: Coding Agents for 3D Scene Reconstruction",
         "NeoWorld-Pro: Programming Interactive Scenes from Monocular Images for Embodied Simulation",
         "REST3D: Reconstructing Physically Stable 3D Scenes from a Single Image",
@@ -1062,6 +1499,7 @@
         "7b76fde443bec229c84e2e1dba47daeddd36d18e",
         "8a897f463dc951bf35baf62681d9bdc9e3e9f416",
         "96cfd37ec098eb68a1f978de16e45b82ff13589f",
+        "b45dda818d57c91c8fbaa234ed95918872fae94c",
         "c046912e64fb876c049cc50ad502e7d84d637ac5",
         "d9cb4f0e06417e50be3b192f38d70aacb8379ee3",
         "db1f54c08c8a1eb13eabf36eec69f40f38077e3c"
@@ -1089,28 +1527,34 @@
       "semanticScholarPaperId": "ecd0d6c7e8093bd69655edc511e408216d52c7fb",
       "semanticScholarTitle": "Native and Compact Structured Latents for 3D Generation",
       "publicationDate": "2025-12-16",
-      "internalCitationCount": 33,
+      "internalCitationCount": 41,
       "citedBy": [
         "3DMorph: Single-Image-Guided Local 3D Shape Editing and Morphing",
+        "4DAnything: Generalizable Feed-Forward 4D Reconstruction In-The-Wild",
         "ABot-Earth 0.5: Generative 3D Earth Model",
+        "Ani4D: Animatable 4D Mesh Reconstruction from Monocular Video",
         "CityLift: Compositional 3D Urban Generation from a Single Image",
         "Coarse3D: Controllable and Faithful Sparse Structure Generation for Image-to-3D",
         "DiffGI: Differentiable Geometry Images for High-Fidelity Thin-Shell 3D Generation",
         "Direct3D-V3: Latent-Free Diffusion Transformers in the Native Voxel Domain",
         "Easy-3Dfy: Object-Level Geometric Composition for Single-Image 3D Scene Construction",
         "Extracting Neural Materials from Multi-view Images",
+        "GTA: Generative Tower of Agents for Scalable Holonic Scene Generation",
         "GenIA: Generative Reconstruction with Test-Time Input Alignment",
         "GenRecon: Bridging Generative Priors for Multi-View 3D Scene Reconstruction",
+        "Grog3D: 3D Grounded Generation of Complete Scenes from Sparse Views",
         "Home3D 1.0: A High-Fidelity Image-to-3D Asset Generation System for Interior Design",
         "Ink3D: Sculpting 3D Assets with Extremely Complex Textures via Video Generative Models",
         "Instant NuRec: Feed-Forward 3D Gaussian Reconstruction for Driving Scene Simulation",
         "Luce: Relightable Gaussians for 3D Asset Generation",
         "Meshy T2: Fast Native Mesh Generation with Flow Matching",
         "Mira-Scene: Pixel-Aligned Layouts for Generative 3D Scene Reconstruction",
+        "Mosaic4D: Ray-Anchored 4D Mesh Generation",
         "PhysX-Omni: Unified Simulation-Ready Physical 3D Generation for Rigid, Deformable, and Articulated Objects",
         "Physically Based Rendering in the Latent Space",
         "PixGS: Pixel-Space Diffusion for Direct 3D Gaussian Splat Generation",
         "ROAR-3D: Routing Arbitrary Views for High-Fidelity 3D Generation",
+        "RealRecon: Learning 3D Reconstruction on Real-World Data",
         "RouTex: Multi-reference 3D Texture Generation by Reprogramming Rotary Position Encoding",
         "SceneReGen: Generative Reconstruction of 3D Scenes from a Single Image",
         "T3lescope: Arbitrary-Resolution High-Fidelity Generative Surface Reconstruction from Images",
@@ -1118,8 +1562,10 @@
         "TexSpot: 3D Texture Enhancement with Spatially-uniform Point Latent Representation",
         "TriFold: Folding irregular 3D Gaussians into structured latents for 3D Scene Generation",
         "UltraShape 1.0: High-Fidelity 3D Shape Generation via Scalable Geometric Refinement",
+        "UltraTex: Aligning Physical Knowledge for High-Fidelity PBR Texture Generation",
         "UnfoldArt: Zero-Shot Recovery of Full Articulated 3D Objects from Text or Image",
         "UniPhysGen: Unified Physical Grounding for Simulation-Ready 3D Assets",
+        "VSurf: Feed-forward Visual Surface Learning with Structured Scene States",
         "VolFill: Single-View Amodal 3D Scene Reconstruction with Volumetric Flow Matching",
         "World Tracing: Generative Pixel-Aligned Geometry Beyond the Visible",
         "WorldSculpt: Generating Compositional Worlds from Grounded Videos",
@@ -1127,31 +1573,39 @@
       ],
       "citedByIds": [
         "00b1e35d905f3cff0f6dad1fccc0c6429bf2eb9c",
+        "0110fb0a8ddcbd35b6ac1ad00d9bb48afd559252",
         "102b995312f5e5d67c744f3ebc68738288778dec",
         "10f4a53b1cc33c3fe237fbc473b54962c64ba5b4",
         "17c34bb60d305191f197d14c7f50621288083418",
         "25bd8267e37f3e9e55274eb9c26b10926c36fdcb",
+        "2b3901e98e5be8e157b7fe19edd9ddc3a90fe12e",
         "35cfbe9b51e5ee4f13406f46d8c4893006da08b8",
+        "400ba96dfdb6fcb1a16560ec556151f6ca98edb9",
         "43a693802168e12d0a828bf57c9da1108208a6c9",
         "48c77b4cdd7567544cfd03832494d920abbe082c",
+        "54432e68bbdaa55062af4834ed85c756defec1b4",
         "553fd3891aaa51991b277a175aeff3e363508aab",
         "55bd2aae818996443d388eb46e45db9710d8b3da",
         "55c5666d18adb604c7fe110ab54dcf3f8b7386b5",
+        "61db105a6c6b09e07b3a9ae001757c756d5d0ca7",
         "63958b8b74bb6e1cc40e07634a74c12011b32715",
         "78dcc7b4d647dd0f59f5cba64aefbc76c9c84e1e",
         "798d058dc271d01270ae71d3d4b018ecdfd5b1e6",
         "79d6966008a261f23c854b2d321aa151ae44df4b",
         "80780d926f979b0beafd41f6cc22b082ffc04cd0",
         "8b1229673fd46aed8b8400ce8843897bd4fcfefb",
+        "92806260e5f556ff2d07bba9bc239072730e9f40",
         "957304867a36e15ec6181d67e37a7b40058bd5a4",
         "961408fc53c3b1af2739e67f77256ecd2ae57b1b",
         "9d68d7bd366f202e14e5f979e8ed79caf5445c5b",
         "9e16d2d1c7aff42f31ee0dadb6887465607bb2d0",
+        "a217c520bf5efbc2c84c8ae69c08dbd5b13562bd",
         "af13859b699d9c57fe469e111b176019d5ac9eff",
         "b068f56f94c74340160a15caa9e0d2f0c72ffb79",
         "c8bae9ca8cbaecba2a9c1dc8fd08c9bf87fa8315",
         "d0af86dc95fd74f22076449f9343035cf21ca263",
         "d6fd9910db4d81f240c0f227e1d3f93de4c6e94d",
+        "d7643b20b4889c3b7011f1c620fc3fad3e566fa6",
         "db9fe76a3f03d4d29c919d23e046b7450dd70199",
         "dc16b64e4055570dbd8c32dc2da8f1c4a2dc5fb6",
         "e2507bac701d3bdfa4c9655b1d54f1d7f4b2b9e5",
@@ -1211,23 +1665,28 @@
       "semanticScholarPaperId": "ef19e75521087bda065b33ed78c3b358285ce18e",
       "semanticScholarTitle": "SAM 3D: 3Dfy Anything in Images",
       "publicationDate": "2025-11-20",
-      "internalCitationCount": 20,
+      "internalCitationCount": 25,
       "citedBy": [
+        "4DAnything: Generalizable Feed-Forward 4D Reconstruction In-The-Wild",
         "4DSynth: Controllable Procedural World Synthesis for Dynamic Embodied Simulation",
         "Coarse3D: Controllable and Faithful Sparse Structure Generation for Image-to-3D",
         "Cross-Platform Benchmark of Neural 3D Reconstruction for Autonomous Laboratory Robots",
         "DogWeave: High-Fidelity 3D Canine Reconstruction from a Single Image via Normal Fusion and Conditional Inpainting",
         "Easy-3Dfy: Object-Level Geometric Composition for Single-Image 3D Scene Construction",
         "FIRE3D: Feed-forward Interactive 3D Scene Reconstruction Within A Minute",
+        "Faithful Observation-Grounded 3D Mesh Generation via Latent Forcing",
         "GenIA: Generative Reconstruction with Test-Time Input Alignment",
+        "Grog3D: 3D Grounded Generation of Complete Scenes from Sparse Views",
         "MV-SAM3D: Adaptive Multi-View Fusion for Layout-Aware 3D Generation",
         "Mira-Scene: Pixel-Aligned Layouts for Generative 3D Scene Reconstruction",
         "MonoArt: Progressive Structural Reasoning for Monocular Articulated 3D Reconstruction",
+        "Mosaic4D: Ray-Anchored 4D Mesh Generation",
         "Pixal3D: Pixel-Aligned 3D Generation from Images",
         "REST3D: Reconstructing Physically Stable 3D Scenes from a Single Image",
         "RelaxFlow: Text-Driven Amodal 3D Generation",
         "SceneReGen: Generative Reconstruction of 3D Scenes from a Single Image",
         "SpaceControl: Introducing Test-Time Spatial Control to 3D Generative Modeling",
+        "Splatting the Invisible: Geometry and Appearance Scene Completion from Sparse Views",
         "Thinking in Blender: Staged Executable Inverse Graphics with Vision-Language Models",
         "World Tracing: Generative Pixel-Aligned Geometry Beyond the Visible",
         "WorldClaw: Agentic 3D Open-World Generation at Scale",
@@ -1235,19 +1694,24 @@
         "\\phi-RIE: From Photorealistic Reconstruction to Interactive Environments"
       ],
       "citedByIds": [
+        "0110fb0a8ddcbd35b6ac1ad00d9bb48afd559252",
         "10f4a53b1cc33c3fe237fbc473b54962c64ba5b4",
         "128d893ce9c71599742ceb950656cc232b1b928e",
         "1f50fb9fffe17d660c8eaceb5f0fac8fd8bc071d",
         "261ef57339a56fefdf0555827fa9ebf59208fa15",
         "2f5e667e932dc5f2b1d2d11e364f80e131b834a8",
+        "54432e68bbdaa55062af4834ed85c756defec1b4",
+        "76a0f6ac89fced18aefd62acf1790d93e2c61abb",
         "7b76fde443bec229c84e2e1dba47daeddd36d18e",
         "8a897f463dc951bf35baf62681d9bdc9e3e9f416",
         "961408fc53c3b1af2739e67f77256ecd2ae57b1b",
+        "96f29a55a6fcaf4c0f1863f04835b1be991d390b",
         "9e16d2d1c7aff42f31ee0dadb6887465607bb2d0",
         "a7fc93336d227bdb5d75966cc4555c62b501f26d",
         "b068f56f94c74340160a15caa9e0d2f0c72ffb79",
         "c57fc45e22559d7a39f9eafb5cae4fffc362cb58",
         "d6fd9910db4d81f240c0f227e1d3f93de4c6e94d",
+        "d7643b20b4889c3b7011f1c620fc3fad3e566fa6",
         "db1f54c08c8a1eb13eabf36eec69f40f38077e3c",
         "dc16b64e4055570dbd8c32dc2da8f1c4a2dc5fb6",
         "f0f9e23bb1d7fa7454e84f6935ae1d650e079cb9",
@@ -1317,18 +1781,20 @@
       "semanticScholarPaperId": "b41944dbf5833dd4e6db4aee05ab4fbd60398397",
       "semanticScholarTitle": "FlashWorld: High-quality 3D Scene Generation within Seconds",
       "publicationDate": "2025-10-15",
-      "internalCitationCount": 5,
+      "internalCitationCount": 6,
       "citedBy": [
         "FlashRender: Few-Step Generative Rendering via Camera-Controlled Video MeanFlow",
         "Lyra 2.0: Explorable Generative 3D Worlds",
         "Persistent Planar Memory for Video World Models",
         "Spackle: Completing Large View Single Image NVS with Adaptive Gaussians",
-        "World in World: Explore the World with World Models"
+        "World in World: Explore the World with World Models",
+        "WorldWithin: Native 3D Scene Generation in World Space with Video Diffusion Priors"
       ],
       "citedByIds": [
         "2c1383103ceb9cd9d4994dd8596e24401b7c2545",
         "32a4aad0e7077a618eac33f798fd8c721ddf7ba0",
         "5b1e44472d359db3ee0ec9be2f4d6402fa474f39",
+        "6d953bb8c618fb2249cd7271f3c1372b67f5ecbc",
         "94cb7880f208d15b5c7daf82b8fa8425c2cfebe2",
         "e15453c3d5bae47810f6f100e542daf17e713663"
       ]
@@ -1351,10 +1817,13 @@
       "semanticScholarPaperId": "eb6ca77d28285c95ac370052deda4a53f65e05e6",
       "semanticScholarTitle": "Lyra: Generative 3D Scene Reconstruction via Video Diffusion Model Self-Distillation",
       "publicationDate": "2025-09-23",
-      "internalCitationCount": 6,
+      "internalCitationCount": 9,
       "citedBy": [
+        "Autoregressive View Model",
         "Code Plans, Diffusion Renders: Open-Ended Generative World Modeling",
+        "Coloring Plato's Cave: Generative Single-View 3D Reconstruction from RGB and Two-Bounce LiDAR",
         "Lyra 2.0: Explorable Generative 3D Worlds",
+        "Mono4D: Lifting Single-Image 3D Gaussian Reconstruction to Coherent 4D Scenes from Monocular Videos",
         "ReconSplat: Generalizable 3D Scene Reconstruction Beyond Observed Views",
         "Spackle: Completing Large View Single Image NVS with Adaptive Gaussians",
         "World in World: Explore the World with World Models",
@@ -1364,7 +1833,10 @@
         "4378f319c75116868dc535a92462c3e0e9c79f89",
         "5b1e44472d359db3ee0ec9be2f4d6402fa474f39",
         "94cb7880f208d15b5c7daf82b8fa8425c2cfebe2",
+        "9b78b7446452c99915cd9a21650a2f8d04b50bcf",
         "c2768bb042df122cd018701315f28b3035100225",
+        "d63823f2afce025934011e59d7895863d2614aad",
+        "dd37855d6828539326bda4d034a68745b1085547",
         "e15453c3d5bae47810f6f100e542daf17e713663",
         "fd84ff9fc88bdfb8f683b789b37a3bdef1833c95"
       ]
@@ -1480,14 +1952,16 @@
       "semanticScholarPaperId": "7285a63958bc8cdd4e7617f0b8b8838a01b6c8f6",
       "semanticScholarTitle": "LangSplatV2: High-dimensional 3D Language Gaussian Splatting with 450+ FPS",
       "publicationDate": "2025-07-09",
-      "internalCitationCount": 2,
+      "internalCitationCount": 3,
       "citedBy": [
+        "GeoDYN: 4D Geometry-Grounded Video Diffusion for Dynamic View Synthesis",
         "LangFlash: Feed-forward 3D Language Gaussian Splatting from Sparse Unposed Images",
         "MatrixSplat: Matrix-Parallel and Feature-Scalable 3D Gaussian Splatting Rendering on GPUs"
       ],
       "citedByIds": [
         "3f80fd5a44fd7bea9314088ee082606bffecff97",
-        "9c442297dc6b274917424cd1fce3b102910b7e8a"
+        "9c442297dc6b274917424cd1fce3b102910b7e8a",
+        "dccc8cad710916322b5e8b3004fa581dc40e5254"
       ]
     },
     {
@@ -1606,16 +2080,18 @@
       "semanticScholarPaperId": "03ebe0fb80d3253a5231d0f1cbac7f3f20fa3aec",
       "semanticScholarTitle": "Direct3D-S2: Gigascale 3D Generation Made Easy with Spatial Sparse Attention",
       "publicationDate": "2025-05-23",
-      "internalCitationCount": 17,
+      "internalCitationCount": 19,
       "citedBy": [
         "Appearance-Preserving Refinement of Generated 3D Assets for Monochromatic Fabrication",
         "Are We Ready for RL in Text-to-3D Generation? A Progressive Investigation",
         "Coarse3D: Controllable and Faithful Sparse Structure Generation for Image-to-3D",
         "Direct3D-V3: Latent-Free Diffusion Transformers in the Native Voxel Domain",
+        "Grog3D: 3D Grounded Generation of Complete Scenes from Sparse Views",
         "Ink3D: Sculpting 3D Assets with Extremely Complex Textures via Video Generative Models",
         "MeshRipple: Structured Autoregressive Generation of Artist-Meshes",
         "MoCA: Mixture-of-Components Attention for Scalable Compositional 3D Generation",
         "MorphAny3D: Unleashing the Power of Structured Latent in 3D Morphing",
+        "Mosaic4D: Ray-Anchored 4D Mesh Generation",
         "MultiCube: Compositional 3D Generation With Part-Level Semantic and Spatial Control",
         "Native and Compact Structured Latents for 3D Generation",
         "Pixal3D: Pixel-Aligned 3D Generation from Images",
@@ -1630,6 +2106,7 @@
         "02c762ee0da8295e1dcf856782d84ed24331e6e5",
         "0bec1aa96be99400cf1d573b5e74b9e132e627a9",
         "47f574c6ffa3ced5881a170b5cdffabafea01eab",
+        "54432e68bbdaa55062af4834ed85c756defec1b4",
         "55c5666d18adb604c7fe110ab54dcf3f8b7386b5",
         "73df6a33d9177cf18fa4661f45a35b606e09a643",
         "7f075974c3c0aea31506f16ef7c80a90d5f7f0f6",
@@ -1639,6 +2116,7 @@
         "b0109b3dc52ff158e25e3fb0718b13c4401354fd",
         "bdddf0d539859996afcc2bb997c222947a75f36e",
         "c8bae9ca8cbaecba2a9c1dc8fd08c9bf87fa8315",
+        "d7643b20b4889c3b7011f1c620fc3fad3e566fa6",
         "ecd0d6c7e8093bd69655edc511e408216d52c7fb",
         "ef19e75521087bda065b33ed78c3b358285ce18e",
         "f0f9e23bb1d7fa7454e84f6935ae1d650e079cb9",
@@ -1675,10 +2153,11 @@
       "semanticScholarPaperId": "6da84f798de781b6dfa6308abffa00a5168099bc",
       "semanticScholarTitle": "Step1X-3D: Towards High-Fidelity and Controllable Generation of Textured 3D Assets",
       "publicationDate": "2025-05-12",
-      "internalCitationCount": 10,
+      "internalCitationCount": 11,
       "citedBy": [
         "Coarse3D: Controllable and Faithful Sparse Structure Generation for Image-to-3D",
         "Ink3D: Sculpting 3D Assets with Extremely Complex Textures via Video Generative Models",
+        "Let It Glow: Controllable Emissification of Non-Emissive Textured 3D Assets with Video Diffusion Priors",
         "MV2UV: Generating High-quality UV Texture Maps with Multiview Prompts",
         "MultiCube: Compositional 3D Generation With Part-Level Semantic and Spatial Control",
         "Native and Compact Structured Latents for 3D Generation",
@@ -1698,7 +2177,8 @@
         "b00da7bbf32490b6da94c4bfdf1724fb86dce0c4",
         "ecd0d6c7e8093bd69655edc511e408216d52c7fb",
         "f0f9e23bb1d7fa7454e84f6935ae1d650e079cb9",
-        "f6dfb1e9539f3f50ffc8fe3ebae318d4607b098f"
+        "f6dfb1e9539f3f50ffc8fe3ebae318d4607b098f",
+        "ffa21c47e9d705c8d5e176ce046b8b26bbfc424f"
       ]
     },
     {
@@ -1817,9 +2297,11 @@
       "semanticScholarPaperId": "6c6e7588391dd6d4bc5459e56634f3eac105011a",
       "semanticScholarTitle": "Stable Virtual Camera: Generative View Synthesis with Diffusion Models",
       "publicationDate": "2025-03-18",
-      "internalCitationCount": 11,
+      "internalCitationCount": 14,
       "citedBy": [
+        "Autoregressive View Model",
         "Bolt3D: Generating 3D Scenes in Seconds",
+        "Coloring Plato's Cave: Generative Single-View 3D Reconstruction from RGB and Two-Bounce LiDAR",
         "Direct3D-V3: Latent-Free Diffusion Transformers in the Native Voxel Domain",
         "GeoFace: Consistent Multi-View Face Generation with Geometry-Constrained Diffusion",
         "HouseCrafter: Lifting Floorplans to 3D Scenes with 2D Diffusion Models",
@@ -1827,6 +2309,7 @@
         "Physically Based Rendering in the Latent Space",
         "Reflection-aware Generative Novel View Synthesis",
         "SANA-WM: Efficient Minute-Scale World Modeling with Hybrid Linear Diffusion Transformer",
+        "Splatting the Invisible: Geometry and Appearance Scene Completion from Sparse Views",
         "Stabilizing Camera-Controlled Novel View Synthesis at Inference Time",
         "VideoFrom3D: 3D Scene Video Generation via Complementary Image and Video Diffusion Models",
         "VolFill: Single-View Amodal 3D Scene Reconstruction with Volumetric Flow Matching"
@@ -1838,10 +2321,13 @@
         "44c616baaf55f197745e7f763ad121c7b2192f21",
         "8ac84b7788fcc3cf909b7a7fdcae6db6e239a1a0",
         "947c251fd63fced3cbb07818b0716d8e9c907ccd",
+        "96f29a55a6fcaf4c0f1863f04835b1be991d390b",
+        "9b78b7446452c99915cd9a21650a2f8d04b50bcf",
         "a8391b3bbc1a71b6e87e5ab72bd516ebbca7738c",
         "b4746593e475324cd3b9f011fade41e201977f4f",
         "c7398e15b3eb8247ff235ce4d58d94c548e67404",
         "c8bae9ca8cbaecba2a9c1dc8fd08c9bf87fa8315",
+        "d63823f2afce025934011e59d7895863d2614aad",
         "e2507bac701d3bdfa4c9655b1d54f1d7f4b2b9e5"
       ]
     },
@@ -1852,7 +2338,7 @@
       "semanticScholarPaperId": "c7398e15b3eb8247ff235ce4d58d94c548e67404",
       "semanticScholarTitle": "Bolt3D: Generating 3D Scenes in Seconds",
       "publicationDate": "2025-03-18",
-      "internalCitationCount": 12,
+      "internalCitationCount": 13,
       "citedBy": [
         "DecoRec: Decomposed 3D Scene Reconstruction From Single-View Images via Object-Level Diffusion",
         "FlashWorld: High-quality 3D Scene Generation within Seconds",
@@ -1864,6 +2350,7 @@
         "ReconSplat: Generalizable 3D Scene Reconstruction Beyond Observed Views",
         "SPATIALGEN: Layout-Guided 3D Indoor Scene Generation",
         "Spackle: Completing Large View Single Image NVS with Adaptive Gaussians",
+        "Splatting the Invisible: Geometry and Appearance Scene Completion from Sparse Views",
         "Wonderland: Navigating 3D Scenes From a Single Image",
         "WorldGen: From Text to Traversable and Interactive 3D Worlds"
       ],
@@ -1873,6 +2360,7 @@
         "120c370cae306b03c712045db72a33276ae95685",
         "5b1e44472d359db3ee0ec9be2f4d6402fa474f39",
         "94cb7880f208d15b5c7daf82b8fa8425c2cfebe2",
+        "96f29a55a6fcaf4c0f1863f04835b1be991d390b",
         "9d4de53b20c0cccb1372f22a4c43c8cfd5da3e94",
         "b41944dbf5833dd4e6db4aee05ab4fbd60398397",
         "bbf0b6159db80814996bba8f8b4fd1492dfee00d",
@@ -1889,11 +2377,13 @@
       "semanticScholarPaperId": "4f7af27daff614eb4e7c58461743f6405f7c265f",
       "semanticScholarTitle": "Amodal3R: Amodal 3D Reconstruction from Occluded 2D Images",
       "publicationDate": "2025-03-17",
-      "internalCitationCount": 7,
+      "internalCitationCount": 9,
       "citedBy": [
         "3D-RE-GEN: 3D Reconstruction of Indoor Scenes with a Generative Framework",
         "3DMorph: Single-Image-Guided Local 3D Shape Editing and Morphing",
+        "Faithful Observation-Grounded 3D Mesh Generation via Latent Forcing",
         "HoloScene: Simulation-Ready Interactive 3D Worlds from a Single Video",
+        "Mosaic4D: Ray-Anchored 4D Mesh Generation",
         "RelaxFlow: Text-Driven Amodal 3D Generation",
         "SAM 3D: 3Dfy Anything in Images",
         "SpaceControl: Introducing Test-Time Spatial Control to 3D Generative Modeling",
@@ -1901,6 +2391,8 @@
       ],
       "citedByIds": [
         "0a448b0c2cdf32de0393190dd17a166a30289e3c",
+        "54432e68bbdaa55062af4834ed85c756defec1b4",
+        "76a0f6ac89fced18aefd62acf1790d93e2c61abb",
         "83fdbde07c6ba9a6ef5871e66b7020570c844d09",
         "961408fc53c3b1af2739e67f77256ecd2ae57b1b",
         "9d68d7bd366f202e14e5f979e8ed79caf5445c5b",
@@ -1916,9 +2408,13 @@
       "semanticScholarPaperId": "a11b19a3b76be5fb3841723b770d7948705e072d",
       "semanticScholarTitle": "PBR3DGen: A VLM-guided Mesh Generation with High-quality PBR Texture",
       "publicationDate": "2025-03-14",
-      "internalCitationCount": 0,
-      "citedBy": [],
-      "citedByIds": []
+      "internalCitationCount": 1,
+      "citedBy": [
+        "UltraTex: Aligning Physical Knowledge for High-Fidelity PBR Texture Generation"
+      ],
+      "citedByIds": [
+        "2b3901e98e5be8e157b7fe19edd9ddc3a90fe12e"
+      ]
     },
     {
       "title": "GaussianIP: Identity-Preserving Realistic 3D Human Generation via Human-Centric Diffusion Prior",
@@ -2006,10 +2502,11 @@
       "semanticScholarPaperId": "06f52b5bde025a6f32ab4522b2a9c40068137603",
       "semanticScholarTitle": "TripoSG: High-Fidelity 3D Shape Synthesis using Large-Scale Rectified Flow Models",
       "publicationDate": "2025-02-10",
-      "internalCitationCount": 34,
+      "internalCitationCount": 37,
       "citedBy": [
         "3DMorph: Single-Image-Guided Local 3D Shape Editing and Morphing",
         "ActionMesh: Animated 3D Mesh Generation with Temporal 3D Diffusion",
+        "Ani4D: Animatable 4D Mesh Reconstruction from Monocular Video",
         "CityLift: Compositional 3D Urban Generation from a Single Image",
         "Coarse3D: Controllable and Faithful Sparse Structure Generation for Image-to-3D",
         "Constructing a 3D Scene from a Single Image",
@@ -2017,6 +2514,7 @@
         "Direct3D-S2: Gigascale 3D Generation Made Easy with Spatial Sparse Attention",
         "GenIA: Generative Reconstruction with Test-Time Input Alignment",
         "GeoSAM2: Unleashing the Power of SAM2 for 3D Part Segmentation",
+        "Grog3D: 3D Grounded Generation of Complete Scenes from Sparse Views",
         "Hunyuan3D-Buffalo 1.0: A Unified Multimodal Model for Scalable 3D Generation, Understanding, and Editing",
         "Ink3D: Sculpting 3D Assets with Extremely Complex Textures via Video Generative Models",
         "Luce: Relightable Gaussians for 3D Asset Generation",
@@ -2025,6 +2523,7 @@
         "Mira-Scene: Pixel-Aligned Layouts for Generative 3D Scene Reconstruction",
         "MoCA: Mixture-of-Components Attention for Scalable Compositional 3D Generation",
         "MorphAny3D: Unleashing the Power of Structured Latent in 3D Morphing",
+        "Mosaic4D: Ray-Anchored 4D Mesh Generation",
         "MultiCube: Compositional 3D Generation With Part-Level Semantic and Spatial Control",
         "NANO3D: A Training-Free Approach for Efficient 3D Editing Without Masks",
         "Native and Compact Structured Latents for 3D Generation",
@@ -2053,6 +2552,7 @@
         "35cfbe9b51e5ee4f13406f46d8c4893006da08b8",
         "47f574c6ffa3ced5881a170b5cdffabafea01eab",
         "490363628249e0b85bf9e1a0fc3370e268f86a1d",
+        "54432e68bbdaa55062af4834ed85c756defec1b4",
         "55c5666d18adb604c7fe110ab54dcf3f8b7386b5",
         "697667ff070c0e631f219b0fafbfea102e08b39a",
         "6da84f798de781b6dfa6308abffa00a5168099bc",
@@ -2060,6 +2560,7 @@
         "78dcc7b4d647dd0f59f5cba64aefbc76c9c84e1e",
         "798d058dc271d01270ae71d3d4b018ecdfd5b1e6",
         "7f075974c3c0aea31506f16ef7c80a90d5f7f0f6",
+        "92806260e5f556ff2d07bba9bc239072730e9f40",
         "953376636504b88239d881704a567552fed466f4",
         "9d68d7bd366f202e14e5f979e8ed79caf5445c5b",
         "abb90417b9f4f7783873494237ab3cc7dc0086c5",
@@ -2071,6 +2572,7 @@
         "bdddf0d539859996afcc2bb997c222947a75f36e",
         "c2768bb042df122cd018701315f28b3035100225",
         "d6fd9910db4d81f240c0f227e1d3f93de4c6e94d",
+        "d7643b20b4889c3b7011f1c620fc3fad3e566fa6",
         "dc16b64e4055570dbd8c32dc2da8f1c4a2dc5fb6",
         "e2507bac701d3bdfa4c9655b1d54f1d7f4b2b9e5",
         "e3a10689ead179bbba256a35d0d249f7e0d69bba",
@@ -2145,16 +2647,18 @@
       "semanticScholarPaperId": "00d3c25193aa2d08b954ba769734689051aa1e82",
       "semanticScholarTitle": "Wonderland: Navigating 3D Scenes From a Single Image",
       "publicationDate": "2024-12-16",
-      "internalCitationCount": 12,
+      "internalCitationCount": 14,
       "citedBy": [
         "Bolt3D: Generating 3D Scenes in Seconds",
         "FlashWorld: High-quality 3D Scene Generation within Seconds",
         "GTA: Advancing Image-to-3D World Generation via Geometry Then Appearance Video Diffusion",
         "Lyra 2.0: Explorable Generative 3D Worlds",
         "Lyra: Generative 3D Scene Reconstruction via Video Diffusion Model Self-Distillation",
+        "MoWorld-1.5: A Reconstruction-Native World Model for Navigable 3D Worlds",
         "NavCrafter: Exploring 3D Scenes from a Single Image",
         "PRISM: Feed-Forward Single-Image 3D Reconstruction via Geometric Warp-Residual Modeling",
         "ReconSplat: Generalizable 3D Scene Reconstruction Beyond Observed Views",
+        "Splatting the Invisible: Geometry and Appearance Scene Completion from Sparse Views",
         "World Tracing: Generative Pixel-Aligned Geometry Beyond the Visible",
         "World in World: Explore the World with World Models",
         "WorldClaw: Agentic 3D Open-World Generation at Scale",
@@ -2164,7 +2668,9 @@
         "128d893ce9c71599742ceb950656cc232b1b928e",
         "4f4082210f0bee921839bf82fe7f9bcbf84b6841",
         "94cb7880f208d15b5c7daf82b8fa8425c2cfebe2",
+        "96f29a55a6fcaf4c0f1863f04835b1be991d390b",
         "b1c1ced6819be8cf2005fb38015184a3a3bbe542",
+        "b2ad47b08e4cb35ea5c045101151035bd2a79ffc",
         "b41944dbf5833dd4e6db4aee05ab4fbd60398397",
         "bbf0b6159db80814996bba8f8b4fd1492dfee00d",
         "c2768bb042df122cd018701315f28b3035100225",
@@ -2262,15 +2768,17 @@
       "semanticScholarPaperId": "0f6d5df23da508163655df4e1ac19a1bc90e5feb",
       "semanticScholarTitle": "GaussianAnything: Interactive Point Cloud Latent Diffusion for 3D Generation",
       "publicationDate": "2024-11-01",
-      "internalCitationCount": 4,
+      "internalCitationCount": 5,
       "citedBy": [
         "Amodal3R: Amodal 3D Reconstruction from Occluded 2D Images",
         "MorphAny3D: Unleashing the Power of Structured Latent in 3D Morphing",
         "Native and Compact Structured Latents for 3D Generation",
-        "Progressive Rendering Distillation: Adapting Stable Diffusion for Instant Text-to-Mesh Generation without 3D Data"
+        "Progressive Rendering Distillation: Adapting Stable Diffusion for Instant Text-to-Mesh Generation without 3D Data",
+        "Splatting the Invisible: Geometry and Appearance Scene Completion from Sparse Views"
       ],
       "citedByIds": [
         "4f7af27daff614eb4e7c58461743f6405f7c265f",
+        "96f29a55a6fcaf4c0f1863f04835b1be991d390b",
         "a55de8fa62869389ee3e84a10c4f9476d38d640b",
         "bdddf0d539859996afcc2bb997c222947a75f36e",
         "ecd0d6c7e8093bd69655edc511e408216d52c7fb"
@@ -2638,11 +3146,13 @@
       "semanticScholarPaperId": "2574a85178d9d13d447b55cb856d3b1f124cb28e",
       "semanticScholarTitle": "HouseCrafter: Lifting Floorplans to 3D Scenes with 2D Diffusion Models",
       "publicationDate": "2024-06-28",
-      "internalCitationCount": 1,
+      "internalCitationCount": 2,
       "citedBy": [
-        "ArtiScene: Language-Driven Artistic 3D Scene Generation Through Image Intermediary"
+        "ArtiScene: Language-Driven Artistic 3D Scene Generation Through Image Intermediary",
+        "PanoWorld 2.0: Closing the Loop for Whole-House Reconstruction and Generation"
       ],
       "citedByIds": [
+        "118d45c80fff8d97bc41e685d22ccc47d9ac3b34",
         "78502b35c172eb64b1a6b0ae313b8ee70fce9556"
       ]
     },
@@ -2664,26 +3174,34 @@
       "semanticScholarPaperId": "3c13686750c9b2541bff9567ea440c96df810764",
       "semanticScholarTitle": "L4GM: Large 4D Gaussian Reconstruction Model",
       "publicationDate": "2024-06-14",
-      "internalCitationCount": 11,
+      "internalCitationCount": 15,
       "citedBy": [
+        "4DAnything: Generalizable Feed-Forward 4D Reconstruction In-The-Wild",
         "4DHumanDiff: Direct Text-to-4DGS Generation for Consistent 360-Degree Dynamic Humans",
         "ActionMesh: Animated 3D Mesh Generation with Temporal 3D Diffusion",
         "Alignment Is All You Need For X-to-4D Generation",
+        "Ani4D: Animatable 4D Mesh Reconstruction from Monocular Video",
         "Cross-Platform Benchmark of Neural 3D Reconstruction for Autonomous Laboratory Robots",
         "Eulerian Motion Reconstruction for Water Scenery",
+        "GAMMA: A Feed-Forward 4D Gaussian Reconstruction Model for Novel View Synthesis of Monocular Videos",
         "GenIA: Generative Reconstruction with Test-Time Input Alignment",
         "Lyra: Generative 3D Scene Reconstruction via Video Diffusion Model Self-Distillation",
         "Reconstructing the Dynamic World: A Representation-Centric View of 4D Scene Reconstruction",
         "Shape-for-Motion: Precise and Consistent Video Editing With 3D Proxy",
+        "TRoPE: Topology-aware Relative Positional Encoding for 4D Generation",
         "Tex4D: Zero-shot 4D Scene Texturing with Video Diffusion Models",
         "Wonderland: Navigating 3D Scenes From a Single Image"
       ],
       "citedByIds": [
         "00d3c25193aa2d08b954ba769734689051aa1e82",
+        "0110fb0a8ddcbd35b6ac1ad00d9bb48afd559252",
+        "086eef13d7c5c7257bdd4583b0ef835d9aff291b",
+        "2029aa3347c118c1b8086feef469dd9bdb96ebf3",
         "25bde4c7c216b1be80dabbfa4b5cd07f0a5544f5",
         "261ef57339a56fefdf0555827fa9ebf59208fa15",
         "6b7f4e9947707a9b66eb6448cdb2200dcebf6ebc",
         "8cb0d1bd37874733933ac57edd8c70daa4833be7",
+        "92806260e5f556ff2d07bba9bc239072730e9f40",
         "9282caf1a637a43a13b6ffa357ffb438ccc2edc1",
         "b05dfae80f8c07e15b701381e2bce91bb3f69d1d",
         "b068f56f94c74340160a15caa9e0d2f0c72ffb79",
@@ -2699,20 +3217,23 @@
       "semanticScholarPaperId": "1806ae222b5d5941eb621f8e366e2ebdbf96afa7",
       "semanticScholarTitle": "WonderWorld: Interactive 3D Scene Generation from a Single Image",
       "publicationDate": "2024-06-13",
-      "internalCitationCount": 21,
+      "internalCitationCount": 25,
       "citedBy": [
         "ABot-3DWorld 0: A Universal World Model to Explore Any 3D Space",
         "ArtiScene: Language-Driven Artistic 3D Scene Generation Through Image Intermediary",
         "Bolt3D: Generating 3D Scenes in Seconds",
         "Code Plans, Diffusion Renders: Open-Ended Generative World Modeling",
+        "Coloring Plato's Cave: Generative Single-View 3D Reconstruction from RGB and Two-Bounce LiDAR",
         "Constructing a 3D Scene from a Single Image",
         "FlashWorld: High-quality 3D Scene Generation within Seconds",
         "GTA: Advancing Image-to-3D World Generation via Geometry Then Appearance Video Diffusion",
         "Generating 360° Video is What You Need For a 3D Scene",
         "I2V3D: Controllable Image-to-Video Generation with 3D Guidance",
         "LivingWorld: Interactive 4D World Generation with Environmental Dynamics",
+        "MoWorld-1.5: A Reconstruction-Native World Model for Navigable 3D Worlds",
         "NavCrafter: Exploring 3D Scenes from a Single Image",
         "PixGR: Pixel-Space Generative Decoding for Fast Feed-Forward 3D Reconstruction",
+        "Ref-Renderer: Beyond Geometric Proxies for Appearance-Aware Video Worlds",
         "RoamScene3D: Immersive Text-to-3D Scene Generation via Adaptive Object-aware Roaming",
         "SimWorld Studio: Automatic Environment Generation with Evolving Coding Agent for Embodied Agent Learning",
         "Spackle: Completing Large View Single Image NVS with Adaptive Gaussians",
@@ -2721,10 +3242,12 @@
         "Wonderland: Navigating 3D Scenes From a Single Image",
         "World in World: Explore the World with World Models",
         "WorldClaw: Agentic 3D Open-World Generation at Scale",
-        "WorldGen: From Text to Traversable and Interactive 3D Worlds"
+        "WorldGen: From Text to Traversable and Interactive 3D Worlds",
+        "WorldWithin: Native 3D Scene Generation in World Space with Video Diffusion Priors"
       ],
       "citedByIds": [
         "00d3c25193aa2d08b954ba769734689051aa1e82",
+        "00e60d5a0e0ac993662f3fe173792bd9fefb5f06",
         "128d893ce9c71599742ceb950656cc232b1b928e",
         "134b3ae08551f27d9bb881ccde25bcaae4a3f4ce",
         "284a3190dc175938820d12a2101e3c954c27888b",
@@ -2735,10 +3258,13 @@
         "533fb8568919b655b287ce2f7097f1a3327ce59d",
         "5b1e44472d359db3ee0ec9be2f4d6402fa474f39",
         "5f82990bfede910a100185f536605e912d0245c1",
+        "6d953bb8c618fb2249cd7271f3c1372b67f5ecbc",
         "78502b35c172eb64b1a6b0ae313b8ee70fce9556",
         "7fdb2462ccca8648b9d4d558e776c3aa8be32db9",
+        "9b78b7446452c99915cd9a21650a2f8d04b50bcf",
         "9d4de53b20c0cccb1372f22a4c43c8cfd5da3e94",
         "b1c1ced6819be8cf2005fb38015184a3a3bbe542",
+        "b2ad47b08e4cb35ea5c045101151035bd2a79ffc",
         "b41944dbf5833dd4e6db4aee05ab4fbd60398397",
         "b71cffc1228d65f8697242677c4122212c08a60d",
         "bdb7f4493f9f4729c56bf28fb982c686d33681bb",
@@ -2896,14 +3422,16 @@
       "semanticScholarPaperId": "4987a76781f299be64ac43419c8b489ca1f4515b",
       "semanticScholarTitle": "CAT3D: Create Anything in 3D with Multi-View Diffusion Models",
       "publicationDate": "2024-05-16",
-      "internalCitationCount": 41,
+      "internalCitationCount": 48,
       "citedBy": [
         "4DAnyone: Create Anyone in 4D from a Casual Monocular Video",
         "ActionMesh: Animated 3D Mesh Generation with Temporal 3D Diffusion",
         "AnchoredDream: Zero-Shot 360° Indoor Scene Generation from a Single View via Geometric Grounding",
         "ArtiFixer: Enhancing and Extending 3D Reconstruction with Auto-Regressive Diffusion Models",
+        "Autoregressive View Model",
         "Bolt3D: Generating 3D Scenes in Seconds",
         "CAST: Component-Aligned 3D Scene Reconstruction from an RGB Image",
+        "Coloring Plato's Cave: Generative Single-View 3D Reconstruction from RGB and Two-Bounce LiDAR",
         "Constructing a 3D Scene from a Single Image",
         "DecoRec: Decomposed 3D Scene Reconstruction From Single-View Images via Object-Level Diffusion",
         "DimensionX: Create Any 3D and 4D Scenes from a Single Image with Controllable Video Diffusion",
@@ -2916,6 +3444,7 @@
         "GAE: Learning a Geometry-Native Latent Space for 3D-Consistent World Generation",
         "GenRecon: Bridging Generative Priors for Multi-View 3D Scene Reconstruction",
         "GeoFace: Consistent Multi-View Face Generation with Geometry-Constrained Diffusion",
+        "GeoFix: Repairing Sparse-View 3DGS Renders with Multi-View Geometric Diffusion",
         "Geometry-Aware Diffusion Models for Multiview Scene Inpainting",
         "Lyra 2.0: Explorable Generative 3D Worlds",
         "Lyra: Generative 3D Scene Reconstruction via Video Diffusion Model Self-Distillation",
@@ -2923,22 +3452,26 @@
         "MVPaint: Synchronized Multi-View Diffusion for Painting Anything 3D",
         "MeshFormer: High-Quality Mesh Generation with 3D-Guided Reconstruction Model",
         "Meta 3D Gen",
+        "MoWorld-1.5: A Reconstruction-Native World Model for Navigable 3D Worlds",
         "NavCrafter: Exploring 3D Scenes from a Single Image",
         "Ouroboros3D: Image-to-3D Generation via 3D-aware Recursive Diffusion",
         "PRISM: Feed-Forward Single-Image 3D Reconstruction via Geometric Warp-Residual Modeling",
         "PixGR: Pixel-Space Generative Decoding for Fast Feed-Forward 3D Reconstruction",
+        "RealRecon: Learning 3D Reconstruction on Real-World Data",
         "RealmDreamer: Text-Driven 3D Scene Generation with Inpainting and Depth Diffusion",
         "ReconSplat: Generalizable 3D Scene Reconstruction Beyond Observed Views",
         "Reflection-aware Generative Novel View Synthesis",
         "SF3D: Stable Fast 3D Mesh Reconstruction with UV-unwrapping and Illumination Disentanglement",
         "SPATIALGEN: Layout-Guided 3D Indoor Scene Generation",
         "Spackle: Completing Large View Single Image NVS with Adaptive Gaussians",
+        "Splatting the Invisible: Geometry and Appearance Scene Completion from Sparse Views",
         "Stable Virtual Camera: Generative View Synthesis with Diffusion Models",
         "Thinking in Blender: Staged Executable Inverse Graphics with Vision-Language Models",
         "VolFill: Single-View Amodal 3D Scene Reconstruction with Volumetric Flow Matching",
         "WonderWorld: Interactive 3D Scene Generation from a Single Image",
         "Wonderland: Navigating 3D Scenes From a Single Image",
-        "WorldGen: From Text to Traversable and Interactive 3D Worlds"
+        "WorldGen: From Text to Traversable and Interactive 3D Worlds",
+        "WorldWithin: Native 3D Scene Generation in World Space with Video Diffusion Priors"
       ],
       "citedByIds": [
         "00d3c25193aa2d08b954ba769734689051aa1e82",
@@ -2950,21 +3483,26 @@
         "24959b24a4cd85becf1bad50ace1f58fa6109d1c",
         "2d88ce8d79035244c0babf5e45a441ab2b24ba10",
         "3df4bb753cd741b4c8420e06730a05b599104f08",
+        "400ba96dfdb6fcb1a16560ec556151f6ca98edb9",
         "4f4082210f0bee921839bf82fe7f9bcbf84b6841",
         "529e62cae04d3d7b458392033ba12d65c3444253",
         "59c88e1de06653a2afde582862591aebb3ba0df3",
         "5b1e44472d359db3ee0ec9be2f4d6402fa474f39",
         "6c6e7588391dd6d4bc5459e56634f3eac105011a",
+        "6d953bb8c618fb2249cd7271f3c1372b67f5ecbc",
         "77afe2bdaea27285a38e0b42b844f9b3b56e371f",
         "8ac84b7788fcc3cf909b7a7fdcae6db6e239a1a0",
         "947c251fd63fced3cbb07818b0716d8e9c907ccd",
         "94cb7880f208d15b5c7daf82b8fa8425c2cfebe2",
         "957304867a36e15ec6181d67e37a7b40058bd5a4",
+        "96f29a55a6fcaf4c0f1863f04835b1be991d390b",
+        "9b78b7446452c99915cd9a21650a2f8d04b50bcf",
         "9c778e46ca01a29491695550f24b76fbaa3c36cb",
         "9d4de53b20c0cccb1372f22a4c43c8cfd5da3e94",
         "9ef85990a4c440b73e0c528b28811c067904de49",
         "ab0f990ec3558feffe59e05c2c8073416141a1f5",
         "b05dfae80f8c07e15b701381e2bce91bb3f69d1d",
+        "b2ad47b08e4cb35ea5c045101151035bd2a79ffc",
         "b41944dbf5833dd4e6db4aee05ab4fbd60398397",
         "b71cffc1228d65f8697242677c4122212c08a60d",
         "ba4f5ac55d1f9d6460f6bb93104ce04bfecdb311",
@@ -2972,6 +3510,7 @@
         "c2768bb042df122cd018701315f28b3035100225",
         "c72aea23a78619ee085d80ea22e663b2d5910ba6",
         "c7398e15b3eb8247ff235ce4d58d94c548e67404",
+        "d63823f2afce025934011e59d7895863d2614aad",
         "db1f54c08c8a1eb13eabf36eec69f40f38077e3c",
         "dc9155d45404cb3baf932c311e6ef894eebd9574",
         "e2507bac701d3bdfa4c9655b1d54f1d7f4b2b9e5",
@@ -2980,6 +3519,7 @@
         "ea39730491904a07a6aefb5695067078363999d4",
         "eb6ca77d28285c95ac370052deda4a53f65e05e6",
         "f46fe824ff7754b127517b27f3045e23f3287afe",
+        "f7d91d6088a427d0b8b56f1788829cbb90c2b55c",
         "fc628f68fdc21443c6e0239b6d06f81b450594df",
         "fd84ff9fc88bdfb8f683b789b37a3bdef1833c95"
       ]
@@ -3060,10 +3600,11 @@
       "semanticScholarPaperId": "34276d30da30285f4ad348848ec746457730899a",
       "semanticScholarTitle": "InstantMesh: Efficient 3D Mesh Generation from a Single Image with Sparse-view Large Reconstruction Models",
       "publicationDate": "2024-04-10",
-      "internalCitationCount": 51,
+      "internalCitationCount": 53,
       "citedBy": [
         "3DCarGen: Scalable 3D Car Generation via 3D-consistent Multi-view Synthesis",
         "3DTopia-XL: Scaling High-quality 3D Asset Generation via Primitive Diffusion",
+        "4DAnything: Generalizable Feed-Forward 4D Reconstruction In-The-Wild",
         "Appearance-Preserving Refinement of Generated 3D Assets for Monochromatic Fabrication",
         "Art3D: Training-Free 3D Generation from Flat-Colored Illustration",
         "BrightDreamer: Generic 3D Gaussian Generative Framework for Fast Text-to-3D Synthesis",
@@ -3087,6 +3628,7 @@
         "Meshy T2: Fast Native Mesh Generation with Flow Matching",
         "Meta 3D Gen",
         "MorphAny3D: Unleashing the Power of Structured Latent in 3D Morphing",
+        "Mosaic4D: Ray-Anchored 4D Mesh Generation",
         "MvDrag3D: Drag-based Creative 3D Editing via Multi-view Generation-Reconstruction Priors",
         "Ouroboros3D: Image-to-3D Generation via 3D-aware Recursive Diffusion",
         "PBR3DGen: A VLM-guided Mesh Generation with High-quality PBR Texture",
@@ -3116,6 +3658,7 @@
       ],
       "citedByIds": [
         "00587707f75d14eb634b36f32df2b1c65f3d7759",
+        "0110fb0a8ddcbd35b6ac1ad00d9bb48afd559252",
         "03ebe0fb80d3253a5231d0f1cbac7f3f20fa3aec",
         "07872e982047f0f0aea7e7ae9e2deb5b248ac154",
         "0f449b304095bf7498d63aee7d89aaa26b107b87",
@@ -3126,6 +3669,7 @@
         "47f574c6ffa3ced5881a170b5cdffabafea01eab",
         "505d165f3f2cb1ecae156bad3f061d30f3a1b083",
         "529e62cae04d3d7b458392033ba12d65c3444253",
+        "54432e68bbdaa55062af4834ed85c756defec1b4",
         "59cdaccfa70dd663c4a57291c4d502bea31745ed",
         "5ed6817b51768f8c461fa816dcde00e77dfb57b8",
         "6da84f798de781b6dfa6308abffa00a5168099bc",
@@ -3403,7 +3947,7 @@
       "semanticScholarPaperId": "e6cb30effd90d563bc680430ecc1317842d33b6e",
       "semanticScholarTitle": "GRM: Large Gaussian Reconstruction Model for Efficient 3D Reconstruction and Generation",
       "publicationDate": "2024-03-21",
-      "internalCitationCount": 36,
+      "internalCitationCount": 38,
       "citedBy": [
         "3DTopia-XL: Scaling High-quality 3D Asset Generation via Primitive Diffusion",
         "AnimalLift: Reconstructing Animatable 3D Animals from a Single Image by Learning Canonical Shape, Texture, and Fur Maps",
@@ -3416,6 +3960,7 @@
         "EmbodiedGen: Towards a Generative 3D World Engine for Embodied Intelligence",
         "Era3D: High-Resolution Multiview Diffusion using Efficient Row-wise Attention",
         "FlexSplat: Flexible Feed-Forward 3D Gaussian Splatting without Point Cloud Correspondence",
+        "GAMMA: A Feed-Forward 4D Gaussian Reconstruction Model for Novel View Synthesis of Monocular Videos",
         "GaussianGrow: Geometry-aware Gaussian Growing from 3D Point Clouds with Text Guidance",
         "InstantMesh: Efficient 3D Mesh Generation from a Single Image with Sparse-view Large Reconstruction Models",
         "L4GM: Large 4D Gaussian Reconstruction Model",
@@ -3433,6 +3978,7 @@
         "ROAR-3D: Routing Arbitrary Views for High-Fidelity 3D Generation",
         "SF3D: Stable Fast 3D Mesh Reconstruction with UV-unwrapping and Illumination Disentanglement",
         "ScaleDreamer: Scalable Text-to-3D Synthesis with Asynchronous Score Distillation",
+        "Splatting the Invisible: Geometry and Appearance Scene Completion from Sparse Views",
         "Step1X-3D: Towards High-Fidelity and Controllable Generation of Textured 3D Assets",
         "TC4D: Trajectory-Conditioned Text-to-4D Generation",
         "TriFold: Folding irregular 3D Gaussians into structured latents for 3D Scene Generation",
@@ -3449,6 +3995,7 @@
         "07872e982047f0f0aea7e7ae9e2deb5b248ac154",
         "0f449b304095bf7498d63aee7d89aaa26b107b87",
         "1806ae222b5d5941eb621f8e366e2ebdbf96afa7",
+        "2029aa3347c118c1b8086feef469dd9bdb96ebf3",
         "2c51a8feb13e7fdcb3c0bea5fca9e5b9be1c0853",
         "30c664670902f210abfdfc8bb016874d39e0fd56",
         "34276d30da30285f4ad348848ec746457730899a",
@@ -3465,6 +4012,7 @@
         "84dba30ad62b37212d1f3f709afdcffbd028800b",
         "94cb7880f208d15b5c7daf82b8fa8425c2cfebe2",
         "961408fc53c3b1af2739e67f77256ecd2ae57b1b",
+        "96f29a55a6fcaf4c0f1863f04835b1be991d390b",
         "9d4de53b20c0cccb1372f22a4c43c8cfd5da3e94",
         "a55de8fa62869389ee3e84a10c4f9476d38d640b",
         "abb90417b9f4f7783873494237ab3cc7dc0086c5",
@@ -3554,10 +4102,11 @@
       "semanticScholarPaperId": "03e2cfa44b64489fb98f09dfbd940043fbef90ad",
       "semanticScholarTitle": "SV3D: Novel Multi-view Synthesis and 3D Generation from a Single Image using Latent Video Diffusion",
       "publicationDate": "2024-03-18",
-      "internalCitationCount": 41,
+      "internalCitationCount": 44,
       "citedBy": [
         "3DreamBooth: High-Fidelity 3D Subject-Driven Video Generation Model",
         "4DAnyone: Create Anyone in 4D from a Casual Monocular Video",
+        "4DAnything: Generalizable Feed-Forward 4D Reconstruction In-The-Wild",
         "Amodal3R: Amodal 3D Reconstruction from Occluded 2D Images",
         "Bolt3D: Generating 3D Scenes in Seconds",
         "CAST: Component-Aligned 3D Scene Reconstruction from an RGB Image",
@@ -3567,6 +4116,7 @@
         "DreamHOI: Subject-Driven Generation of 3D Human-Object Interactions with Diffusion Priors",
         "Era3D: High-Resolution Multiview Diffusion using Efficient Row-wise Attention",
         "FIRE3D: Feed-forward Interactive 3D Scene Reconstruction Within A Minute",
+        "Free360Head: Continuous-View Full-Head Generation via 3D-Aware Guidance",
         "Generating 360° Video is What You Need For a 3D Scene",
         "GeoFace: Consistent Multi-View Face Generation with Geometry-Constrained Diffusion",
         "Hallo4D: Multi-Modal Hallucination Mitigation for Consistent Spatio-Temporal Generation",
@@ -3575,6 +4125,7 @@
         "InstantMesh: Efficient 3D Mesh Generation from a Single Image with Sparse-view Large Reconstruction Models",
         "Kiss3DGen: Repurposing Image Diffusion Models for 3D Asset Generation",
         "LangScene-X: Reconstruct Generalizable 3D Language-Embedded Scenes with TriMap Video Diffusion",
+        "Let It Glow: Controllable Emissification of Non-Emissive Textured 3D Assets with Video Diffusion Priors",
         "Lyra 2.0: Explorable Generative 3D Worlds",
         "Lyra: Generative 3D Scene Reconstruction via Video Diffusion Model Self-Distillation",
         "MeshFormer: High-Quality Mesh Generation with 3D-Guided Reconstruction Model",
@@ -3600,6 +4151,7 @@
       ],
       "citedByIds": [
         "00d3c25193aa2d08b954ba769734689051aa1e82",
+        "0110fb0a8ddcbd35b6ac1ad00d9bb48afd559252",
         "030f0ee82f4b713cb941497f50e9e6760c581f50",
         "0f449b304095bf7498d63aee7d89aaa26b107b87",
         "102b995312f5e5d67c744f3ebc68738288778dec",
@@ -3624,6 +4176,7 @@
         "8cb0d1bd37874733933ac57edd8c70daa4833be7",
         "94cb7880f208d15b5c7daf82b8fa8425c2cfebe2",
         "a55de8fa62869389ee3e84a10c4f9476d38d640b",
+        "a89244e034c5edec5cc5fa951f1eda2835f15e97",
         "abb90417b9f4f7783873494237ab3cc7dc0086c5",
         "ba4f5ac55d1f9d6460f6bb93104ce04bfecdb311",
         "bef2647d7eef07049baf63caa7952eb127a10fe2",
@@ -3639,7 +4192,8 @@
         "e4c05642ff51a69f251a38dfa6877ad1111f2f7a",
         "e6e9f1c45b98fddf1243a06f50d1dd8dcd544df8",
         "eb6ca77d28285c95ac370052deda4a53f65e05e6",
-        "fd84ff9fc88bdfb8f683b789b37a3bdef1833c95"
+        "fd84ff9fc88bdfb8f683b789b37a3bdef1833c95",
+        "ffa21c47e9d705c8d5e176ce046b8b26bbfc424f"
       ]
     },
     {
@@ -3892,8 +4446,9 @@
       "semanticScholarPaperId": "4299b79ef41601cf6e3e0603f7216d72b6d1315f",
       "semanticScholarTitle": "TripoSR: Fast 3D Object Reconstruction from a Single Image",
       "publicationDate": "2024-03-04",
-      "internalCitationCount": 27,
+      "internalCitationCount": 28,
       "citedBy": [
+        "4DAnything: Generalizable Feed-Forward 4D Reconstruction In-The-Wild",
         "CRM: Single Image to 3D Textured Mesh with Convolutional Reconstruction Model",
         "ConsistentDreamer: View-Consistent Meshes Through Balanced Multi-View Gaussian Optimization",
         "DogWeave: High-Fidelity 3D Canine Reconstruction from a Single Image via Normal Fusion and Conditional Inpainting",
@@ -3925,6 +4480,7 @@
       "citedByIds": [
         "00b1e35d905f3cff0f6dad1fccc0c6429bf2eb9c",
         "00d3c25193aa2d08b954ba769734689051aa1e82",
+        "0110fb0a8ddcbd35b6ac1ad00d9bb48afd559252",
         "100686923618e9809d0212ef4f757580997547e0",
         "2177967931f395f88faa630019e3cd9b1831ffc1",
         "2574a85178d9d13d447b55cb856d3b1f124cb28e",
@@ -4047,10 +4603,11 @@
       "semanticScholarPaperId": "11665dbecb17ef4d3d71b75b8666ce0e61bd43fa",
       "semanticScholarTitle": "LGM: Large Multi-View Gaussian Model for High-Resolution 3D Content Creation",
       "publicationDate": "2024-02-07",
-      "internalCitationCount": 87,
+      "internalCitationCount": 92,
       "citedBy": [
         "3DCarGen: Scalable 3D Car Generation via 3D-consistent Multi-view Synthesis",
         "3DTopia-XL: Scaling High-quality 3D Asset Generation via Primitive Diffusion",
+        "4DAnything: Generalizable Feed-Forward 4D Reconstruction In-The-Wild",
         "4DHumanDiff: Direct Text-to-4DGS Generation for Consistent 360-Degree Dynamic Humans",
         "ActionMesh: Animated 3D Mesh Generation with Temporal 3D Diffusion",
         "Alignment Is All You Need For X-to-4D Generation",
@@ -4072,6 +4629,7 @@
         "DreamCraft3D++: Efficient Hierarchical 3D Generation with Multi-Plane Reconstruction Model",
         "DreamReward: Text-to-3D Generation with Human Preference",
         "Era3D: High-Resolution Multiview Diffusion using Efficient Row-wise Attention",
+        "Faithful Observation-Grounded 3D Mesh Generation via Latent Forcing",
         "FlexSplat: Flexible Feed-Forward 3D Gaussian Splatting without Point Cloud Correspondence",
         "FreeArt3D: Training-Free Articulated Object Generation using 3D Diffusion",
         "GRM: Large Gaussian Reconstruction Model for Efficient 3D Reconstruction and Generation",
@@ -4101,6 +4659,7 @@
         "Meta 3D Gen",
         "MoCA: Mixture-of-Components Attention for Scalable Compositional 3D Generation",
         "MorphAny3D: Unleashing the Power of Structured Latent in 3D Morphing",
+        "Mosaic4D: Ray-Anchored 4D Mesh Generation",
         "MvDrag3D: Drag-based Creative 3D Editing via Multi-view Generation-Reconstruction Priors",
         "Ouroboros3D: Image-to-3D Generation via 3D-aware Recursive Diffusion",
         "PBR3DGen: A VLM-guided Mesh Generation with High-quality PBR Texture",
@@ -4122,6 +4681,7 @@
         "ScaleDreamer: Scalable Text-to-3D Synthesis with Asynchronous Score Distillation",
         "Shape-for-Motion: Precise and Consistent Video Editing With 3D Proxy",
         "ShapeLLM-Omni: A Native Multimodal LLM for 3D Generation and Understanding",
+        "Splatting the Invisible: Geometry and Appearance Scene Completion from Sparse Views",
         "Step1X-3D: Towards High-Fidelity and Controllable Generation of Textured 3D Assets",
         "TC4D: Trajectory-Conditioned Text-to-4D Generation",
         "Texture Consolidation of Generated Multi-View Renderings",
@@ -4129,6 +4689,7 @@
         "TripoSR: Fast 3D Object Reconstruction from a Single Image",
         "Turbo3D: Ultra-fast Text-to-3D Generation",
         "UltraShape 1.0: High-Fidelity 3D Shape Generation via Scalable Geometric Refinement",
+        "UniFoS: Unifying 3D Foundation Priors with Stereo Geometry for Real-Time Human Gaussian Splatting",
         "V3D: Video Diffusion Models are Effective 3D Generators",
         "VGGT-Edit: Feed-forward Native 3D Scene Editing with Residual Field Prediction",
         "VolFill: Single-View Amodal 3D Scene Reconstruction with Volumetric Flow Matching",
@@ -4141,6 +4702,7 @@
         "00587707f75d14eb634b36f32df2b1c65f3d7759",
         "007ff8016347c37b7f8388aa9f0045b584bcf72d",
         "00d3c25193aa2d08b954ba769734689051aa1e82",
+        "0110fb0a8ddcbd35b6ac1ad00d9bb48afd559252",
         "03ebe0fb80d3253a5231d0f1cbac7f3f20fa3aec",
         "07872e982047f0f0aea7e7ae9e2deb5b248ac154",
         "0b884b888f2ecd4d0c426e606419c7b7e66bb014",
@@ -4167,6 +4729,7 @@
         "49f171a85242c21c620b8b4e8699271461ffdec4",
         "505d165f3f2cb1ecae156bad3f061d30f3a1b083",
         "529e62cae04d3d7b458392033ba12d65c3444253",
+        "54432e68bbdaa55062af4834ed85c756defec1b4",
         "553fd3891aaa51991b277a175aeff3e363508aab",
         "58deeb11dc024962b1810952a946027f402ddb71",
         "59cdaccfa70dd663c4a57291c4d502bea31745ed",
@@ -4177,6 +4740,7 @@
         "7285a63958bc8cdd4e7617f0b8b8838a01b6c8f6",
         "7300f2653b712d9339f9c33dcb5f20e03cba22c2",
         "7526847635f6c717c5e4ef016bb67f1ebf39ff13",
+        "76a0f6ac89fced18aefd62acf1790d93e2c61abb",
         "78dcc7b4d647dd0f59f5cba64aefbc76c9c84e1e",
         "798d058dc271d01270ae71d3d4b018ecdfd5b1e6",
         "7e26a8e75512251befc9a7956aebbb35d235998b",
@@ -4188,6 +4752,7 @@
         "8978a4a0c546bd41dd2a964e6fe850d3e6ae8f5b",
         "94cb7880f208d15b5c7daf82b8fa8425c2cfebe2",
         "961408fc53c3b1af2739e67f77256ecd2ae57b1b",
+        "96f29a55a6fcaf4c0f1863f04835b1be991d390b",
         "994aea8f92e94f168c65a1560f67653947c47fa1",
         "9d4de53b20c0cccb1372f22a4c43c8cfd5da3e94",
         "9db25ca30dcc8aa75c034ccaee0f6ee2ca934956",
@@ -4218,6 +4783,7 @@
         "e4c05642ff51a69f251a38dfa6877ad1111f2f7a",
         "e6cb30effd90d563bc680430ecc1317842d33b6e",
         "e6efd64e79ff08bddd7f48e3bb2b8567803b370e",
+        "e9aadec45c975b34ce931c71af2ec2809e680d10",
         "eb6ca77d28285c95ac370052deda4a53f65e05e6",
         "f220a751a573ff74b97e26624f36873080d4a3a9",
         "f445188827232185779fe19e5b3cbf9b276d03c1",
@@ -4918,10 +5484,11 @@
       "semanticScholarPaperId": "eb2cbd12f749f14716296f7f415e921562c9079b",
       "semanticScholarTitle": "LRM: Large Reconstruction Model for Single Image to 3D",
       "publicationDate": "2023-11-08",
-      "internalCitationCount": 96,
+      "internalCitationCount": 104,
       "citedBy": [
         "3DTopia-XL: Scaling High-quality 3D Asset Generation via Primitive Diffusion",
         "4D-fy: Text-to-4D Generation Using Hybrid Score Distillation Sampling",
+        "4DAnything: Generalizable Feed-Forward 4D Reconstruction In-The-Wild",
         "ABot-Earth 0.5: Generative 3D Earth Model",
         "AGG: Amortized Generative 3D Gaussians for Single Image to 3D",
         "AHOY! Animatable Humans under Occlusion from YouTube Videos with Gaussian Splatting and Video Diffusion Priors",
@@ -4949,6 +5516,7 @@
         "Era3D: High-Resolution Multiview Diffusion using Efficient Row-wise Attention",
         "Feedforward 3D Editing via Text-Steerable Image-to-3D",
         "FreeArt3D: Training-Free Articulated Object Generation using 3D Diffusion",
+        "GAMMA: A Feed-Forward 4D Gaussian Reconstruction Model for Novel View Synthesis of Monocular Videos",
         "GRM: Large Gaussian Reconstruction Model for Efficient 3D Reconstruction and Generation",
         "GVGEN: Text-to-3D Generation with Volumetric Representation",
         "Gamba: Marry Gaussian Splatting with Mamba for single view 3D reconstruction",
@@ -4979,12 +5547,16 @@
         "Meta 3D Gen",
         "Mira-Scene: Pixel-Aligned Layouts for Generative 3D Scene Reconstruction",
         "MoCA: Mixture-of-Components Attention for Scalable Compositional 3D Generation",
+        "MoWorld-1.5: A Reconstruction-Native World Model for Navigable 3D Worlds",
         "MorphAny3D: Unleashing the Power of Structured Latent in 3D Morphing",
+        "Mosaic4D: Ray-Anchored 4D Mesh Generation",
         "NAMVIS: Next-Scale Autoregressive Multi-View Image Synthesis",
+        "NeuSOGA2.5D: Multi-View Neuro-Symbolic Implicit Geometric Abstraction",
         "Objaverse++: Curated 3D Object Dataset with Quality Annotations",
         "Ouroboros3D: Image-to-3D Generation via 3D-aware Recursive Diffusion",
         "PBR3DGen: A VLM-guided Mesh Generation with High-quality PBR Texture",
         "PRISM: Feed-Forward Single-Image 3D Reconstruction via Geometric Warp-Residual Modeling",
+        "PanoWorld 2.0: Closing the Loop for Whole-House Reconstruction and Generation",
         "Phidias: A Generative Model for Creating 3D Content from Text, Image, and 3D Conditions with Reference-Augmented Diffusion",
         "PixGR: Pixel-Space Generative Decoding for Fast Feed-Forward 3D Reconstruction",
         "Pixal3D: Pixel-Aligned 3D Generation from Images",
@@ -5000,6 +5572,7 @@
         "ScaleDreamer: Scalable Text-to-3D Synthesis with Asynchronous Score Distillation",
         "ShapeLLM-Omni: A Native Multimodal LLM for 3D Generation and Understanding",
         "Sharp-It: A Multi-view to Multi-view Diffusion Model for 3D Synthesis and Manipulation",
+        "Splatting the Invisible: Geometry and Appearance Scene Completion from Sparse Views",
         "Stable Virtual Camera: Generative View Synthesis with Diffusion Models",
         "Step1X-3D: Towards High-Fidelity and Controllable Generation of Textured 3D Assets",
         "StereoSplat+: Feed-Forward Stereo Gaussian Splatting with Diffusion-Assisted Progressive Inference",
@@ -5010,6 +5583,7 @@
         "TripoSR: Fast 3D Object Reconstruction from a Single Image",
         "Turbo3D: Ultra-fast Text-to-3D Generation",
         "UltraShape 1.0: High-Fidelity 3D Shape Generation via Scalable Geometric Refinement",
+        "UniFoS: Unifying 3D Foundation Priors with Stereo Geometry for Real-Time Human Gaussian Splatting",
         "V3D: Video Diffusion Models are Effective 3D Generators",
         "VolFill: Single-View Amodal 3D Scene Reconstruction with Volumetric Flow Matching",
         "Wonder3D++: Cross-Domain Diffusion for High-Fidelity 3D Generation From a Single Image",
@@ -5020,6 +5594,7 @@
       "citedByIds": [
         "007ff8016347c37b7f8388aa9f0045b584bcf72d",
         "00d3c25193aa2d08b954ba769734689051aa1e82",
+        "0110fb0a8ddcbd35b6ac1ad00d9bb48afd559252",
         "03e2cfa44b64489fb98f09dfbd940043fbef90ad",
         "07872e982047f0f0aea7e7ae9e2deb5b248ac154",
         "0ae390462f72ec4b7ea2e66fd0d43922667c7ca8",
@@ -5027,8 +5602,10 @@
         "0ecb340140fb81b4a114a6cbc7fac00129ff3231",
         "0f449b304095bf7498d63aee7d89aaa26b107b87",
         "11665dbecb17ef4d3d71b75b8666ce0e61bd43fa",
+        "118d45c80fff8d97bc41e685d22ccc47d9ac3b34",
         "1f50fb9fffe17d660c8eaceb5f0fac8fd8bc071d",
         "1f7b8b462af062f7f80cbcda4bb80e097e3f8e1f",
+        "2029aa3347c118c1b8086feef469dd9bdb96ebf3",
         "2177967931f395f88faa630019e3cd9b1831ffc1",
         "2370c14e3090893a935f8bddd45f8cdef0265dc9",
         "25bd8267e37f3e9e55274eb9c26b10926c36fdcb",
@@ -5047,6 +5624,7 @@
         "4f7af27daff614eb4e7c58461743f6405f7c265f",
         "505d165f3f2cb1ecae156bad3f061d30f3a1b083",
         "529e62cae04d3d7b458392033ba12d65c3444253",
+        "54432e68bbdaa55062af4834ed85c756defec1b4",
         "57fbaa61633e911f5c59517836fcb312e72d8858",
         "59cdaccfa70dd663c4a57291c4d502bea31745ed",
         "69fa358ca1680ff2779477bdab2f42851c2499ca",
@@ -5065,6 +5643,7 @@
         "8978a4a0c546bd41dd2a964e6fe850d3e6ae8f5b",
         "94cb7880f208d15b5c7daf82b8fa8425c2cfebe2",
         "961408fc53c3b1af2739e67f77256ecd2ae57b1b",
+        "96f29a55a6fcaf4c0f1863f04835b1be991d390b",
         "989071b209da57f5764ec404d4a3352173f5a1c3",
         "9d4de53b20c0cccb1372f22a4c43c8cfd5da3e94",
         "9db25ca30dcc8aa75c034ccaee0f6ee2ca934956",
@@ -5079,6 +5658,7 @@
         "af13859b699d9c57fe469e111b176019d5ac9eff",
         "b05dfae80f8c07e15b701381e2bce91bb3f69d1d",
         "b068f56f94c74340160a15caa9e0d2f0c72ffb79",
+        "b2ad47b08e4cb35ea5c045101151035bd2a79ffc",
         "ba4f5ac55d1f9d6460f6bb93104ce04bfecdb311",
         "bbf0b6159db80814996bba8f8b4fd1492dfee00d",
         "bbf0c32daf7032726299156442b1782b7c1e5d18",
@@ -5103,6 +5683,7 @@
         "e4c05642ff51a69f251a38dfa6877ad1111f2f7a",
         "e6cb30effd90d563bc680430ecc1317842d33b6e",
         "e6efd64e79ff08bddd7f48e3bb2b8567803b370e",
+        "e9aadec45c975b34ce931c71af2ec2809e680d10",
         "eb6ca77d28285c95ac370052deda4a53f65e05e6",
         "ecb830b1690a4e9a2e2fa0ba2b18aa3d0b27bcf9",
         "f03a7a6d40afbe662a6023dc59e13f0f2ba97f46",
@@ -5113,7 +5694,8 @@
         "faf56cbe01e459829d887e76ff7a2ce55ce7bdce",
         "fbf78c26ff88a30aa8c1c899837c729fe6d088e7",
         "fd84ff9fc88bdfb8f683b789b37a3bdef1833c95",
-        "ff0baeb316df06d017f381c80a2c3aa6399fe938"
+        "ff0baeb316df06d017f381c80a2c3aa6399fe938",
+        "ff35ceb18ba1d68395773513c5fbe3e2fa12e2f5"
       ]
     },
     {
@@ -6233,7 +6815,7 @@
       "semanticScholarPaperId": "9aa01997226b5c4d705ae2e2f52c32681006654b",
       "semanticScholarTitle": "MVDream: Multi-view Diffusion for 3D Generation",
       "publicationDate": "2023-08-31",
-      "internalCitationCount": 131,
+      "internalCitationCount": 133,
       "citedBy": [
         "3DCarGen: Scalable 3D Car Generation via 3D-consistent Multi-view Synthesis",
         "3DTopia-XL: Scaling High-quality 3D Asset Generation via Primitive Diffusion",
@@ -6316,6 +6898,7 @@
         "MeshFormer: High-Quality Mesh Generation with 3D-Guided Reconstruction Model",
         "MeshRipple: Structured Autoregressive Generation of Artist-Meshes",
         "Meta 3D Gen",
+        "MoWorld-1.5: A Reconstruction-Native World Model for Navigable 3D Worlds",
         "MvDrag3D: Drag-based Creative 3D Editing via Multi-view Generation-Reconstruction Priors",
         "NAMVIS: Next-Scale Autoregressive Multi-View Image Synthesis",
         "NeuSEditor: From Multi-View Images to Text-Guided Neural Surface Edits",
@@ -6358,6 +6941,7 @@
         "The More You See in 2D, the More You Perceive in 3D",
         "TripoSR: Fast 3D Object Reconstruction from a Single Image",
         "Turbo3D: Ultra-fast Text-to-3D Generation",
+        "UltraTex: Aligning Physical Knowledge for High-Fidelity PBR Texture Generation",
         "V3D: Video Diffusion Models are Effective 3D Generators",
         "View-adaptive renderer for view-consistent 2D-to-3D generation",
         "VolFill: Single-View Amodal 3D Scene Reconstruction with Volumetric Flow Matching",
@@ -6397,6 +6981,7 @@
         "24959b24a4cd85becf1bad50ace1f58fa6109d1c",
         "2574a85178d9d13d447b55cb856d3b1f124cb28e",
         "25bde4c7c216b1be80dabbfa4b5cd07f0a5544f5",
+        "2b3901e98e5be8e157b7fe19edd9ddc3a90fe12e",
         "2d88ce8d79035244c0babf5e45a441ab2b24ba10",
         "34276d30da30285f4ad348848ec746457730899a",
         "3c13686750c9b2541bff9567ea440c96df810764",
@@ -6453,6 +7038,7 @@
         "b00da7bbf32490b6da94c4bfdf1724fb86dce0c4",
         "b0109b3dc52ff158e25e3fb0718b13c4401354fd",
         "b05dfae80f8c07e15b701381e2bce91bb3f69d1d",
+        "b2ad47b08e4cb35ea5c045101151035bd2a79ffc",
         "b41944dbf5833dd4e6db4aee05ab4fbd60398397",
         "b564d3673bbe1258b77dab5b6b4144bb40fdd399",
         "b62b63a87738f53020540639a5de164f47a84287",
@@ -6508,16 +7094,18 @@
       "semanticScholarPaperId": "6bcc6ab9c28805d4067e99b2cdc7524550fe80e1",
       "semanticScholarTitle": "PointLLM: Empowering Large Language Models to Understand Point Clouds",
       "publicationDate": "2023-08-31",
-      "internalCitationCount": 3,
+      "internalCitationCount": 4,
       "citedBy": [
         "Hunyuan3D-Buffalo 1.0: A Unified Multimodal Model for Scalable 3D Generation, Understanding, and Editing",
+        "ReflectScene:MLLM-Guided Closed-Loop Diffusion for 3D Indoor Scene Generation",
         "Scalable 3D Captioning with Pretrained Models",
         "ShapeLLM-Omni: A Native Multimodal LLM for 3D Generation and Understanding"
       ],
       "citedByIds": [
         "2370c14e3090893a935f8bddd45f8cdef0265dc9",
         "4279a38a098d1d359881b73c6a88a112fe93443a",
-        "b6501632e0ba3d0db57dec57be1ad1b27eff4812"
+        "b6501632e0ba3d0db57dec57be1ad1b27eff4812",
+        "fd88885e3a0c5d97453f73bef7844b2caad407a2"
       ]
     },
     {
@@ -7428,7 +8016,7 @@
       "semanticScholarPaperId": "c5e9fd131cde68c218d0ea69cd617a67c7f35d42",
       "semanticScholarTitle": "ProlificDreamer: High-Fidelity and Diverse Text-to-3D Generation with Variational Score Distillation",
       "publicationDate": "2023-05-25",
-      "internalCitationCount": 167,
+      "internalCitationCount": 169,
       "citedBy": [
         "2L3: Lifting Imperfect Generated 2D Images into Accurate 3D",
         "3D-GPT: Procedural 3D Modeling with Large Language Models",
@@ -7535,6 +8123,7 @@
         "Meta 3D Gen",
         "MetaDreamer: Efficient Text-to-3D Creation With Disentangling Geometry and Texture",
         "Mira-Scene: Pixel-Aligned Layouts for Generative 3D Scene Reconstruction",
+        "MoWorld-1.5: A Reconstruction-Native World Model for Navigable 3D Worlds",
         "MultiCube: Compositional 3D Generation With Part-Level Semantic and Spatial Control",
         "NANO3D: A Training-Free Approach for Efficient 3D Editing Without Masks",
         "Native3D: End-to-End 3D Scene Generation via Unified Mesh-Texture Modeling and Semantic Alignment",
@@ -7588,6 +8177,7 @@
         "TripoSR: Fast 3D Object Reconstruction from a Single Image",
         "Turbo3D: Ultra-fast Text-to-3D Generation",
         "UltraShape 1.0: High-Fidelity 3D Shape Generation via Scalable Geometric Refinement",
+        "UltraTex: Aligning Physical Knowledge for High-Fidelity PBR Texture Generation",
         "V3D: Video Diffusion Models are Effective 3D Generators",
         "VP3D: Unleashing 2D Visual Prompt for Text-to-3D Generation",
         "Wonder3D++: Cross-Domain Diffusion for High-Fidelity 3D Generation From a Single Image",
@@ -7625,6 +8215,7 @@
         "2370c14e3090893a935f8bddd45f8cdef0265dc9",
         "24879ad945888cf34fb5880e98e085c935a379b7",
         "25bde4c7c216b1be80dabbfa4b5cd07f0a5544f5",
+        "2b3901e98e5be8e157b7fe19edd9ddc3a90fe12e",
         "2b94785cbfd865a01cc68d7d4c7500b710e5e2fb",
         "2c6392491b6a942e08db46c8fff0ef5ba1fd9de8",
         "303f466fb823112f79a9f36637c7084dd8363fc5",
@@ -7704,6 +8295,7 @@
         "b0109b3dc52ff158e25e3fb0718b13c4401354fd",
         "b1c1ced6819be8cf2005fb38015184a3a3bbe542",
         "b2201d0cd00b8b1058bf684d166d50a0f8989cfd",
+        "b2ad47b08e4cb35ea5c045101151035bd2a79ffc",
         "b564d3673bbe1258b77dab5b6b4144bb40fdd399",
         "b62b63a87738f53020540639a5de164f47a84287",
         "b6501632e0ba3d0db57dec57be1ad1b27eff4812",
@@ -8214,7 +8806,7 @@
       "semanticScholarPaperId": "cf923fb70bbad20c485cef355444a08096747f68",
       "semanticScholarTitle": "Generative Novel View Synthesis with 3D-Aware Diffusion Models",
       "publicationDate": "2023-04-05",
-      "internalCitationCount": 40,
+      "internalCitationCount": 41,
       "citedBy": [
         "2L3: Lifting Imperfect Generated 2D Images into Accurate 3D",
         "3DCarGen: Scalable 3D Car Generation via 3D-consistent Multi-view Synthesis",
@@ -8227,6 +8819,7 @@
         "EpiDiff: Enhancing Multi-View Synthesis via Localized Epipolar-Constrained Diffusion",
         "GRM: Large Gaussian Reconstruction Model for Efficient 3D Reconstruction and Generation",
         "Generic 3D Diffusion Adapter Using Controlled Multi-View Editing",
+        "GeoFix: Repairing Sparse-View 3DGS Renders with Multi-View Geometric Diffusion",
         "Geometry-Aware Diffusion Models for Multiview Scene Inpainting",
         "HarmonyView: Harmonizing Consistency and Diversity in One-Image-to-3D",
         "High-Quality 3D Creation From a Single Image Using Subject-Specific Knowledge Prior",
@@ -8294,6 +8887,7 @@
         "ea39730491904a07a6aefb5695067078363999d4",
         "eb6ca77d28285c95ac370052deda4a53f65e05e6",
         "f46fe824ff7754b127517b27f3045e23f3287afe",
+        "f7d91d6088a427d0b8b56f1788829cbb90c2b55c",
         "fc628f68fdc21443c6e0239b6d06f81b450594df",
         "fcd0de4066d93fa3822a14898008fa2dd99f7be6",
         "fd84ff9fc88bdfb8f683b789b37a3bdef1833c95",
@@ -8611,7 +9205,7 @@
       "semanticScholarPaperId": "95aa6fa4e42387561cff22378348d528adea37f2",
       "semanticScholarTitle": "Text2Room: Extracting Textured 3D Meshes from 2D Text-to-Image Models",
       "publicationDate": "2023-03-21",
-      "internalCitationCount": 32,
+      "internalCitationCount": 33,
       "citedBy": [
         "AnchoredDream: Zero-Shot 360° Indoor Scene Generation from a Single View via Geometric Grounding",
         "ArtiScene: Language-Driven Artistic 3D Scene Generation Through Image Intermediary",
@@ -8629,6 +9223,7 @@
         "Lyra: Generative 3D Scene Reconstruction via Video Diffusion Model Self-Distillation",
         "MVDiffusion: Enabling Holistic Multi-view Image Generation with Correspondence-Aware Diffusion",
         "Magic123: One Image to High-Quality 3D Object Generation Using Both 2D and 3D Diffusion Priors",
+        "MoWorld-1.5: A Reconstruction-Native World Model for Navigable 3D Worlds",
         "Progressive Rendering Distillation: Adapting Stable Diffusion for Instant Text-to-Mesh Generation without 3D Data",
         "ProlificDreamer: High-Fidelity and Diverse Text-to-3D Generation with Variational Score Distillation",
         "RealmDreamer: Text-Driven 3D Scene Generation with Inpainting and Depth Diffusion",
@@ -8669,6 +9264,7 @@
         "9ef85990a4c440b73e0c528b28811c067904de49",
         "a55de8fa62869389ee3e84a10c4f9476d38d640b",
         "afd078249f3137290cfffc5ba258211ba8e1f920",
+        "b2ad47b08e4cb35ea5c045101151035bd2a79ffc",
         "b41944dbf5833dd4e6db4aee05ab4fbd60398397",
         "b71cffc1228d65f8697242677c4122212c08a60d",
         "c1bd6c981c946b1954bfe75b38397eaa2cc61c7f",
@@ -8688,12 +9284,13 @@
       "semanticScholarPaperId": "2c70684973bc4d7b6f8404a647b8031c4d3c8383",
       "semanticScholarTitle": "Zero-1-to-3: Zero-shot One Image to 3D Object",
       "publicationDate": "2023-03-20",
-      "internalCitationCount": 177,
+      "internalCitationCount": 182,
       "citedBy": [
         "2L3: Lifting Imperfect Generated 2D Images into Accurate 3D",
         "3DCarGen: Scalable 3D Car Generation via 3D-consistent Multi-view Synthesis",
         "3DreamBooth: High-Fidelity 3D Subject-Driven Video Generation Model",
         "4D-fy: Text-to-4D Generation Using Hybrid Score Distillation Sampling",
+        "4DAnything: Generalizable Feed-Forward 4D Reconstruction In-The-Wild",
         "AGG: Amortized Generative 3D Gaussians for Single Image to 3D",
         "ATT3D: Amortized Text-to-3D Object Synthesis",
         "Alignment Is All You Need For X-to-4D Generation",
@@ -8734,6 +9331,7 @@
         "EpiDiff: Enhancing Multi-View Synthesis via Localized Epipolar-Constrained Diffusion",
         "Era3D: High-Resolution Multiview Diffusion using Efficient Row-wise Attention",
         "FlashTex: Fast Relightable Mesh Texturing with LightControlNet",
+        "Free360Head: Continuous-View Full-Head Generation via 3D-Aware Guidance",
         "FreeArt3D: Training-Free Articulated Object Generation using 3D Diffusion",
         "GAE: Learning a Geometry-Native Latent Space for 3D-Consistent World Generation",
         "GRM: Large Gaussian Reconstruction Model for Efficient 3D Reconstruction and Generation",
@@ -8745,6 +9343,7 @@
         "Generative Novel View Synthesis with 3D-Aware Diffusion Models",
         "Generic 3D Diffusion Adapter Using Controlled Multi-View Editing",
         "GeoFace: Consistent Multi-View Face Generation with Geometry-Constrained Diffusion",
+        "GeoFix: Repairing Sparse-View 3DGS Renders with Multi-View Geometric Diffusion",
         "Geometry Image Diffusion: Fast and Data-Efficient Text-to-3D with Image-Based Surface Representation",
         "Geometry-Aware Diffusion Models for Multiview Scene Inpainting",
         "Hallo4D: Multi-Modal Hallucination Mitigation for Consistent Spatio-Temporal Generation",
@@ -8791,6 +9390,7 @@
         "MeshUp: Multi-Target Mesh Deformation via Blended Score Distillation",
         "Meta 3D Gen",
         "MetaDreamer: Efficient Text-to-3D Creation With Disentangling Geometry and Texture",
+        "MoWorld-1.5: A Reconstruction-Native World Model for Navigable 3D Worlds",
         "MultiCube: Compositional 3D Generation With Part-Level Semantic and Spatial Control",
         "NAMVIS: Next-Scale Autoregressive Multi-View Image Synthesis",
         "NeuSEditor: From Multi-View Images to Text-Guided Neural Surface Edits",
@@ -8858,6 +9458,7 @@
         "VP3D: Unleashing 2D Visual Prompt for Text-to-3D Generation",
         "View-adaptive renderer for view-consistent 2D-to-3D generation",
         "VolFill: Single-View Amodal 3D Scene Reconstruction with Volumetric Flow Matching",
+        "WaveView: The Novel View Is in the Noise",
         "Wonder3D++: Cross-Domain Diffusion for High-Fidelity 3D Generation From a Single Image",
         "WonderHuman: Hallucinating Unseen Parts in Dynamic 3D Human Reconstruction",
         "Wonderland: Navigating 3D Scenes From a Single Image",
@@ -8871,6 +9472,7 @@
       "citedByIds": [
         "007ff8016347c37b7f8388aa9f0045b584bcf72d",
         "00d3c25193aa2d08b954ba769734689051aa1e82",
+        "0110fb0a8ddcbd35b6ac1ad00d9bb48afd559252",
         "03e2cfa44b64489fb98f09dfbd940043fbef90ad",
         "05782b157d5468c08de9dbde9635ee9902f40b60",
         "071c61e03737de1297c07d6bae6aa9c8a2a669c7",
@@ -8976,6 +9578,7 @@
         "a45db9969eed2af31345eea3b9b23c4a180e06fd",
         "a55de8fa62869389ee3e84a10c4f9476d38d640b",
         "a7fc93336d227bdb5d75966cc4555c62b501f26d",
+        "a89244e034c5edec5cc5fa951f1eda2835f15e97",
         "abb90417b9f4f7783873494237ab3cc7dc0086c5",
         "ac1c6ed84bdbe6d592ce594b1e4a2e0e1118bda9",
         "afcfa12b0e922c8b9b7f811e08d9526721462edf",
@@ -8986,6 +9589,7 @@
         "b19ca192a5bebbc3473be61989baf085ff21daa5",
         "b1c1ced6819be8cf2005fb38015184a3a3bbe542",
         "b2201d0cd00b8b1058bf684d166d50a0f8989cfd",
+        "b2ad47b08e4cb35ea5c045101151035bd2a79ffc",
         "b5cb6f50c20b1ecc5e8bb1af9611527f9a23184d",
         "b62b63a87738f53020540639a5de164f47a84287",
         "b71cffc1228d65f8697242677c4122212c08a60d",
@@ -8997,6 +9601,7 @@
         "be5b7cb14ae8dd3f248eac09927396371f6fce4a",
         "bef2647d7eef07049baf63caa7952eb127a10fe2",
         "c22ef963b2388cdbbfcc7a00b24f68710a7febd2",
+        "c530c641473b0d8245358a8fea71739982774192",
         "c59a8dea5fd9570d0c4205eef9ced6fe2ee1e9aa",
         "c5bcd7134757192efe04c94a50037ed053e090b7",
         "c5e9fd131cde68c218d0ea69cd617a67c7f35d42",
@@ -9041,6 +9646,7 @@
         "f6734767dc4eb03caf3286b46faf16bf1469795c",
         "f6942b91a072028b07981dc843c8ccda9e06a094",
         "f6dfb1e9539f3f50ffc8fe3ebae318d4607b098f",
+        "f7d91d6088a427d0b8b56f1788829cbb90c2b55c",
         "faf56cbe01e459829d887e76ff7a2ce55ce7bdce",
         "fbf78c26ff88a30aa8c1c899837c729fe6d088e7",
         "fc628f68fdc21443c6e0239b6d06f81b450594df",
@@ -9439,7 +10045,7 @@
       "semanticScholarPaperId": "5affc264027ec9fc95709c059613333b946cf271",
       "semanticScholarTitle": "TEXTure: Text-Guided Texturing of 3D Shapes",
       "publicationDate": "2023-02-03",
-      "internalCitationCount": 60,
+      "internalCitationCount": 61,
       "citedBy": [
         "AvatarVerse: High-quality & Stable 3D Avatar Creation from Text and Pose",
         "CasTex: Cascaded Text-to-Texture Synthesis via Explicit Texture Maps and Physically-Based Shading",
@@ -9464,6 +10070,7 @@
         "InTeX: Interactive Text-to-texture Synthesis via Unified Depth-aware Inpainting",
         "Ink3D: Sculpting 3D Assets with Extremely Complex Textures via Video Generative Models",
         "InseRF: Text-Driven Generative Object Insertion in Neural 3D Scenes",
+        "Let It Glow: Controllable Emissification of Non-Emissive Textured 3D Assets with Video Diffusion Priors",
         "MV2UV: Generating High-quality UV Texture Maps with Multiview Prompts",
         "MVPaint: Synchronized Multi-View Diffusion for Painting Anything 3D",
         "Magic123: One Image to High-Quality 3D Object Generation Using Both 2D and 3D Diffusion Priors",
@@ -9562,7 +10169,8 @@
         "e5389acae799cc712366cd58214d8d932b731fb1",
         "f220a751a573ff74b97e26624f36873080d4a3a9",
         "f46fe824ff7754b127517b27f3045e23f3287afe",
-        "fb47ea183e19247def4029c141bed9ad73b36b26"
+        "fb47ea183e19247def4029c141bed9ad73b36b26",
+        "ffa21c47e9d705c8d5e176ce046b8b26bbfc424f"
       ]
     },
     {
@@ -9572,7 +10180,7 @@
       "semanticScholarPaperId": "45ce01446a0b85e84aa29c3209f25e0844a1cd45",
       "semanticScholarTitle": "SceneScape: Text-Driven Consistent Scene Generation",
       "publicationDate": "2023-02-02",
-      "internalCitationCount": 21,
+      "internalCitationCount": 22,
       "citedBy": [
         "ABot-3DWorld 0: A Universal World Model to Explore Any 3D Space",
         "ArtiScene: Language-Driven Artistic 3D Scene Generation Through Image Intermediary",
@@ -9584,6 +10192,7 @@
         "I2V3D: Controllable Image-to-Video Generation with 3D Guidance",
         "Inpaint3D: 3D Scene Content Generation using 2D Inpainting Diffusion",
         "MVDiffusion: Enabling Holistic Multi-view Image Generation with Correspondence-Aware Diffusion",
+        "MoWorld-1.5: A Reconstruction-Native World Model for Navigable 3D Worlds",
         "RealmDreamer: Text-Driven 3D Scene Generation with Inpainting and Depth Diffusion",
         "RoamScene3D: Immersive Text-to-3D Scene Generation via Adaptive Object-aware Roaming",
         "SceneCraft: Layout-Guided 3D Scene Generation",
@@ -9614,6 +10223,7 @@
         "8ae2065e10c7be9955de9c9d11d623b8ad2efd43",
         "95aa6fa4e42387561cff22378348d528adea37f2",
         "9ef85990a4c440b73e0c528b28811c067904de49",
+        "b2ad47b08e4cb35ea5c045101151035bd2a79ffc",
         "b41944dbf5833dd4e6db4aee05ab4fbd60398397",
         "b71cffc1228d65f8697242677c4122212c08a60d",
         "c2768bb042df122cd018701315f28b3035100225",
@@ -10123,7 +10733,7 @@
       "semanticScholarPaperId": "b4ece600c6dadd41b0b38d8359ce8e5b544305a9",
       "semanticScholarTitle": "SparseFusion: Distilling View-Conditioned Diffusion for 3D Reconstruction",
       "publicationDate": "2022-12-01",
-      "internalCitationCount": 29,
+      "internalCitationCount": 30,
       "citedBy": [
         "Bolt3D: Generating 3D Scenes in Seconds",
         "CAD : Photorealistic 3D Generation via Adversarial Distillation",
@@ -10139,6 +10749,7 @@
         "Isotropic3D: Image-to-3D Generation Based on a Single CLIP Embedding",
         "MVDream: Multi-view Diffusion for 3D Generation",
         "NerfDiff: Single-image View Synthesis with NeRF-guided Distillation from 3D-aware Diffusion",
+        "NeuSOGA2.5D: Multi-View Neuro-Symbolic Implicit Geometric Abstraction",
         "Novel View Synthesis with Diffusion Models",
         "One-2-3-45++: Fast Single Image to 3D Objects with Consistent Multi-View Generation and 3D Diffusion",
         "One-2-3-45: Any Single Image to 3D Mesh in 45 Seconds without Per-Shape Optimization",
@@ -10184,7 +10795,8 @@
         "cf923fb70bbad20c485cef355444a08096747f68",
         "daf3b117f789b2b95223e58592979fb57627515e",
         "f34034806797341a9400f4bd0ce9d327e258c26d",
-        "fcd0de4066d93fa3822a14898008fa2dd99f7be6"
+        "fcd0de4066d93fa3822a14898008fa2dd99f7be6",
+        "ff35ceb18ba1d68395773513c5fbe3e2fa12e2f5"
       ]
     },
     {
@@ -10576,7 +11188,7 @@
       "semanticScholarPaperId": "bdf4af8311637c681904e71cf50f96fd0026f578",
       "semanticScholarTitle": "Magic3D: High-Resolution Text-to-3D Content Creation",
       "publicationDate": "2022-11-18",
-      "internalCitationCount": 204,
+      "internalCitationCount": 205,
       "citedBy": [
         "2L3: Lifting Imperfect Generated 2D Images into Accurate 3D",
         "3D-GPT: Procedural 3D Modeling with Large Language Models",
@@ -10696,6 +11308,7 @@
         "Meta 3D Gen",
         "MetaDreamer: Efficient Text-to-3D Creation With Disentangling Geometry and Texture",
         "Michelangelo: Conditional 3D Shape Generation based on Shape-Image-Text Aligned Latent Representation",
+        "MoWorld-1.5: A Reconstruction-Native World Model for Navigable 3D Worlds",
         "MultiCube: Compositional 3D Generation With Part-Level Semantic and Spatial Control",
         "Native3D: End-to-End 3D Scene Generation via Unified Mesh-Texture Modeling and Semantic Alignment",
         "NerfDiff: Single-image View Synthesis with NeRF-guided Distillation from 3D-aware Diffusion",
@@ -10921,6 +11534,7 @@
         "b19ca192a5bebbc3473be61989baf085ff21daa5",
         "b1c1ced6819be8cf2005fb38015184a3a3bbe542",
         "b2201d0cd00b8b1058bf684d166d50a0f8989cfd",
+        "b2ad47b08e4cb35ea5c045101151035bd2a79ffc",
         "b564d3673bbe1258b77dab5b6b4144bb40fdd399",
         "b62b63a87738f53020540639a5de164f47a84287",
         "b6501632e0ba3d0db57dec57be1ad1b27eff4812",
@@ -11475,7 +12089,7 @@
       "semanticScholarPaperId": "4c94d04afa4309ec2f06bdd0fe3781f91461b362",
       "semanticScholarTitle": "DreamFusion: Text-to-3D using 2D Diffusion",
       "publicationDate": "2022-09-29",
-      "internalCitationCount": 301,
+      "internalCitationCount": 306,
       "citedBy": [
         "2L3: Lifting Imperfect Generated 2D Images into Accurate 3D",
         "3D-GPT: Procedural 3D Modeling with Large Language Models",
@@ -11557,6 +12171,7 @@
         "Feedforward 3D Editing via Text-Steerable Image-to-3D",
         "FlashTex: Fast Relightable Mesh Texturing with LightControlNet",
         "FlowDreamer: Exploring High Fidelity Text-to-3D Generation via Rectified Flow",
+        "Free360Head: Continuous-View Full-Head Generation via 3D-Aware Guidance",
         "FreeArt3D: Training-Free Articulated Object Generation using 3D Diffusion",
         "GALA3D: Towards Text-to-3D Complex Scene Generation via Layout-guided Generative Gaussian Splatting",
         "GAvatar: Animatable 3D Gaussian Avatars with Implicit Mesh Learning",
@@ -11617,6 +12232,7 @@
         "Latent-NeRF for Shape-Guided Generation of 3D Shapes and Textures",
         "LayerGS: Decomposition and Inpainting of Layered 3D Human Avatars via 2D Gaussian Splatting",
         "Let 2D Diffusion Model Know 3D-Consistency for Robust Text-to-3D Generation",
+        "Let It Glow: Controllable Emissification of Non-Emissive Textured 3D Assets with Video Diffusion Priors",
         "LucidDreamer: Towards High-Fidelity Text-to-3D Generation via Interval Score Matching",
         "Lyra 2.0: Explorable Generative 3D Worlds",
         "Lyra: Generative 3D Scene Reconstruction via Video Diffusion Model Self-Distillation",
@@ -11643,7 +12259,9 @@
         "MetaDreamer: Efficient Text-to-3D Creation With Disentangling Geometry and Texture",
         "Michelangelo: Conditional 3D Shape Generation based on Shape-Image-Text Aligned Latent Representation",
         "Mira-Scene: Pixel-Aligned Layouts for Generative 3D Scene Reconstruction",
+        "MoWorld-1.5: A Reconstruction-Native World Model for Navigable 3D Worlds",
         "Monocular Depth Estimation using Diffusion Models",
+        "Mosaic4D: Ray-Anchored 4D Mesh Generation",
         "MultiCube: Compositional 3D Generation With Part-Level Semantic and Spatial Control",
         "MvDrag3D: Drag-based Creative 3D Editing via Multi-view Generation-Reconstruction Priors",
         "NAMVIS: Next-Scale Autoregressive Multi-View Image Synthesis",
@@ -11763,6 +12381,7 @@
         "TripoSR: Fast 3D Object Reconstruction from a Single Image",
         "Turbo3D: Ultra-fast Text-to-3D Generation",
         "UltraShape 1.0: High-Fidelity 3D Shape Generation via Scalable Geometric Refinement",
+        "UltraTex: Aligning Physical Knowledge for High-Fidelity PBR Texture Generation",
         "V3D: Video Diffusion Models are Effective 3D Generators",
         "VP3D: Unleashing 2D Visual Prompt for Text-to-3D Generation",
         "View-adaptive renderer for view-consistent 2D-to-3D generation",
@@ -11834,6 +12453,7 @@
         "273657d54f095ef91ceddedb86c360658d1b012c",
         "284a3190dc175938820d12a2101e3c954c27888b",
         "297f7cfa8b9a9a2cbd43a074927bece889288f3a",
+        "2b3901e98e5be8e157b7fe19edd9ddc3a90fe12e",
         "2b94785cbfd865a01cc68d7d4c7500b710e5e2fb",
         "2c0bb0db7fb8f4d3b3d06bf0b2dd6614cb98fd3e",
         "2c51a8feb13e7fdcb3c0bea5fca9e5b9be1c0853",
@@ -11873,6 +12493,7 @@
         "5356c3dac654854a0842753bcc2e3433dc4a2afd",
         "53974e68d7ea681349e9cd13babb5d511dc86460",
         "5439a10e45bf1af937b1009348fb9582d9c3d640",
+        "54432e68bbdaa55062af4834ed85c756defec1b4",
         "55c5666d18adb604c7fe110ab54dcf3f8b7386b5",
         "56c49786c030a20f3a42a3d335bc30521250cb69",
         "57fbaa61633e911f5c59517836fcb312e72d8858",
@@ -11964,6 +12585,7 @@
         "a45db9969eed2af31345eea3b9b23c4a180e06fd",
         "a55de8fa62869389ee3e84a10c4f9476d38d640b",
         "a7fc93336d227bdb5d75966cc4555c62b501f26d",
+        "a89244e034c5edec5cc5fa951f1eda2835f15e97",
         "a8efa7087fd6d84d5d84fd6c7c7cfb9d7ddb6dce",
         "ab0f990ec3558feffe59e05c2c8073416141a1f5",
         "abb90417b9f4f7783873494237ab3cc7dc0086c5",
@@ -11979,6 +12601,7 @@
         "b19ca192a5bebbc3473be61989baf085ff21daa5",
         "b1c1ced6819be8cf2005fb38015184a3a3bbe542",
         "b2201d0cd00b8b1058bf684d166d50a0f8989cfd",
+        "b2ad47b08e4cb35ea5c045101151035bd2a79ffc",
         "b4ece600c6dadd41b0b38d8359ce8e5b544305a9",
         "b564d3673bbe1258b77dab5b6b4144bb40fdd399",
         "b58913b431b4d114f97996e3934a6b4935784a7e",
@@ -12080,7 +12703,8 @@
         "fcd0de4066d93fa3822a14898008fa2dd99f7be6",
         "fd84ff9fc88bdfb8f683b789b37a3bdef1833c95",
         "fefe5ccb33c99b1f6ad00c9dd5851869798be4cb",
-        "ff0baeb316df06d017f381c80a2c3aa6399fe938"
+        "ff0baeb316df06d017f381c80a2c3aa6399fe938",
+        "ffa21c47e9d705c8d5e176ce046b8b26bbfc424f"
       ]
     },
     {
@@ -12090,7 +12714,7 @@
       "semanticScholarPaperId": "8941e477b2f39eb92712f04400412da60d349ec1",
       "semanticScholarTitle": "CLIP-Mesh: Generating textured meshes from text using pretrained image-text models",
       "publicationDate": "2022-03-24",
-      "internalCitationCount": 73,
+      "internalCitationCount": 74,
       "citedBy": [
         "3D-GPT: Procedural 3D Modeling with Large Language Models",
         "ATT3D: Amortized Text-to-3D Object Synthesis",
@@ -12160,6 +12784,7 @@
         "TextDeformer: Geometry Manipulation using Text Guidance",
         "TextMesh: Generation of Realistic 3D Meshes From Text Prompts",
         "Texture Generation on 3D Meshes with Point-UV Diffusion",
+        "UltraTex: Aligning Physical Knowledge for High-Fidelity PBR Texture Generation",
         "Understanding Pure CLIP Guidance for Voxel Grid NeRF Models",
         "V3D: Video Diffusion Models are Effective 3D Generators",
         "X-Dreamer: Creating High-quality 3D Content by Bridging the Domain Gap Between Text-to-2D and Text-to-3D Generation",
@@ -12180,6 +12805,7 @@
         "2222f7e497e9ed59a8dc01996dacd14eef98b464",
         "24959b24a4cd85becf1bad50ace1f58fa6109d1c",
         "2605f0776dcda957fa540f88cdec53badab848b1",
+        "2b3901e98e5be8e157b7fe19edd9ddc3a90fe12e",
         "2c6392491b6a942e08db46c8fff0ef5ba1fd9de8",
         "303f466fb823112f79a9f36637c7084dd8363fc5",
         "31a28938f2d55dcc704ccd23f52049a6558f4326",
@@ -12639,6 +13265,50 @@
       ]
     },
     {
+      "title": "View-Consistent 3D Material Editing with Physically Based Inverse Rendering",
+      "section": "3D Editing, Decomposition & Stylization",
+      "identifier": "ARXIV:2612.25265",
+      "semanticScholarPaperId": "9fa0468874d6f5a09016576ccf66f3b61beb47ed",
+      "semanticScholarTitle": "View-Consistent 3D Material Editing with Physically Based Inverse Rendering",
+      "publicationDate": "2026-12-15",
+      "internalCitationCount": 0,
+      "citedBy": [],
+      "citedByIds": []
+    },
+    {
+      "title": "IntrinsicGrid: Fast Material-Aware 3D Intrinsic Decomposition and Editing on Sparse Voxel Grids",
+      "section": "3D Editing, Decomposition & Stylization",
+      "identifier": "ARXIV:2612.10270",
+      "semanticScholarPaperId": "f9cc8a91e03571c20d451e2e8da6127f87f8fda8",
+      "semanticScholarTitle": "IntrinsicGrid: Fast Material-Aware 3D Intrinsic Decomposition and Editing on Sparse Voxel Grids",
+      "publicationDate": "2026-12-07",
+      "internalCitationCount": 0,
+      "citedBy": [],
+      "citedByIds": []
+    },
+    {
+      "title": "Let It Glow: Controllable Emissification of Non-Emissive Textured 3D Assets with Video Diffusion Priors",
+      "section": "3D Editing, Decomposition & Stylization",
+      "identifier": "ARXIV:2611.37798",
+      "semanticScholarPaperId": "ffa21c47e9d705c8d5e176ce046b8b26bbfc424f",
+      "semanticScholarTitle": "Let It Glow: Controllable Emissification of Non-Emissive Textured 3D Assets with Video Diffusion Priors",
+      "publicationDate": "2026-11-27",
+      "internalCitationCount": 0,
+      "citedBy": [],
+      "citedByIds": []
+    },
+    {
+      "title": "Surf-Style: Surface-Based Scene Stylization",
+      "section": "3D Editing, Decomposition & Stylization",
+      "identifier": "ARXIV:2611.34062",
+      "semanticScholarPaperId": "9d38656aba21af17df634813366b94788822b49b",
+      "semanticScholarTitle": "Surf-Style: Surface-Based Scene Stylization",
+      "publicationDate": "2026-11-25",
+      "internalCitationCount": 0,
+      "citedBy": [],
+      "citedByIds": []
+    },
+    {
       "title": "RouTex: Multi-Reference 3D Texture Generation by Reprogramming Rotary Position Encoding",
       "section": "3D Editing, Decomposition & Stylization",
       "identifier": "ARXIV:2611.06070",
@@ -12836,9 +13506,13 @@
       "semanticScholarPaperId": "d0af86dc95fd74f22076449f9343035cf21ca263",
       "semanticScholarTitle": "Extracting Neural Materials from Multi-view Images",
       "publicationDate": "2026-06-25",
-      "internalCitationCount": 0,
-      "citedBy": [],
-      "citedByIds": []
+      "internalCitationCount": 1,
+      "citedBy": [
+        "View-Consistent 3D Material Editing with Physically Based Inverse Rendering"
+      ],
+      "citedByIds": [
+        "9fa0468874d6f5a09016576ccf66f3b61beb47ed"
+      ]
     },
     {
       "title": "Appearance-Preserving Refinement of Generated 3D Assets for Monochromatic Fabrication",
@@ -12924,19 +13598,25 @@
       "semanticScholarPaperId": "f6942b91a072028b07981dc843c8ccda9e06a094",
       "semanticScholarTitle": "Pixal3D: Pixel-Aligned 3D Generation from Images",
       "publicationDate": "2026-05-11",
-      "internalCitationCount": 7,
+      "internalCitationCount": 10,
       "citedBy": [
         "Coarse3D: Controllable and Faithful Sparse Structure Generation for Image-to-3D",
         "Direct3D-V3: Latent-Free Diffusion Transformers in the Native Voxel Domain",
+        "Faithful Observation-Grounded 3D Mesh Generation via Latent Forcing",
         "GenIA: Generative Reconstruction with Test-Time Input Alignment",
         "GenRecon: Bridging Generative Priors for Multi-View 3D Scene Reconstruction",
+        "Mosaic4D: Ray-Anchored 4D Mesh Generation",
+        "RealRecon: Learning 3D Reconstruction on Real-World Data",
         "ReconPlusGen: Injecting Reconstruction Prior into Multi-view 3D Generation through Noise Inversion and Modulation",
         "T3lescope: Arbitrary-Resolution High-Fidelity Generative Surface Reconstruction from Images",
         "WorldSculpt: Generating Compositional Worlds from Grounded Videos"
       ],
       "citedByIds": [
+        "400ba96dfdb6fcb1a16560ec556151f6ca98edb9",
+        "54432e68bbdaa55062af4834ed85c756defec1b4",
         "59cdaccfa70dd663c4a57291c4d502bea31745ed",
         "63958b8b74bb6e1cc40e07634a74c12011b32715",
+        "76a0f6ac89fced18aefd62acf1790d93e2c61abb",
         "957304867a36e15ec6181d67e37a7b40058bd5a4",
         "961408fc53c3b1af2739e67f77256ecd2ae57b1b",
         "b068f56f94c74340160a15caa9e0d2f0c72ffb79",
@@ -13001,9 +13681,13 @@
       "semanticScholarPaperId": "47f574c6ffa3ced5881a170b5cdffabafea01eab",
       "semanticScholarTitle": "Repurposing 3D Generative Model for Autoregressive Layout Generation",
       "publicationDate": "2026-04-17",
-      "internalCitationCount": 0,
-      "citedBy": [],
-      "citedByIds": []
+      "internalCitationCount": 1,
+      "citedBy": [
+        "ReflectScene:MLLM-Guided Closed-Loop Diffusion for 3D Indoor Scene Generation"
+      ],
+      "citedByIds": [
+        "fd88885e3a0c5d97453f73bef7844b2caad407a2"
+      ]
     },
     {
       "title": "Image-Guided Geometric Stylization of 3D Meshes",
@@ -13023,9 +13707,13 @@
       "semanticScholarPaperId": "30c664670902f210abfdfc8bb016874d39e0fd56",
       "semanticScholarTitle": "GaussianGrow: Geometry-aware Gaussian Growing from 3D Point Clouds with Text Guidance",
       "publicationDate": "2026-04-07",
-      "internalCitationCount": 0,
-      "citedBy": [],
-      "citedByIds": []
+      "internalCitationCount": 1,
+      "citedBy": [
+        "GAMMA: A Feed-Forward 4D Gaussian Reconstruction Model for Novel View Synthesis of Monocular Videos"
+      ],
+      "citedByIds": [
+        "2029aa3347c118c1b8086feef469dd9bdb96ebf3"
+      ]
     },
     {
       "title": "SceneTeract: Agentic Functional Affordances and VLM Grounding in 3D Scenes",
@@ -13084,12 +13772,16 @@
       "semanticScholarPaperId": "ab0f990ec3558feffe59e05c2c8073416141a1f5",
       "semanticScholarTitle": "ArtiFixer: Enhancing and Extending 3D Reconstruction with Auto-Regressive Diffusion Models",
       "publicationDate": "2026-02-28",
-      "internalCitationCount": 1,
+      "internalCitationCount": 3,
       "citedBy": [
+        "Autoregressive View Model",
+        "Coloring Plato's Cave: Generative Single-View 3D Reconstruction from RGB and Two-Bounce LiDAR",
         "SpatialCrafter: Single Image World Modeling with Generative 3D Proxies"
       ],
       "citedByIds": [
-        "5f82990bfede910a100185f536605e912d0245c1"
+        "5f82990bfede910a100185f536605e912d0245c1",
+        "9b78b7446452c99915cd9a21650a2f8d04b50bcf",
+        "d63823f2afce025934011e59d7895863d2614aad"
       ]
     },
     {
@@ -13208,13 +13900,15 @@
       "semanticScholarPaperId": "c2768bb042df122cd018701315f28b3035100225",
       "semanticScholarTitle": "WorldGen: From Text to Traversable and Interactive 3D Worlds",
       "publicationDate": "2025-11-20",
-      "internalCitationCount": 2,
+      "internalCitationCount": 3,
       "citedBy": [
+        "GTA: Generative Tower of Agents for Scalable Holonic Scene Generation",
         "StateFlow: Building, Evolving, and Accessing 3D World States for Previsualization",
         "WorldClaw: Agentic 3D Open-World Generation at Scale"
       ],
       "citedByIds": [
         "128d893ce9c71599742ceb950656cc232b1b928e",
+        "61db105a6c6b09e07b3a9ae001757c756d5d0ca7",
         "cea1ab06a3e3cc744e74a3720f4979ef56060837"
       ]
     },
@@ -13464,14 +14158,18 @@
       "semanticScholarPaperId": "f220a751a573ff74b97e26624f36873080d4a3a9",
       "semanticScholarTitle": "Material Anything: Generating Materials for Any 3D Object via Diffusion",
       "publicationDate": "2024-11-22",
-      "internalCitationCount": 2,
+      "internalCitationCount": 4,
       "citedBy": [
+        "Let It Glow: Controllable Emissification of Non-Emissive Textured 3D Assets with Video Diffusion Priors",
         "MV2UV: Generating High-quality UV Texture Maps with Multiview Prompts",
+        "UltraTex: Aligning Physical Knowledge for High-Fidelity PBR Texture Generation",
         "ZeroScene: A Zero-Shot Framework for 3D Scene Generation from a Single Image and Controllable Texture Editing"
       ],
       "citedByIds": [
+        "2b3901e98e5be8e157b7fe19edd9ddc3a90fe12e",
         "953376636504b88239d881704a567552fed466f4",
-        "b00da7bbf32490b6da94c4bfdf1724fb86dce0c4"
+        "b00da7bbf32490b6da94c4bfdf1724fb86dce0c4",
+        "ffa21c47e9d705c8d5e176ce046b8b26bbfc424f"
       ]
     },
     {
@@ -13698,17 +14396,19 @@
       "semanticScholarPaperId": "56c49786c030a20f3a42a3d335bc30521250cb69",
       "semanticScholarTitle": "DreamMat: High-quality PBR Material Generation with Geometry- and Light-aware Diffusion Models",
       "publicationDate": "2024-05-27",
-      "internalCitationCount": 6,
+      "internalCitationCount": 7,
       "citedBy": [
         "EmbodiedGen: Towards a Generative 3D World Engine for Embodied Intelligence",
         "MV2UV: Generating High-quality UV Texture Maps with Multiview Prompts",
         "Material Anything: Generating Materials for Any 3D Object via Diffusion",
         "SF3D: Stable Fast 3D Mesh Reconstruction with UV-unwrapping and Illumination Disentanglement",
         "StyleTex: Style Image-Guided Texture Generation for 3D Models",
+        "UltraTex: Aligning Physical Knowledge for High-Fidelity PBR Texture Generation",
         "VecSet-Edit: Unleashing Pre-trained LRM for Mesh Editing from Single Image"
       ],
       "citedByIds": [
         "1728aa9c046e5ce5fe51916252f417a808150101",
+        "2b3901e98e5be8e157b7fe19edd9ddc3a90fe12e",
         "b00da7bbf32490b6da94c4bfdf1724fb86dce0c4",
         "d26652a5781f78c210d04f8e3d9038f3fcf28fa3",
         "dc9155d45404cb3baf932c311e6ef894eebd9574",
@@ -13786,16 +14486,20 @@
       "semanticScholarPaperId": "8c6583a8334bb7688505d6f745a0dcf29203ee47",
       "semanticScholarTitle": "SC4D: Sparse-Controlled Video-to-4D Generation and Motion Transfer",
       "publicationDate": "2024-04-04",
-      "internalCitationCount": 4,
+      "internalCitationCount": 6,
       "citedBy": [
+        "4DAnything: Generalizable Feed-Forward 4D Reconstruction In-The-Wild",
         "4DHumanDiff: Direct Text-to-4DGS Generation for Consistent 360-Degree Dynamic Humans",
         "ActionMesh: Animated 3D Mesh Generation with Temporal 3D Diffusion",
         "Alignment Is All You Need For X-to-4D Generation",
+        "Ani4D: Animatable 4D Mesh Reconstruction from Monocular Video",
         "Lyra: Generative 3D Scene Reconstruction via Video Diffusion Model Self-Distillation"
       ],
       "citedByIds": [
+        "0110fb0a8ddcbd35b6ac1ad00d9bb48afd559252",
         "25bde4c7c216b1be80dabbfa4b5cd07f0a5544f5",
         "6b7f4e9947707a9b66eb6448cdb2200dcebf6ebc",
+        "92806260e5f556ff2d07bba9bc239072730e9f40",
         "b05dfae80f8c07e15b701381e2bce91bb3f69d1d",
         "eb6ca77d28285c95ac370052deda4a53f65e05e6"
       ]
@@ -14031,12 +14735,14 @@
       "semanticScholarPaperId": "dec89d7009b0ef015d386969daf8e80396dda603",
       "semanticScholarTitle": "HyperDreamer: Hyper-Realistic 3D Content Generation and Editing from a Single Image",
       "publicationDate": "2023-12-07",
-      "internalCitationCount": 2,
+      "internalCitationCount": 3,
       "citedBy": [
         "Creating Your Editable 3D Photorealistic Avatar with Tetrahedron-constrained Gaussian Splatting",
-        "High-Quality 3D Creation From a Single Image Using Subject-Specific Knowledge Prior"
+        "High-Quality 3D Creation From a Single Image Using Subject-Specific Knowledge Prior",
+        "UltraTex: Aligning Physical Knowledge for High-Fidelity PBR Texture Generation"
       ],
       "citedByIds": [
+        "2b3901e98e5be8e157b7fe19edd9ddc3a90fe12e",
         "d0272a6553012fb9dcd0de9fa46e744fc5104614",
         "d8e1832a54ef00f5157c10391fca5892f7560eb1"
       ]
@@ -14134,7 +14840,7 @@
       "semanticScholarPaperId": "efda2446411fcef4eade3099ea0766d25959a668",
       "semanticScholarTitle": "Texture Generation on 3D Meshes with Point-UV Diffusion",
       "publicationDate": "2023-08-21",
-      "internalCitationCount": 10,
+      "internalCitationCount": 11,
       "citedBy": [
         "Consistent Zero-shot 3D Texture Synthesis Using Geometry-aware Diffusion and Temporal Video Models",
         "DreamMat: High-quality PBR Material Generation with Geometry- and Light-aware Diffusion Models",
@@ -14145,10 +14851,12 @@
         "Tex4D: Zero-shot 4D Scene Texturing with Video Diffusion Models",
         "TexGen: Text-Guided 3D Texture Generation with Multi-view Sampling and Resampling",
         "TexSpot: 3D Texture Enhancement with Spatially-uniform Point Latent Representation",
+        "UltraTex: Aligning Physical Knowledge for High-Fidelity PBR Texture Generation",
         "Video Models as Native 4D Renderers: World-Grounded Conditioning from Animated Mesh"
       ],
       "citedByIds": [
         "2222f7e497e9ed59a8dc01996dacd14eef98b464",
+        "2b3901e98e5be8e157b7fe19edd9ddc3a90fe12e",
         "30c664670902f210abfdfc8bb016874d39e0fd56",
         "48c77b4cdd7567544cfd03832494d920abbe082c",
         "56c49786c030a20f3a42a3d335bc30521250cb69",
@@ -14167,7 +14875,7 @@
       "semanticScholarPaperId": "6af93090c0bef85cf21ef5db9ce16fe001159ab7",
       "semanticScholarTitle": "MATLABER: Material-Aware Text-to-3D via LAtent BRDF auto-EncodeR",
       "publicationDate": "2023-08-18",
-      "internalCitationCount": 10,
+      "internalCitationCount": 11,
       "citedBy": [
         "DreamGaussian: Generative Gaussian Splatting for Efficient 3D Content Creation",
         "DreamMat: High-quality PBR Material Generation with Geometry- and Light-aware Diffusion Models",
@@ -14178,11 +14886,13 @@
         "Material Anything: Generating Materials for Any 3D Object via Diffusion",
         "Meta 3D Gen",
         "RichDreamer: A Generalizable Normal-Depth Diffusion Model for Detail Richness in Text-to-3D",
-        "SEEAvatar: Photorealistic Text-to-3D Avatar Generation with Constrained Geometry and Appearance"
+        "SEEAvatar: Photorealistic Text-to-3D Avatar Generation with Constrained Geometry and Appearance",
+        "UltraTex: Aligning Physical Knowledge for High-Fidelity PBR Texture Generation"
       ],
       "citedByIds": [
         "1e99e6309f36f1829d3de4d67d800ad8acd65b35",
         "20cb868a466afd13c4fbea6ec24510181f1764ec",
+        "2b3901e98e5be8e157b7fe19edd9ddc3a90fe12e",
         "3df4bb753cd741b4c8420e06730a05b599104f08",
         "56c49786c030a20f3a42a3d335bc30521250cb69",
         "cc1a674bb164d09a060cf5b26fe518c02fae0ddc",
@@ -14598,7 +15308,7 @@
       "semanticScholarPaperId": "26c22380282a00166273038bc5ba785d845d61ad",
       "semanticScholarTitle": "Instruct-NeRF2NeRF: Editing 3D Scenes with Instructions",
       "publicationDate": "2023-03-22",
-      "internalCitationCount": 49,
+      "internalCitationCount": 50,
       "citedBy": [
         "AniGS: Bridging Rendering and Diffusion Prior for 3D Scene Animation",
         "CAD : Photorealistic 3D Generation via Adversarial Distillation",
@@ -14627,6 +15337,7 @@
         "Kiss3DGen: Repurposing Image Diffusion Models for 3D Asset Generation",
         "LangSplatV2: High-dimensional 3D Language Gaussian Splatting with 450+ FPS",
         "LayerGS: Decomposition and Inpainting of Layered 3D Human Avatars via 2D Gaussian Splatting",
+        "Let It Glow: Controllable Emissification of Non-Emissive Textured 3D Assets with Video Diffusion Priors",
         "MagicClay: Sculpting Meshes With Generative Neural Fields",
         "MeshLAM: Feed-Forward One-Shot Animatable Textured Mesh Avatar Reconstruction",
         "Native3D: End-to-End 3D Scene Generation via Unified Mesh-Texture Modeling and Semantic Alignment",
@@ -14699,7 +15410,8 @@
         "ec97a7f4a0e1378341ec9f4f95905f81af67e671",
         "f77f35f07a02c15ed6bcad3bff379b8ebc4820d3",
         "fb47ea183e19247def4029c141bed9ad73b36b26",
-        "fc628f68fdc21443c6e0239b6d06f81b450594df"
+        "fc628f68fdc21443c6e0239b6d06f81b450594df",
+        "ffa21c47e9d705c8d5e176ce046b8b26bbfc424f"
       ]
     },
     {
@@ -14709,7 +15421,7 @@
       "semanticScholarPaperId": "53974e68d7ea681349e9cd13babb5d511dc86460",
       "semanticScholarTitle": "Text2Tex: Text-driven Texture Synthesis via Diffusion Models",
       "publicationDate": "2023-03-20",
-      "internalCitationCount": 37,
+      "internalCitationCount": 38,
       "citedBy": [
         "AnchoredDream: Zero-Shot 360° Indoor Scene Generation from a Single View via Geometric Grounding",
         "CasTex: Cascaded Text-to-Texture Synthesis via Explicit Texture Maps and Physically-Based Shading",
@@ -14725,6 +15437,7 @@
         "HeadSculpt: Crafting 3D Head Avatars with Text",
         "IPDreamer: Appearance-Controllable 3D Object Generation with Complex Image Prompts",
         "InTeX: Interactive Text-to-texture Synthesis via Unified Depth-aware Inpainting",
+        "Let It Glow: Controllable Emissification of Non-Emissive Textured 3D Assets with Video Diffusion Priors",
         "MVDiffusion: Enabling Holistic Multi-view Image Generation with Correspondence-Aware Diffusion",
         "MVPaint: Synchronized Multi-View Diffusion for Painting Anything 3D",
         "Magic123: One Image to High-Quality 3D Object Generation Using Both 2D and 3D Diffusion Priors",
@@ -14786,7 +15499,8 @@
         "d8eb746ec3c68b7ca706d662ce92e13c4c4ddc1d",
         "dec99b714f35a1fa6086e376507a88321b805ff7",
         "f220a751a573ff74b97e26624f36873080d4a3a9",
-        "f46fe824ff7754b127517b27f3045e23f3287afe"
+        "f46fe824ff7754b127517b27f3045e23f3287afe",
+        "ffa21c47e9d705c8d5e176ce046b8b26bbfc424f"
       ]
     },
     {
@@ -14865,7 +15579,7 @@
       "semanticScholarPaperId": "44e49f72fb6b97f52c25a30f0adc68c2384430ba",
       "semanticScholarTitle": "TANGO: Text-driven Photorealistic and Robust 3D Stylization via Lighting Decomposition",
       "publicationDate": "2022-10-20",
-      "internalCitationCount": 21,
+      "internalCitationCount": 22,
       "citedBy": [
         "DreamFace: Progressive Generation of Animatable 3D Faces under Text Guidance",
         "DreamMat: High-quality PBR Material Generation with Geometry- and Light-aware Diffusion Models",
@@ -14886,6 +15600,7 @@
         "TexGen: Text-Guided 3D Texture Generation with Multi-view Sampling and Resampling",
         "Text-to-3D using Gaussian Splatting",
         "Text2Room: Extracting Textured 3D Meshes from 2D Text-to-Image Models",
+        "UltraTex: Aligning Physical Knowledge for High-Fidelity PBR Texture Generation",
         "V3D: Video Diffusion Models are Effective 3D Generators",
         "X-Dreamer: Creating High-quality 3D Content by Bridging the Domain Gap Between Text-to-2D and Text-to-3D Generation"
       ],
@@ -14893,6 +15608,7 @@
         "007ff8016347c37b7f8388aa9f0045b584bcf72d",
         "0cbb518c364067200476a51e5ce7476a4f582770",
         "20cb868a466afd13c4fbea6ec24510181f1764ec",
+        "2b3901e98e5be8e157b7fe19edd9ddc3a90fe12e",
         "303f466fb823112f79a9f36637c7084dd8363fc5",
         "4e8cf9602d4ef714dcdb8580de40e1a2a717ab11",
         "56c49786c030a20f3a42a3d335bc30521250cb69",
@@ -15010,6 +15726,72 @@
       ]
     },
     {
+      "title": "RASplat: Reliability-Aware Gaussian Splatting for Generalizable Human Novel View Synthesis",
+      "section": "Avatar Generation and Manupilation",
+      "identifier": "ARXIV:2612.26485",
+      "semanticScholarPaperId": "e90fb7d33d39ebf47416a4583f2bc9bf2b2073f6",
+      "semanticScholarTitle": "RASplat: Reliability-Aware Gaussian Splatting for Generalizable Human Novel View Synthesis",
+      "publicationDate": "2026-12-16",
+      "internalCitationCount": 0,
+      "citedBy": [],
+      "citedByIds": []
+    },
+    {
+      "title": "High-Speed Human Reconstruction with Events and Frames",
+      "section": "Avatar Generation and Manupilation",
+      "identifier": "ARXIV:2612.20969",
+      "semanticScholarPaperId": "ff5867b80d3a668db06fc8671f860c4fb70221c0",
+      "semanticScholarTitle": "High-Speed Human Reconstruction with Events and Frames",
+      "publicationDate": "2026-12-13",
+      "internalCitationCount": 0,
+      "citedBy": [],
+      "citedByIds": []
+    },
+    {
+      "title": "Free360Head: Continuous-View Full-Head Generation via 3D-Aware Guidance",
+      "section": "Avatar Generation and Manupilation",
+      "identifier": "ARXIV:2612.19307",
+      "semanticScholarPaperId": "a89244e034c5edec5cc5fa951f1eda2835f15e97",
+      "semanticScholarTitle": "Free360Head: Continuous-View Full-Head Generation via 3D-Aware Guidance",
+      "publicationDate": "2026-12-09",
+      "internalCitationCount": 0,
+      "citedBy": [],
+      "citedByIds": []
+    },
+    {
+      "title": "UniFoS: Unifying 3D Foundation Priors with Stereo Geometry for Real-Time Human Gaussian Splatting",
+      "section": "Avatar Generation and Manupilation",
+      "identifier": "ARXIV:2611.37087",
+      "semanticScholarPaperId": "e9aadec45c975b34ce931c71af2ec2809e680d10",
+      "semanticScholarTitle": "UniFoS: Unifying 3D Foundation Priors with Stereo Geometry for Real-Time Human Gaussian Splatting",
+      "publicationDate": "2026-11-27",
+      "internalCitationCount": 0,
+      "citedBy": [],
+      "citedByIds": []
+    },
+    {
+      "title": "PUG: Prior-Guided Anisotropy for Expressive 3D Gaussian Human Avatars",
+      "section": "Avatar Generation and Manupilation",
+      "identifier": "ARXIV:2612.14184",
+      "semanticScholarPaperId": "cb86f1caee818d520aa59166834e23148df323f0",
+      "semanticScholarTitle": "PUG: Prior-Guided Anisotropy for Expressive 3D Gaussian Human Avatars",
+      "publicationDate": "2026-12-09",
+      "internalCitationCount": 0,
+      "citedBy": [],
+      "citedByIds": []
+    },
+    {
+      "title": "LuxAvatar: Real-Time Relightable Head Avatars via Causal Neural Shading of 3D Intrinsic Proxies",
+      "section": "Avatar Generation and Manupilation",
+      "identifier": "ARXIV:2611.34940",
+      "semanticScholarPaperId": "8ee14f8a99ec65ac74f2c0a9fc600ec5de0d5f90",
+      "semanticScholarTitle": "LuxAvatar: Real-Time Relightable Head Avatars via Causal Neural Shading of 3D Intrinsic Proxies",
+      "publicationDate": "2026-11-25",
+      "internalCitationCount": 0,
+      "citedBy": [],
+      "citedByIds": []
+    },
+    {
       "title": "ZARA: Zero-shot Animatable and Relightable 3D Avatar reconstruction from a single image",
       "section": "Avatar Generation and Manupilation",
       "identifier": "ARXIV:2611.10562",
@@ -15115,9 +15897,13 @@
       "semanticScholarPaperId": "b8f8ccbd44491eb63fc8f1eaba0a1e2c5070fbef",
       "semanticScholarTitle": "LiveAnimate: Stable Long-Form Streaming Human Animation in Real-Time",
       "publicationDate": "2026-08-12",
-      "internalCitationCount": 0,
-      "citedBy": [],
-      "citedByIds": []
+      "internalCitationCount": 1,
+      "citedBy": [
+        "PlayRender: Streaming Neural Rendering for Interactive Worlds"
+      ],
+      "citedByIds": [
+        "b7ac0dff74702a5e4614500d1fd9bdd480740fae"
+      ]
     },
     {
       "title": "RealDenseFace: Real-time Monocular 3D Face Reconstruction from Dense UV-space Priors",
@@ -15350,12 +16136,20 @@
       "semanticScholarPaperId": "b05dfae80f8c07e15b701381e2bce91bb3f69d1d",
       "semanticScholarTitle": "ActionMesh: Animated 3D Mesh Generation with Temporal 3D Diffusion",
       "publicationDate": "2026-01-22",
-      "internalCitationCount": 2,
+      "internalCitationCount": 6,
       "citedBy": [
+        "4DAnything: Generalizable Feed-Forward 4D Reconstruction In-The-Wild",
+        "Ani4D: Animatable 4D Mesh Reconstruction from Monocular Video",
         "GenIA: Generative Reconstruction with Test-Time Input Alignment",
+        "Mosaic4D: Ray-Anchored 4D Mesh Generation",
+        "TRoPE: Topology-aware Relative Positional Encoding for 4D Generation",
         "World Tracing: Generative Pixel-Aligned Geometry Beyond the Visible"
       ],
       "citedByIds": [
+        "0110fb0a8ddcbd35b6ac1ad00d9bb48afd559252",
+        "086eef13d7c5c7257bdd4583b0ef835d9aff291b",
+        "54432e68bbdaa55062af4834ed85c756defec1b4",
+        "92806260e5f556ff2d07bba9bc239072730e9f40",
         "b068f56f94c74340160a15caa9e0d2f0c72ffb79",
         "faf56cbe01e459829d887e76ff7a2ce55ce7bdce"
       ]
@@ -15417,11 +16211,13 @@
       "semanticScholarPaperId": "07271f1f0c239848db1ec58e708b7647753c05a2",
       "semanticScholarTitle": "SPATIALGEN: Layout-Guided 3D Indoor Scene Generation",
       "publicationDate": "2025-09-18",
-      "internalCitationCount": 1,
+      "internalCitationCount": 2,
       "citedBy": [
+        "PanoWorld 2.0: Closing the Loop for Whole-House Reconstruction and Generation",
         "SpatialCrafter: Single Image World Modeling with Generative 3D Proxies"
       ],
       "citedByIds": [
+        "118d45c80fff8d97bc41e685d22ccc47d9ac3b34",
         "5f82990bfede910a100185f536605e912d0245c1"
       ]
     },
@@ -15787,7 +16583,7 @@
       "semanticScholarPaperId": "04d9cc34fdd128ae94819a5a0bcbc99cc16e1f38",
       "semanticScholarTitle": "HumanNorm: Learning Normal Diffusion Model for High-quality and Realistic 3D Human Generation",
       "publicationDate": "2023-10-02",
-      "internalCitationCount": 22,
+      "internalCitationCount": 23,
       "citedBy": [
         "CraftsMan3D: High-fidelity Mesh Generation with 3D Native Generation and Interactive Geometry Refiner",
         "Creating Your Editable 3D Photorealistic Avatar with Tetrahedron-constrained Gaussian Splatting",
@@ -15796,6 +16592,7 @@
         "DreamMat: High-quality PBR Material Generation with Geometry- and Light-aware Diffusion Models",
         "DreamVTON: Customizing 3D Virtual Try-on with Personalized Diffusion Models",
         "En3D: An Enhanced Generative Model for Sculpting 3D Humans from 2D Synthetic Data",
+        "Free360Head: Continuous-View Full-Head Generation via 3D-Aware Guidance",
         "GaussianIP: Identity-Preserving Realistic 3D Human Generation via Human-Centric Diffusion Prior",
         "GaussianMotion: End-to-End Learning of Animatable Gaussian Avatars with Pose Guidance from Text",
         "HumanGaussian: Text-Driven 3D Human Generation with Gaussian Splatting",
@@ -15825,6 +16622,7 @@
         "97adc5b9674a85d430ab8e85e67cf40895927e20",
         "989071b209da57f5764ec404d4a3352173f5a1c3",
         "a3810adf4dd5d23e732892dbe34f4ed924f8eeb8",
+        "a89244e034c5edec5cc5fa951f1eda2835f15e97",
         "b58913b431b4d114f97996e3934a6b4935784a7e",
         "bc5fd0d0fb5a126fb8fda8ef1d4ad34b37b799f2",
         "c676055c10e1c2562217400e149aa4e1dc357a83",
@@ -16087,7 +16885,7 @@
       "semanticScholarPaperId": "1799398201d38f527cd0edcd23024b053984c4ee",
       "semanticScholarTitle": "DreamHuman: Animatable 3D Avatars from Text",
       "publicationDate": "2023-06-15",
-      "internalCitationCount": 26,
+      "internalCitationCount": 27,
       "citedBy": [
         "AHOY! Animatable Humans under Occlusion from YouTube Videos with Gaussian Splatting and Video Diffusion Priors",
         "AvatarVerse: High-quality & Stable 3D Avatar Creation from Text and Pose",
@@ -16096,6 +16894,7 @@
         "DreamVTON: Customizing 3D Virtual Try-on with Personalized Diffusion Models",
         "En3D: An Enhanced Generative Model for Sculpting 3D Humans from 2D Synthetic Data",
         "Enhancing High-Resolution 3D Generation through Pixel-wise Gradient Clipping",
+        "Free360Head: Continuous-View Full-Head Generation via 3D-Aware Guidance",
         "GAvatar: Animatable 3D Gaussian Avatars with Implicit Mesh Learning",
         "GaussianIP: Identity-Preserving Realistic 3D Human Generation via Human-Centric Diffusion Prior",
         "GaussianMotion: End-to-End Learning of Animatable Gaussian Avatars with Pose Guidance from Text",
@@ -16132,6 +16931,7 @@
         "97adc5b9674a85d430ab8e85e67cf40895927e20",
         "9e3e5e5b35a2e9ed6e8293c9acbfb418cf0aa4c8",
         "a3810adf4dd5d23e732892dbe34f4ed924f8eeb8",
+        "a89244e034c5edec5cc5fa951f1eda2835f15e97",
         "b564d3673bbe1258b77dab5b6b4144bb40fdd399",
         "b58913b431b4d114f97996e3934a6b4935784a7e",
         "bc5fd0d0fb5a126fb8fda8ef1d4ad34b37b799f2",
@@ -16473,11 +17273,12 @@
       "semanticScholarPaperId": "67eb64096c4a0c3aca92f1a1229bdae06eaa73c4",
       "semanticScholarTitle": "One-shot Implicit Animatable Avatars with Model-based Priors",
       "publicationDate": "2022-12-05",
-      "internalCitationCount": 5,
+      "internalCitationCount": 6,
       "citedBy": [
         "DiGS-Avatar: Single-Image Animatable 3D Human Reconstruction via UV-Space Diffusion",
         "GaussianMotion: End-to-End Learning of Animatable Gaussian Avatars with Pose Guidance from Text",
         "HumanGif: Single-View Human Diffusion with Generative Prior",
+        "PUG: Prior-Guided Anisotropy for Expressive 3D Gaussian Human Avatars",
         "TADA! Text to Animatable Digital Avatars",
         "TeCH: Text-Guided Reconstruction of Lifelike Clothed Humans"
       ],
@@ -16486,8 +17287,108 @@
         "20e9a7e776d5746d1ac37fbaf5cc9a26ff67abfb",
         "303f466fb823112f79a9f36637c7084dd8363fc5",
         "50cb348c5853d7c5843c949fa1db4eb9c1d9994d",
-        "8885ef26c2dbef9635fc2a1e97fc698475b265bb"
+        "8885ef26c2dbef9635fc2a1e97fc698475b265bb",
+        "cb86f1caee818d520aa59166834e23148df323f0"
       ]
+    },
+    {
+      "title": "Seeing Around Occlusions: Steering Video Diffusion with Geometric Anchors for Training-Free Stereo Video Synthesis",
+      "section": "Dynamic Content Generation",
+      "identifier": "ARXIV:2612.28176",
+      "semanticScholarPaperId": "00bc878df11dd5e29f424c70fb53fb1ad17c7ffb",
+      "semanticScholarTitle": "Seeing Around Occlusions: Steering Video Diffusion with Geometric Anchors for Training-Free Stereo Video Synthesis",
+      "publicationDate": "2026-12-17",
+      "internalCitationCount": 0,
+      "citedBy": [],
+      "citedByIds": []
+    },
+    {
+      "title": "RigiTree: Pose-Free 4D Reconstruction of Dynamic Urban Scenes from a Moving Camera Rig",
+      "section": "Dynamic Content Generation",
+      "identifier": "ARXIV:2612.27727",
+      "semanticScholarPaperId": "6a91e4c0d0595690c693e4a09c390c5d978d7998",
+      "semanticScholarTitle": "RigiTree: Pose-Free 4D Reconstruction of Dynamic Urban Scenes from a Moving Camera Rig",
+      "publicationDate": "2026-12-17",
+      "internalCitationCount": 0,
+      "citedBy": [],
+      "citedByIds": []
+    },
+    {
+      "title": "Mono4D: Lifting Single-Image 3D Gaussian Reconstruction to Coherent 4D Scenes from Monocular Videos",
+      "section": "Dynamic Content Generation",
+      "identifier": "ARXIV:2612.14568",
+      "semanticScholarPaperId": "dd37855d6828539326bda4d034a68745b1085547",
+      "semanticScholarTitle": "Mono4D: Lifting Single-Image 3D Gaussian Reconstruction to Coherent 4D Scenes from Monocular Videos",
+      "publicationDate": "2026-12-09",
+      "internalCitationCount": 0,
+      "citedBy": [],
+      "citedByIds": []
+    },
+    {
+      "title": "4DAnything: Generalizable Feed-Forward 4D Reconstruction In-The-Wild",
+      "section": "Dynamic Content Generation",
+      "identifier": "ARXIV:2612.02443",
+      "semanticScholarPaperId": "0110fb0a8ddcbd35b6ac1ad00d9bb48afd559252",
+      "semanticScholarTitle": "4DAnything: Generalizable Feed-Forward 4D Reconstruction In-The-Wild",
+      "publicationDate": "2026-12-01",
+      "internalCitationCount": 0,
+      "citedBy": [],
+      "citedByIds": []
+    },
+    {
+      "title": "GeoDYN: 4D Geometry-Grounded Video Diffusion for Dynamic View Synthesis",
+      "section": "Dynamic Content Generation",
+      "identifier": "ARXIV:2612.03356",
+      "semanticScholarPaperId": "dccc8cad710916322b5e8b3004fa581dc40e5254",
+      "semanticScholarTitle": "GeoDYN: 4D Geometry-Grounded Video Diffusion for Dynamic View Synthesis",
+      "publicationDate": "2026-12-02",
+      "internalCitationCount": 0,
+      "citedBy": [],
+      "citedByIds": []
+    },
+    {
+      "title": "Mosaic4D: Ray-Anchored 4D Mesh Generation",
+      "section": "Dynamic Content Generation",
+      "identifier": "ARXIV:2612.18685",
+      "semanticScholarPaperId": "54432e68bbdaa55062af4834ed85c756defec1b4",
+      "semanticScholarTitle": "Mosaic4D: Ray-Anchored 4D Mesh Generation",
+      "publicationDate": "2026-12-11",
+      "internalCitationCount": 0,
+      "citedBy": [],
+      "citedByIds": []
+    },
+    {
+      "title": "GAMMA: A Feed-Forward 4D Gaussian Reconstruction Model for Novel View Synthesis of Monocular Videos",
+      "section": "Dynamic Content Generation",
+      "identifier": "ARXIV:2612.04905",
+      "semanticScholarPaperId": "2029aa3347c118c1b8086feef469dd9bdb96ebf3",
+      "semanticScholarTitle": "GAMMA: A Feed-Forward 4D Gaussian Reconstruction Model for Novel View Synthesis of Monocular Videos",
+      "publicationDate": "2026-12-03",
+      "internalCitationCount": 0,
+      "citedBy": [],
+      "citedByIds": []
+    },
+    {
+      "title": "Ani4D: Animatable 4D Mesh Reconstruction from Monocular Video",
+      "section": "Dynamic Content Generation",
+      "identifier": "ARXIV:2612.06393",
+      "semanticScholarPaperId": "92806260e5f556ff2d07bba9bc239072730e9f40",
+      "semanticScholarTitle": "Ani4D: Animatable 4D Mesh Reconstruction from Monocular Video",
+      "publicationDate": "2026-12-03",
+      "internalCitationCount": 0,
+      "citedBy": [],
+      "citedByIds": []
+    },
+    {
+      "title": "A Mesh for Every Moment",
+      "section": "Dynamic Content Generation",
+      "identifier": "ARXIV:2611.34939",
+      "semanticScholarPaperId": "fc5bab6b9138ebec22c989fe6c6236eb7fecc9c5",
+      "semanticScholarTitle": "A Mesh for Every Moment",
+      "publicationDate": "2026-11-25",
+      "internalCitationCount": 0,
+      "citedBy": [],
+      "citedByIds": []
     },
     {
       "title": "FlashRelight: Portrait Video Relighting with Dynamic Lighting",
@@ -16650,9 +17551,13 @@
       "semanticScholarPaperId": "59c88e1de06653a2afde582862591aebb3ba0df3",
       "semanticScholarTitle": "4DAnyone: Create Anyone in 4D from a Casual Monocular Video",
       "publicationDate": "2026-08-20",
-      "internalCitationCount": 0,
-      "citedBy": [],
-      "citedByIds": []
+      "internalCitationCount": 1,
+      "citedBy": [
+        "Mono4D: Lifting Single-Image 3D Gaussian Reconstruction to Coherent 4D Scenes from Monocular Videos"
+      ],
+      "citedByIds": [
+        "dd37855d6828539326bda4d034a68745b1085547"
+      ]
     },
     {
       "title": "4DHumanDiff: Direct Text-to-4DGS Generation for Consistent 360-Degree Dynamic Humans",
@@ -16672,12 +17577,14 @@
       "semanticScholarPaperId": "8936adb389719e1f3f47766e918d0f4e4dc7a140",
       "semanticScholarTitle": "Video Models as Native 4D Renderers: World-Grounded Conditioning from Animated Mesh",
       "publicationDate": "2026-07-30",
-      "internalCitationCount": 1,
+      "internalCitationCount": 2,
       "citedBy": [
-        "Code Plans, Diffusion Renders: Open-Ended Generative World Modeling"
+        "Code Plans, Diffusion Renders: Open-Ended Generative World Modeling",
+        "PlayRender: Streaming Neural Rendering for Interactive Worlds"
       ],
       "citedByIds": [
-        "4378f319c75116868dc535a92462c3e0e9c79f89"
+        "4378f319c75116868dc535a92462c3e0e9c79f89",
+        "b7ac0dff74702a5e4614500d1fd9bdd480740fae"
       ]
     },
     {
@@ -16753,7 +17660,7 @@
       "semanticScholarPaperId": "ff0baeb316df06d017f381c80a2c3aa6399fe938",
       "semanticScholarTitle": "4D-fy: Text-to-4D Generation Using Hybrid Score Distillation Sampling",
       "publicationDate": "2023-11-29",
-      "internalCitationCount": 14,
+      "internalCitationCount": 15,
       "citedBy": [
         "4DSynth: Controllable Procedural World Synthesis for Dynamic Embodied Simulation",
         "Alignment Is All You Need For X-to-4D Generation",
@@ -16767,11 +17674,13 @@
         "SC4D: Sparse-Controlled Video-to-4D Generation and Motion Transfer",
         "Stable Virtual Camera: Generative View Synthesis with Diffusion Models",
         "TC4D: Trajectory-Conditioned Text-to-4D Generation",
+        "TRoPE: Topology-aware Relative Positional Encoding for 4D Generation",
         "TesserAct: Learning 4D Embodied World Models",
         "Wonderland: Navigating 3D Scenes From a Single Image"
       ],
       "citedByIds": [
         "00d3c25193aa2d08b954ba769734689051aa1e82",
+        "086eef13d7c5c7257bdd4583b0ef835d9aff291b",
         "1fcce9c865a5969f97eb268f858d6943e1e47c8d",
         "25bde4c7c216b1be80dabbfa4b5cd07f0a5544f5",
         "3c13686750c9b2541bff9567ea440c96df810764",
@@ -16794,27 +17703,35 @@
       "semanticScholarPaperId": "c7f4a93754a29426acc9bf9c03db27b6106eecaf",
       "semanticScholarTitle": "Consistent4D: Consistent 360° Dynamic Object Generation from Monocular Video",
       "publicationDate": "2023-11-06",
-      "internalCitationCount": 12,
+      "internalCitationCount": 16,
       "citedBy": [
         "4D-fy: Text-to-4D Generation Using Hybrid Score Distillation Sampling",
+        "4DAnything: Generalizable Feed-Forward 4D Reconstruction In-The-Wild",
         "4DHumanDiff: Direct Text-to-4DGS Generation for Consistent 360-Degree Dynamic Humans",
         "ActionMesh: Animated 3D Mesh Generation with Temporal 3D Diffusion",
         "Alignment Is All You Need For X-to-4D Generation",
+        "Ani4D: Animatable 4D Mesh Reconstruction from Monocular Video",
         "GenIA: Generative Reconstruction with Test-Time Input Alignment",
         "L4GM: Large 4D Gaussian Reconstruction Model",
         "Lyra: Generative 3D Scene Reconstruction via Video Diffusion Model Self-Distillation",
         "MagicPose4D: Crafting Articulated Models with Appearance and Motion Control",
+        "Mosaic4D: Ray-Anchored 4D Mesh Generation",
         "SC4D: Sparse-Controlled Video-to-4D Generation and Motion Transfer",
         "TC4D: Trajectory-Conditioned Text-to-4D Generation",
+        "TRoPE: Topology-aware Relative Positional Encoding for 4D Generation",
         "TesserAct: Learning 4D Embodied World Models",
         "World Tracing: Generative Pixel-Aligned Geometry Beyond the Visible"
       ],
       "citedByIds": [
+        "0110fb0a8ddcbd35b6ac1ad00d9bb48afd559252",
+        "086eef13d7c5c7257bdd4583b0ef835d9aff291b",
         "25bde4c7c216b1be80dabbfa4b5cd07f0a5544f5",
         "3c13686750c9b2541bff9567ea440c96df810764",
+        "54432e68bbdaa55062af4834ed85c756defec1b4",
         "6b7f4e9947707a9b66eb6448cdb2200dcebf6ebc",
         "8c6583a8334bb7688505d6f745a0dcf29203ee47",
         "9009075202066e9918078c9977b08f2fd5f1b6fb",
+        "92806260e5f556ff2d07bba9bc239072730e9f40",
         "b05dfae80f8c07e15b701381e2bce91bb3f69d1d",
         "b068f56f94c74340160a15caa9e0d2f0c72ffb79",
         "bdb7f4493f9f4729c56bf28fb982c686d33681bb",
@@ -16919,6 +17836,94 @@
       ]
     },
     {
+      "title": "MoWorld-1.5: A Reconstruction-Native World Model for Navigable 3D Worlds",
+      "section": "World Models",
+      "identifier": "ARXIV:2612.27264",
+      "semanticScholarPaperId": "b2ad47b08e4cb35ea5c045101151035bd2a79ffc",
+      "semanticScholarTitle": "MoWorld-1.5: A Reconstruction-Native World Model for Navigable 3D Worlds",
+      "publicationDate": "2026-12-16",
+      "internalCitationCount": 0,
+      "citedBy": [],
+      "citedByIds": []
+    },
+    {
+      "title": "PanoWorld 2.0: Closing the Loop for Whole-House Reconstruction and Generation",
+      "section": "World Models",
+      "identifier": "ARXIV:2612.26339",
+      "semanticScholarPaperId": "118d45c80fff8d97bc41e685d22ccc47d9ac3b34",
+      "semanticScholarTitle": "PanoWorld 2.0: Closing the Loop for Whole-House Reconstruction and Generation",
+      "publicationDate": "2026-12-16",
+      "internalCitationCount": 0,
+      "citedBy": [],
+      "citedByIds": []
+    },
+    {
+      "title": "UniDriveDreamer2: Geometry-Guided Dual-Stream Diffusion for Joint Driving Video and LiDAR Generation",
+      "section": "World Models",
+      "identifier": "ARXIV:2612.20349",
+      "semanticScholarPaperId": "52f2087ff311bacaaa267429b68cd70ffe3aa921",
+      "semanticScholarTitle": "UniDriveDreamer2: Geometry-Guided Dual-Stream Diffusion for Joint Driving Video and LiDAR Generation",
+      "publicationDate": "2026-12-13",
+      "internalCitationCount": 0,
+      "citedBy": [],
+      "citedByIds": []
+    },
+    {
+      "title": "WorldWithin: Native 3D Scene Generation in World Space with Video Diffusion Priors",
+      "section": "World Models",
+      "identifier": "ARXIV:2612.16406",
+      "semanticScholarPaperId": "6d953bb8c618fb2249cd7271f3c1372b67f5ecbc",
+      "semanticScholarTitle": "WorldWithin: Native 3D Scene Generation in World Space with Video Diffusion Priors",
+      "publicationDate": "2026-12-10",
+      "internalCitationCount": 0,
+      "citedBy": [],
+      "citedByIds": []
+    },
+    {
+      "title": "UnboundRun: Real-Time Endless Parkour Worlds with 3D Visibility-Guided Memory",
+      "section": "World Models",
+      "identifier": "ARXIV:2612.02942",
+      "semanticScholarPaperId": "c4837273fd75f2e7008e5841e9e13548bc610199",
+      "semanticScholarTitle": "UnboundRun: Real-Time Endless Parkour Worlds with 3D Visibility-Guided Memory",
+      "publicationDate": "2026-12-02",
+      "internalCitationCount": 0,
+      "citedBy": [],
+      "citedByIds": []
+    },
+    {
+      "title": "PlayRender: Streaming Neural Rendering for Interactive Worlds",
+      "section": "World Models",
+      "identifier": "ARXIV:2611.38025",
+      "semanticScholarPaperId": "b7ac0dff74702a5e4614500d1fd9bdd480740fae",
+      "semanticScholarTitle": "PlayRender: Streaming Neural Rendering for Interactive Worlds",
+      "publicationDate": "2026-11-24",
+      "internalCitationCount": 0,
+      "citedBy": [],
+      "citedByIds": []
+    },
+    {
+      "title": "Ref-Renderer: Beyond Geometric Proxies for Appearance-Aware Video Worlds",
+      "section": "World Models",
+      "identifier": "ARXIV:2611.41277",
+      "semanticScholarPaperId": "00e60d5a0e0ac993662f3fe173792bd9fefb5f06",
+      "semanticScholarTitle": "Ref-Renderer: Beyond Geometric Proxies for Appearance-Aware Video Worlds",
+      "publicationDate": "2026-11-30",
+      "internalCitationCount": 0,
+      "citedBy": [],
+      "citedByIds": []
+    },
+    {
+      "title": "MaLiang: Painting Playable Game Worlds from Numbers",
+      "section": "World Models",
+      "identifier": "ARXIV:2611.35782",
+      "semanticScholarPaperId": "e8997fe5a5c7e806db28c6960c39df1ceace43c0",
+      "semanticScholarTitle": "MaLiang: Painting Playable Game Worlds from Numbers",
+      "publicationDate": "2026-11-26",
+      "internalCitationCount": 0,
+      "citedBy": [],
+      "citedByIds": []
+    },
+    {
       "title": "WorldDraft: If Code Builds the World, Can Video Models Just Render It?",
       "section": "World Models",
       "identifier": "ARXIV:2611.16217",
@@ -16969,9 +17974,13 @@
       "semanticScholarPaperId": "4378f319c75116868dc535a92462c3e0e9c79f89",
       "semanticScholarTitle": "Code Plans, Diffusion Renders: Open-Ended Generative World Modeling",
       "publicationDate": "2026-09-22",
-      "internalCitationCount": 0,
-      "citedBy": [],
-      "citedByIds": []
+      "internalCitationCount": 1,
+      "citedBy": [
+        "Zing-1.0: A Playable World System Built on Controllable Rendering"
+      ],
+      "citedByIds": [
+        "21c31cdc826c5dff699765699466904277053b23"
+      ]
     },
     {
       "title": "GAE: Learning a Geometry-Native Latent Space for 3D-Consistent World Generation",
@@ -16991,9 +18000,13 @@
       "semanticScholarPaperId": "3acf83e38d7783ae90dd3e6c58661537e449ee99",
       "semanticScholarTitle": "WorldCrafter: Consistent Video World Model with Implicit 3D-aware Memory",
       "publicationDate": "2026-09-21",
-      "internalCitationCount": 0,
-      "citedBy": [],
-      "citedByIds": []
+      "internalCitationCount": 1,
+      "citedBy": [
+        "Autoregressive View Model"
+      ],
+      "citedByIds": [
+        "d63823f2afce025934011e59d7895863d2614aad"
+      ]
     },
     {
       "title": "World in World: Explore the World with World Models",
@@ -17068,9 +18081,15 @@
       "semanticScholarPaperId": "128d893ce9c71599742ceb950656cc232b1b928e",
       "semanticScholarTitle": "WorldClaw: Agentic 3D Open-World Generation at Scale",
       "publicationDate": "2026-08-05",
-      "internalCitationCount": 0,
-      "citedBy": [],
-      "citedByIds": []
+      "internalCitationCount": 2,
+      "citedBy": [
+        "GTA: Generative Tower of Agents for Scalable Holonic Scene Generation",
+        "Zing-1.0: A Playable World System Built on Controllable Rendering"
+      ],
+      "citedByIds": [
+        "21c31cdc826c5dff699765699466904277053b23",
+        "61db105a6c6b09e07b3a9ae001757c756d5d0ca7"
+      ]
     },
     {
       "title": "Genie Sim PanoWorld: An Infinite Indoor 3D World Generation Pipeline via Panoramic Scene Modeling and Simulation",
@@ -17123,9 +18142,13 @@
       "semanticScholarPaperId": "8b3bc8d318b5756873d929e92219cbf96d440a4d",
       "semanticScholarTitle": "WanToFight: Real-Time Generative Game Engine for Multi-Player Combat Interaction",
       "publicationDate": "2026-07-14",
-      "internalCitationCount": 0,
-      "citedBy": [],
-      "citedByIds": []
+      "internalCitationCount": 1,
+      "citedBy": [
+        "PlayRender: Streaming Neural Rendering for Interactive Worlds"
+      ],
+      "citedByIds": [
+        "b7ac0dff74702a5e4614500d1fd9bdd480740fae"
+      ]
     },
     {
       "title": "ABot-3DWorld 0: A Universal World Model to Explore Any 3D Space",
@@ -17145,9 +18168,13 @@
       "semanticScholarPaperId": "afb6e01e0f7a92285cc2780ec80ef98646cf98fc",
       "semanticScholarTitle": "World from Motion: Generative Dynamic Gaussian Reconstruction from Monocular Video",
       "publicationDate": "2026-07-01",
-      "internalCitationCount": 0,
-      "citedBy": [],
-      "citedByIds": []
+      "internalCitationCount": 1,
+      "citedBy": [
+        "GeoDYN: 4D Geometry-Grounded Video Diffusion for Dynamic View Synthesis"
+      ],
+      "citedByIds": [
+        "dccc8cad710916322b5e8b3004fa581dc40e5254"
+      ]
     },
     {
       "title": "Future Dynamic 3D Reconstruction: A 3D World Model with Disentangled Ego-Motion",
@@ -17167,8 +18194,9 @@
       "semanticScholarPaperId": "caccbcf4e2b65457fb511c6e64fe76ff615826d7",
       "semanticScholarTitle": "DreamX-World 1.0: A General-Purpose Interactive World Model",
       "publicationDate": "2026-06-15",
-      "internalCitationCount": 3,
+      "internalCitationCount": 4,
       "citedBy": [
+        "Autoregressive View Model",
         "Code Plans, Diffusion Renders: Open-Ended Generative World Modeling",
         "From Pixels to States: Rethinking Interactive World Models as Game Engines",
         "WorldCrafter: Consistent Video World Model with Implicit 3D-aware Memory"
@@ -17176,7 +18204,8 @@
       "citedByIds": [
         "0000394359444bb2dac72249d8609fa0bc0df2d7",
         "3acf83e38d7783ae90dd3e6c58661537e449ee99",
-        "4378f319c75116868dc535a92462c3e0e9c79f89"
+        "4378f319c75116868dc535a92462c3e0e9c79f89",
+        "d63823f2afce025934011e59d7895863d2614aad"
       ]
     },
     {
@@ -17186,9 +18215,15 @@
       "semanticScholarPaperId": "faf56cbe01e459829d887e76ff7a2ce55ce7bdce",
       "semanticScholarTitle": "World Tracing: Generative Pixel-Aligned Geometry Beyond the Visible",
       "publicationDate": "2026-06-11",
-      "internalCitationCount": 0,
-      "citedBy": [],
-      "citedByIds": []
+      "internalCitationCount": 2,
+      "citedBy": [
+        "4DAnything: Generalizable Feed-Forward 4D Reconstruction In-The-Wild",
+        "Grog3D: 3D Grounded Generation of Complete Scenes from Sparse Views"
+      ],
+      "citedByIds": [
+        "0110fb0a8ddcbd35b6ac1ad00d9bb48afd559252",
+        "d7643b20b4889c3b7011f1c620fc3fad3e566fa6"
+      ]
     },
     {
       "title": "ABot-Earth 0.5: Generative 3D Earth Model",
@@ -17230,12 +18265,14 @@
       "semanticScholarPaperId": "b4746593e475324cd3b9f011fade41e201977f4f",
       "semanticScholarTitle": "SANA-WM: Efficient Minute-Scale World Modeling with Hybrid Linear Diffusion Transformer",
       "publicationDate": "2026-05-14",
-      "internalCitationCount": 1,
+      "internalCitationCount": 2,
       "citedBy": [
+        "Autoregressive View Model",
         "WorldCrafter: Consistent Video World Model with Implicit 3D-aware Memory"
       ],
       "citedByIds": [
-        "3acf83e38d7783ae90dd3e6c58661537e449ee99"
+        "3acf83e38d7783ae90dd3e6c58661537e449ee99",
+        "d63823f2afce025934011e59d7895863d2614aad"
       ]
     },
     {
@@ -17277,18 +18314,24 @@
       "semanticScholarPaperId": "94cb7880f208d15b5c7daf82b8fa8425c2cfebe2",
       "semanticScholarTitle": "Lyra 2.0: Explorable Generative 3D Worlds",
       "publicationDate": "2026-04-14",
-      "internalCitationCount": 4,
+      "internalCitationCount": 7,
       "citedBy": [
+        "Autoregressive View Model",
         "Code Plans, Diffusion Renders: Open-Ended Generative World Modeling",
+        "MoWorld-1.5: A Reconstruction-Native World Model for Navigable 3D Worlds",
+        "Ref-Renderer: Beyond Geometric Proxies for Appearance-Aware Video Worlds",
         "Remember to be Curious: Episodic Context and Persistent Worlds for 3D Exploration",
         "Spackle: Completing Large View Single Image NVS with Adaptive Gaussians",
         "WorldCrafter: Consistent Video World Model with Implicit 3D-aware Memory"
       ],
       "citedByIds": [
+        "00e60d5a0e0ac993662f3fe173792bd9fefb5f06",
         "085b9ef2d76e54538f842d569676c8319208509e",
         "3acf83e38d7783ae90dd3e6c58661537e449ee99",
         "4378f319c75116868dc535a92462c3e0e9c79f89",
-        "5b1e44472d359db3ee0ec9be2f4d6402fa474f39"
+        "5b1e44472d359db3ee0ec9be2f4d6402fa474f39",
+        "b2ad47b08e4cb35ea5c045101151035bd2a79ffc",
+        "d63823f2afce025934011e59d7895863d2614aad"
       ]
     },
     {
@@ -17313,9 +18356,13 @@
       "semanticScholarPaperId": "1dabc19f769acb4c2aa2789539eac985563a0afd",
       "semanticScholarTitle": "Generative World Renderer",
       "publicationDate": "2026-04-02",
-      "internalCitationCount": 0,
-      "citedBy": [],
-      "citedByIds": []
+      "internalCitationCount": 1,
+      "citedBy": [
+        "PlayRender: Streaming Neural Rendering for Interactive Worlds"
+      ],
+      "citedByIds": [
+        "b7ac0dff74702a5e4614500d1fd9bdd480740fae"
+      ]
     },
     {
       "title": "LivingWorld: Interactive 4D World Generation with Environmental Dynamics",
@@ -17405,20 +18452,24 @@
       "semanticScholarPaperId": "02c762ee0da8295e1dcf856782d84ed24331e6e5",
       "semanticScholarTitle": "TexVerse: A Universe of 3D Objects with High-Resolution Textures",
       "publicationDate": "2025-08-14",
-      "internalCitationCount": 8,
+      "internalCitationCount": 10,
       "citedBy": [
         "Coarse3D: Controllable and Faithful Sparse Structure Generation for Image-to-3D",
         "Extracting Neural Materials from Multi-view Images",
         "Ink3D: Sculpting 3D Assets with Extremely Complex Textures via Video Generative Models",
         "Luce: Relightable Gaussians for 3D Asset Generation",
+        "Mosaic4D: Ray-Anchored 4D Mesh Generation",
         "Native and Compact Structured Latents for 3D Generation",
         "RouTex: Multi-reference 3D Texture Generation by Reprogramming Rotary Position Encoding",
         "T3lescope: Arbitrary-Resolution High-Fidelity Generative Surface Reconstruction from Images",
-        "TexSpot: 3D Texture Enhancement with Spatially-uniform Point Latent Representation"
+        "TexSpot: 3D Texture Enhancement with Spatially-uniform Point Latent Representation",
+        "UltraTex: Aligning Physical Knowledge for High-Fidelity PBR Texture Generation"
       ],
       "citedByIds": [
         "17c34bb60d305191f197d14c7f50621288083418",
+        "2b3901e98e5be8e157b7fe19edd9ddc3a90fe12e",
         "48c77b4cdd7567544cfd03832494d920abbe082c",
+        "54432e68bbdaa55062af4834ed85c756defec1b4",
         "55bd2aae818996443d388eb46e45db9710d8b3da",
         "55c5666d18adb604c7fe110ab54dcf3f8b7386b5",
         "63958b8b74bb6e1cc40e07634a74c12011b32715",
@@ -17445,15 +18496,17 @@
       "semanticScholarPaperId": "a46fcfaec5197c9941c0e99805742fcd2407ef97",
       "semanticScholarTitle": "MagicArticulate: Make Your 3D Models Articulation-Ready",
       "publicationDate": "2025-02-17",
-      "internalCitationCount": 4,
+      "internalCitationCount": 5,
       "citedBy": [
         "ActionMesh: Animated 3D Mesh Generation with Temporal 3D Diffusion",
+        "Ani4D: Animatable 4D Mesh Reconstruction from Monocular Video",
         "Hunyuan3D Studio: End-to-End AI Pipeline for Game-Ready 3D Asset Generation",
         "PhysX-Omni: Unified Simulation-Ready Physical 3D Generation for Rigid, Deformable, and Articulated Objects",
         "Stroke3D: Lifting 2D strokes into rigged 3D model via latent diffusion models"
       ],
       "citedByIds": [
         "0c394ef805e3931bcbb1b3186e6cca6d51f699f1",
+        "92806260e5f556ff2d07bba9bc239072730e9f40",
         "b05dfae80f8c07e15b701381e2bce91bb3f69d1d",
         "db9fe76a3f03d4d29c919d23e046b7450dd70199",
         "f03a7a6d40afbe662a6023dc59e13f0f2ba97f46"
@@ -17477,12 +18530,14 @@
       "semanticScholarPaperId": "b01e8f939c685dbf11cb38d3af7604ef1e77306f",
       "semanticScholarTitle": "SceneVerse: Scaling 3D Vision-Language Learning for Grounded Scene Understanding",
       "publicationDate": "2024-01-17",
-      "internalCitationCount": 1,
+      "internalCitationCount": 2,
       "citedBy": [
-        "Mosaic3D: Foundation Dataset and Model for Open-Vocabulary 3D Segmentation"
+        "Mosaic3D: Foundation Dataset and Model for Open-Vocabulary 3D Segmentation",
+        "ReflectScene:MLLM-Guided Closed-Loop Diffusion for 3D Indoor Scene Generation"
       ],
       "citedByIds": [
-        "cecd7234aed357230ca2b17e3439e180157f12e4"
+        "cecd7234aed357230ca2b17e3439e180157f12e4",
+        "fd88885e3a0c5d97453f73bef7844b2caad407a2"
       ]
     },
     {
@@ -17511,7 +18566,7 @@
       "semanticScholarPaperId": "834d55e57a99d58ea8b490dd7dc2f59aae2b211a",
       "semanticScholarTitle": "Paint-it: Text-to-Texture Synthesis via Deep Convolutional Texture Map Optimization and Physically-Based Rendering",
       "publicationDate": "2023-12-18",
-      "internalCitationCount": 8,
+      "internalCitationCount": 9,
       "citedBy": [
         "CasTex: Cascaded Text-to-Texture Synthesis via Explicit Texture Maps and Physically-Based Shading",
         "DreamMat: High-quality PBR Material Generation with Geometry- and Light-aware Diffusion Models",
@@ -17520,10 +18575,12 @@
         "Material Anything: Generating Materials for Any 3D Object via Diffusion",
         "Meta 3D Gen",
         "StyleTex: Style Image-Guided Texture Generation for 3D Models",
+        "UltraTex: Aligning Physical Knowledge for High-Fidelity PBR Texture Generation",
         "ZeroScene: A Zero-Shot Framework for 3D Scene Generation from a Single Image and Controllable Texture Editing"
       ],
       "citedByIds": [
         "1728aa9c046e5ce5fe51916252f417a808150101",
+        "2b3901e98e5be8e157b7fe19edd9ddc3a90fe12e",
         "56c49786c030a20f3a42a3d335bc30521250cb69",
         "587b427e6e98513e33656bb91bbaa5e3b9e978f4",
         "953376636504b88239d881704a567552fed466f4",
@@ -17557,13 +18614,14 @@
       "semanticScholarPaperId": "1b90e9e9734bed6b379ae87d688cb3b887baf597",
       "semanticScholarTitle": "Objaverse-XL: A Universe of 10M+ 3D Objects",
       "publicationDate": "2023-07-11",
-      "internalCitationCount": 88,
+      "internalCitationCount": 92,
       "citedBy": [
         "3DCarGen: Scalable 3D Car Generation via 3D-consistent Multi-view Synthesis",
         "3DTopia-XL: Scaling High-quality 3D Asset Generation via Primitive Diffusion",
         "AToM: Amortized Text-to-Mesh using 2D Diffusion",
         "ActionMesh: Animated 3D Mesh Generation with Temporal 3D Diffusion",
         "Amodal3R: Amodal 3D Reconstruction from Occluded 2D Images",
+        "Ani4D: Animatable 4D Mesh Reconstruction from Monocular Video",
         "Are We Ready for RL in Text-to-3D Generation? A Progressive Investigation",
         "ArtiScene: Language-Driven Artistic 3D Scene Generation Through Image Intermediary",
         "BoostDream: Efficient Refining for High-Quality Text-to-3D Generation from Multi-View Diffusion",
@@ -17607,6 +18665,7 @@
         "Make-Your-3D: Fast and Consistent Subject-Driven 3D Content Generation",
         "MeshRipple: Structured Autoregressive Generation of Artist-Meshes",
         "MorphAny3D: Unleashing the Power of Structured Latent in 3D Morphing",
+        "Mosaic4D: Ray-Anchored 4D Mesh Generation",
         "MultiCube: Compositional 3D Generation With Part-Level Semantic and Spatial Control",
         "NAMVIS: Next-Scale Autoregressive Multi-View Image Synthesis",
         "Native and Compact Structured Latents for 3D Generation",
@@ -17639,6 +18698,8 @@
         "Text-to-3D using Gaussian Splatting",
         "TripoSR: Fast 3D Object Reconstruction from a Single Image",
         "Turbo3D: Ultra-fast Text-to-3D Generation",
+        "Ultimate3D: teaching multimodal LLMs 3D camera-object relations by large-scale visual instruction data",
+        "UltraTex: Aligning Physical Knowledge for High-Fidelity PBR Texture Generation",
         "UnfoldArt: Zero-Shot Recovery of Full Articulated 3D Objects from Text or Image",
         "UniPhysGen: Unified Physical Grounding for Simulation-Ready 3D Assets",
         "World Tracing: Generative Pixel-Aligned Geometry Beyond the Visible",
@@ -17671,6 +18732,7 @@
         "2177967931f395f88faa630019e3cd9b1831ffc1",
         "2370c14e3090893a935f8bddd45f8cdef0265dc9",
         "2574a85178d9d13d447b55cb856d3b1f124cb28e",
+        "2b3901e98e5be8e157b7fe19edd9ddc3a90fe12e",
         "34276d30da30285f4ad348848ec746457730899a",
         "4279a38a098d1d359881b73c6a88a112fe93443a",
         "4299b79ef41601cf6e3e0603f7216d72b6d1315f",
@@ -17680,6 +18742,7 @@
         "505d165f3f2cb1ecae156bad3f061d30f3a1b083",
         "529e62cae04d3d7b458392033ba12d65c3444253",
         "52ddf158cdb6b5d6c97357438926049c3db901f5",
+        "54432e68bbdaa55062af4834ed85c756defec1b4",
         "55c5666d18adb604c7fe110ab54dcf3f8b7386b5",
         "58deeb11dc024962b1810952a946027f402ddb71",
         "5ed6817b51768f8c461fa816dcde00e77dfb57b8",
@@ -17697,6 +18760,7 @@
         "8b1229673fd46aed8b8400ce8843897bd4fcfefb",
         "8bbaea34567e3693653335ce0f70068b3a977c92",
         "8c6583a8334bb7688505d6f745a0dcf29203ee47",
+        "92806260e5f556ff2d07bba9bc239072730e9f40",
         "953376636504b88239d881704a567552fed466f4",
         "961408fc53c3b1af2739e67f77256ecd2ae57b1b",
         "989071b209da57f5764ec404d4a3352173f5a1c3",
@@ -17711,6 +18775,7 @@
         "afcfa12b0e922c8b9b7f811e08d9526721462edf",
         "b01e8f939c685dbf11cb38d3af7604ef1e77306f",
         "b05dfae80f8c07e15b701381e2bce91bb3f69d1d",
+        "b5bc8dab561ee4cb6e4ea51b6a609b814ed753ba",
         "b62b63a87738f53020540639a5de164f47a84287",
         "b71cffc1228d65f8697242677c4122212c08a60d",
         "bdddf0d539859996afcc2bb997c222947a75f36e",
@@ -17818,13 +18883,15 @@
       "semanticScholarPaperId": "1b31dbf44e68b698120552366df03e6e35a1e428",
       "semanticScholarTitle": "Objaverse: A Universe of Annotated 3D Objects",
       "publicationDate": "2022-12-15",
-      "internalCitationCount": 141,
+      "internalCitationCount": 145,
       "citedBy": [
         "3DCarGen: Scalable 3D Car Generation via 3D-consistent Multi-view Synthesis",
         "3DTopia-XL: Scaling High-quality 3D Asset Generation via Primitive Diffusion",
+        "A Mesh for Every Moment",
         "AGG: Amortized Generative 3D Gaussians for Single Image to 3D",
         "ActionMesh: Animated 3D Mesh Generation with Temporal 3D Diffusion",
         "AnchoredDream: Zero-Shot 360° Indoor Scene Generation from a Single View via Geometric Grounding",
+        "Ani4D: Animatable 4D Mesh Reconstruction from Monocular Video",
         "ArtiScene: Language-Driven Artistic 3D Scene Generation Through Image Intermediary",
         "AutoDecoding Latent 3D Diffusion Models",
         "Bolt3D: Generating 3D Scenes in Seconds",
@@ -17896,6 +18963,7 @@
         "MetaDreamer: Efficient Text-to-3D Creation With Disentangling Geometry and Texture",
         "Mira-Scene: Pixel-Aligned Layouts for Generative 3D Scene Reconstruction",
         "MorphAny3D: Unleashing the Power of Structured Latent in 3D Morphing",
+        "Mosaic4D: Ray-Anchored 4D Mesh Generation",
         "MultiCube: Compositional 3D Generation With Part-Level Semantic and Spatial Control",
         "MvDrag3D: Drag-based Creative 3D Editing via Multi-view Generation-Reconstruction Priors",
         "NAMVIS: Next-Scale Autoregressive Multi-View Image Synthesis",
@@ -17948,6 +19016,7 @@
         "The More You See in 2D, the More You Perceive in 3D",
         "TripoSR: Fast 3D Object Reconstruction from a Single Image",
         "Turbo3D: Ultra-fast Text-to-3D Generation",
+        "Ultimate3D: teaching multimodal LLMs 3D camera-object relations by large-scale visual instruction data",
         "UltraShape 1.0: High-Fidelity 3D Shape Generation via Scalable Geometric Refinement",
         "UnfoldArt: Zero-Shot Recovery of Full Articulated 3D Objects from Text or Image",
         "UniPhysGen: Unified Physical Grounding for Simulation-Ready 3D Assets",
@@ -18012,6 +19081,7 @@
         "529479ee539c8cbd7f85f0702a4290ad1e2956a9",
         "529e62cae04d3d7b458392033ba12d65c3444253",
         "53974e68d7ea681349e9cd13babb5d511dc86460",
+        "54432e68bbdaa55062af4834ed85c756defec1b4",
         "55bd2aae818996443d388eb46e45db9710d8b3da",
         "55c5666d18adb604c7fe110ab54dcf3f8b7386b5",
         "56c49786c030a20f3a42a3d335bc30521250cb69",
@@ -18042,6 +19112,7 @@
         "8b1229673fd46aed8b8400ce8843897bd4fcfefb",
         "8bbaea34567e3693653335ce0f70068b3a977c92",
         "8c6583a8334bb7688505d6f745a0dcf29203ee47",
+        "92806260e5f556ff2d07bba9bc239072730e9f40",
         "961408fc53c3b1af2739e67f77256ecd2ae57b1b",
         "9628d2ad834868d675f3d403269d848a6dec5399",
         "989071b209da57f5764ec404d4a3352173f5a1c3",
@@ -18060,6 +19131,7 @@
         "b01e8f939c685dbf11cb38d3af7604ef1e77306f",
         "b05dfae80f8c07e15b701381e2bce91bb3f69d1d",
         "b1c1ced6819be8cf2005fb38015184a3a3bbe542",
+        "b5bc8dab561ee4cb6e4ea51b6a609b814ed753ba",
         "b62b63a87738f53020540639a5de164f47a84287",
         "ba4f5ac55d1f9d6460f6bb93104ce04bfecdb311",
         "bbd989e42384784c2c610df4a03be37db43859ec",
@@ -18102,6 +19174,7 @@
         "f8bb83bc7c2aa11f6ac09cc6eaa7dac1a2df1110",
         "faf56cbe01e459829d887e76ff7a2ce55ce7bdce",
         "fbf78c26ff88a30aa8c1c899837c729fe6d088e7",
+        "fc5bab6b9138ebec22c989fe6c6236eb7fecc9c5",
         "fcd0de4066d93fa3822a14898008fa2dd99f7be6",
         "fefe5ccb33c99b1f6ad00c9dd5851869798be4cb"
       ]
