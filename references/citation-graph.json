@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-20T13:50:48.824Z",
+  "generatedAt": "2026-12-19T16:43:42.513Z",
   "source": "Semantic Scholar Academic Graph API",
   "direction": "source cites target",
   "nodes": [
@@ -51,6 +51,16 @@
       "citationCount": 0
     },
     {
+      "id": "00bc878df11dd5e29f424c70fb53fb1ad17c7ffb",
+      "title": "Seeing Around Occlusions: Steering Video Diffusion with Geometric Anchors for Training-Free Stereo Video Synthesis",
+      "externalIds": {
+        "ArXiv": "2612.28176",
+        "CorpusId": 298116030
+      },
+      "publicationDate": "2026-12-17",
+      "citationCount": 0
+    },
+    {
       "id": "00d3c25193aa2d08b954ba769734689051aa1e82",
       "title": "Wonderland: Navigating 3D Scenes From a Single Image",
       "externalIds": {
@@ -60,7 +70,27 @@
         "CorpusId": 274789623
       },
       "publicationDate": "2024-12-16",
-      "citationCount": 12
+      "citationCount": 14
+    },
+    {
+      "id": "00e60d5a0e0ac993662f3fe173792bd9fefb5f06",
+      "title": "Ref-Renderer: Beyond Geometric Proxies for Appearance-Aware Video Worlds",
+      "externalIds": {
+        "ArXiv": "2611.41277",
+        "CorpusId": 296643039
+      },
+      "publicationDate": "2026-11-30",
+      "citationCount": 0
+    },
+    {
+      "id": "0110fb0a8ddcbd35b6ac1ad00d9bb48afd559252",
+      "title": "4DAnything: Generalizable Feed-Forward 4D Reconstruction In-The-Wild",
+      "externalIds": {
+        "ArXiv": "2612.02443",
+        "CorpusId": 296715876
+      },
+      "publicationDate": "2026-12-01",
+      "citationCount": 0
     },
     {
       "id": "012d7d3ee690e5acadf416787651a8fe425e8eb3",
@@ -108,7 +138,7 @@
         "CorpusId": 280649738
       },
       "publicationDate": "2025-08-14",
-      "citationCount": 8
+      "citationCount": 10
     },
     {
       "id": "02fcf8bd74ab99dc74ae8bdf6491d564162067c4",
@@ -178,7 +208,7 @@
         "CorpusId": 268531375
       },
       "publicationDate": "2024-03-18",
-      "citationCount": 41
+      "citationCount": 44
     },
     {
       "id": "03ebe0fb80d3253a5231d0f1cbac7f3f20fa3aec",
@@ -190,7 +220,7 @@
         "CorpusId": 278886869
       },
       "publicationDate": "2025-05-23",
-      "citationCount": 17
+      "citationCount": 19
     },
     {
       "id": "0483be6c3ec6cd41ffe248f86effc7468d3ac7be",
@@ -226,7 +256,7 @@
         "CorpusId": 263605906
       },
       "publicationDate": "2023-10-02",
-      "citationCount": 22
+      "citationCount": 23
     },
     {
       "id": "05782b157d5468c08de9dbde9635ee9902f40b60",
@@ -262,7 +292,7 @@
         "PubMed": "41247906"
       },
       "publicationDate": "2025-02-10",
-      "citationCount": 34
+      "citationCount": 37
     },
     {
       "id": "071c61e03737de1297c07d6bae6aa9c8a2a669c7",
@@ -286,7 +316,7 @@
         "CorpusId": 281393957
       },
       "publicationDate": "2025-09-18",
-      "citationCount": 1
+      "citationCount": 2
     },
     {
       "id": "0779e185d2b59942305a4d37f72edaa00d6e2cde",
@@ -322,6 +352,16 @@
         "CorpusId": 288650503
       },
       "publicationDate": "2026-05-21",
+      "citationCount": 0
+    },
+    {
+      "id": "086eef13d7c5c7257bdd4583b0ef835d9aff291b",
+      "title": "TRoPE: Topology-aware Relative Positional Encoding for 4D Generation",
+      "externalIds": {
+        "ArXiv": "2611.23933",
+        "CorpusId": 296003324
+      },
+      "publicationDate": "2026-11-18",
       "citationCount": 0
     },
     {
@@ -474,7 +514,7 @@
         "CorpusId": 273970157
       },
       "publicationDate": null,
-      "citationCount": 4
+      "citationCount": 5
     },
     {
       "id": "0f9e3bf031a948615d2f68a22326d3222e662ddc",
@@ -541,7 +581,17 @@
         "CorpusId": 267523413
       },
       "publicationDate": "2024-02-07",
-      "citationCount": 87
+      "citationCount": 92
+    },
+    {
+      "id": "118d45c80fff8d97bc41e685d22ccc47d9ac3b34",
+      "title": "PanoWorld 2.0: Closing the Loop for Whole-House Reconstruction and Generation",
+      "externalIds": {
+        "ArXiv": "2612.26339",
+        "CorpusId": 297774042
+      },
+      "publicationDate": "2026-12-16",
+      "citationCount": 0
     },
     {
       "id": "120c370cae306b03c712045db72a33276ae95685",
@@ -564,7 +614,7 @@
         "CorpusId": 290852551
       },
       "publicationDate": "2026-08-05",
-      "citationCount": 0
+      "citationCount": 2
     },
     {
       "id": "12fd219f160e3f087d4aec5ecc5fb1113fb1468d",
@@ -642,7 +692,7 @@
         "CorpusId": 259171750
       },
       "publicationDate": "2023-06-15",
-      "citationCount": 26
+      "citationCount": 27
     },
     {
       "id": "17c34bb60d305191f197d14c7f50621288083418",
@@ -676,7 +726,7 @@
         "CorpusId": 270440501
       },
       "publicationDate": "2024-06-13",
-      "citationCount": 21
+      "citationCount": 25
     },
     {
       "id": "186c2b2386799fa599e2d77bc6945f7da66e5fab",
@@ -720,7 +770,7 @@
         "CorpusId": 254685588
       },
       "publicationDate": "2022-12-15",
-      "citationCount": 141
+      "citationCount": 145
     },
     {
       "id": "1b610296563ef5ce6de78e096d9bcc52543607d6",
@@ -756,7 +806,7 @@
         "CorpusId": 259836993
       },
       "publicationDate": "2023-07-11",
-      "citationCount": 88
+      "citationCount": 92
     },
     {
       "id": "1b99642e150ba3c589955820112d0336dbe44d45",
@@ -825,7 +875,7 @@
         "CorpusId": 287074045
       },
       "publicationDate": "2026-04-02",
-      "citationCount": 0
+      "citationCount": 1
     },
     {
       "id": "1e8403af2e1e7a8f803d8df9e8daac584f99c2a0",
@@ -873,7 +923,7 @@
         "CorpusId": 286489332
       },
       "publicationDate": "2026-03-12",
-      "citationCount": 3
+      "citationCount": 4
     },
     {
       "id": "1f515f7a9f60a4a6b5751f77058a86f26c03bbd1",
@@ -909,7 +959,7 @@
         "CorpusId": 290213154
       },
       "publicationDate": "2026-07-16",
-      "citationCount": 0
+      "citationCount": 1
     },
     {
       "id": "1fc51251ad880054895d764287742f873821a5a6",
@@ -934,6 +984,16 @@
       },
       "publicationDate": "2024-11-07",
       "citationCount": 15
+    },
+    {
+      "id": "2029aa3347c118c1b8086feef469dd9bdb96ebf3",
+      "title": "GAMMA: A Feed-Forward 4D Gaussian Reconstruction Model for Novel View Synthesis of Monocular Videos",
+      "externalIds": {
+        "ArXiv": "2612.04905",
+        "CorpusId": 296895715
+      },
+      "publicationDate": "2026-12-03",
+      "citationCount": 0
     },
     {
       "id": "20cb868a466afd13c4fbea6ec24510181f1764ec",
@@ -983,6 +1043,16 @@
       },
       "publicationDate": "2024-03-08",
       "citationCount": 41
+    },
+    {
+      "id": "21c31cdc826c5dff699765699466904277053b23",
+      "title": "Zing-1.0: A Playable World System Built on Controllable Rendering",
+      "externalIds": {
+        "ArXiv": "2611.27336",
+        "CorpusId": 296145142
+      },
+      "publicationDate": "2026-11-20",
+      "citationCount": 0
     },
     {
       "id": "2222f7e497e9ed59a8dc01996dacd14eef98b464",
@@ -1088,7 +1158,7 @@
         "CorpusId": 270845518
       },
       "publicationDate": "2024-06-28",
-      "citationCount": 1
+      "citationCount": 2
     },
     {
       "id": "25bd8267e37f3e9e55274eb9c26b10926c36fdcb",
@@ -1146,7 +1216,7 @@
         "CorpusId": 257663414
       },
       "publicationDate": "2023-03-22",
-      "citationCount": 49
+      "citationCount": 50
     },
     {
       "id": "26cd6d7bc287e87d58e5e17a9ce8472251fb69c3",
@@ -1229,6 +1299,17 @@
       "citationCount": 0
     },
     {
+      "id": "2b3901e98e5be8e157b7fe19edd9ddc3a90fe12e",
+      "title": "UltraTex: Aligning Physical Knowledge for High-Fidelity PBR Texture Generation",
+      "externalIds": {
+        "ArXiv": "2611.24941",
+        "DOI": "10.1145/3842583",
+        "CorpusId": 295664225
+      },
+      "publicationDate": "2026-11-09",
+      "citationCount": 0
+    },
+    {
       "id": "2b94785cbfd865a01cc68d7d4c7500b710e5e2fb",
       "title": "IT3D: Improved Text-to-3D Generation with Explicit View Synthesis",
       "externalIds": {
@@ -1306,7 +1387,7 @@
         "CorpusId": 257631738
       },
       "publicationDate": "2023-03-20",
-      "citationCount": 177
+      "citationCount": 182
     },
     {
       "id": "2d4e2b2a9f823ba7bb5b4409c40f22cc9087814a",
@@ -1382,7 +1463,7 @@
         "CorpusId": 287209389
       },
       "publicationDate": "2026-04-07",
-      "citationCount": 0
+      "citationCount": 1
     },
     {
       "id": "312925278eac957abec7dc8169e1bdf02249e202",
@@ -1430,7 +1511,7 @@
         "CorpusId": 285462681
       },
       "publicationDate": "2026-02-10",
-      "citationCount": 0
+      "citationCount": 1
     },
     {
       "id": "32a4aad0e7077a618eac33f798fd8c721ddf7ba0",
@@ -1486,7 +1567,7 @@
         "CorpusId": 269033473
       },
       "publicationDate": "2024-04-10",
-      "citationCount": 51
+      "citationCount": 53
     },
     {
       "id": "3563a929f2d17e16a6450bf375a3b0469fc7e53e",
@@ -1535,6 +1616,16 @@
       "citationCount": 0
     },
     {
+      "id": "39805f9019e9bf74bf716b3781429ce244944326",
+      "title": "4K4World: Photorealistic Feed-Forward 3D Gaussian Splatting at 4K Resolution",
+      "externalIds": {
+        "ArXiv": "2612.01299",
+        "CorpusId": 296715189
+      },
+      "publicationDate": "2026-12-01",
+      "citationCount": 0
+    },
+    {
       "id": "3acf83e38d7783ae90dd3e6c58661537e449ee99",
       "title": "WorldCrafter: Consistent Video World Model with Implicit 3D-aware Memory",
       "externalIds": {
@@ -1542,7 +1633,7 @@
         "CorpusId": 292219024
       },
       "publicationDate": "2026-09-21",
-      "citationCount": 0
+      "citationCount": 1
     },
     {
       "id": "3ae7f7c5db8df734a349198423492f9d4ca159cd",
@@ -1566,7 +1657,7 @@
         "CorpusId": 288254258
       },
       "publicationDate": "2026-05-14",
-      "citationCount": 4
+      "citationCount": 5
     },
     {
       "id": "3c13686750c9b2541bff9567ea440c96df810764",
@@ -1578,7 +1669,7 @@
         "CorpusId": 270559202
       },
       "publicationDate": "2024-06-14",
-      "citationCount": 11
+      "citationCount": 15
     },
     {
       "id": "3df4bb753cd741b4c8420e06730a05b599104f08",
@@ -1624,6 +1715,16 @@
         "CorpusId": 295823196
       },
       "publicationDate": "2026-11-11",
+      "citationCount": 0
+    },
+    {
+      "id": "400ba96dfdb6fcb1a16560ec556151f6ca98edb9",
+      "title": "RealRecon: Learning 3D Reconstruction on Real-World Data",
+      "externalIds": {
+        "ArXiv": "2612.06201",
+        "CorpusId": 296981584
+      },
+      "publicationDate": "2026-12-03",
       "citationCount": 0
     },
     {
@@ -1682,7 +1783,7 @@
         "CorpusId": 268248244
       },
       "publicationDate": "2024-03-04",
-      "citationCount": 27
+      "citationCount": 28
     },
     {
       "id": "4344f8973be4366988e63adf402456b822ea6c27",
@@ -1702,7 +1803,7 @@
         "CorpusId": 292227333
       },
       "publicationDate": "2026-09-22",
-      "citationCount": 0
+      "citationCount": 1
     },
     {
       "id": "438e9fb79c9e37d43223e61bb575ebd2dae0b0a7",
@@ -1771,7 +1872,7 @@
         "CorpusId": 253018385
       },
       "publicationDate": "2022-10-20",
-      "citationCount": 21
+      "citationCount": 22
     },
     {
       "id": "45ce01446a0b85e84aa29c3209f25e0844a1cd45",
@@ -1783,7 +1884,7 @@
         "CorpusId": 256503775
       },
       "publicationDate": "2023-02-02",
-      "citationCount": 21
+      "citationCount": 22
     },
     {
       "id": "45cea06661862dd27aa45d7bb6e26b12ef6f31f5",
@@ -1829,7 +1930,7 @@
         "CorpusId": 287607948
       },
       "publicationDate": "2026-04-17",
-      "citationCount": 0
+      "citationCount": 1
     },
     {
       "id": "48c77b4cdd7567544cfd03832494d920abbe082c",
@@ -1889,7 +1990,7 @@
         "CorpusId": 269791465
       },
       "publicationDate": "2024-05-16",
-      "citationCount": 41
+      "citationCount": 48
     },
     {
       "id": "49b4485b2034f7d3215d5d5c78131a1a32748aad",
@@ -1928,6 +2029,16 @@
       "citationCount": 0
     },
     {
+      "id": "4becd4d15d6175db44300b7d85ea7fcd3c258664",
+      "title": "NIRJALA: Draining the Sea out of Gaussian Splatting with Three-Path Optics and Reversible Physics",
+      "externalIds": {
+        "ArXiv": "2611.23450",
+        "CorpusId": 296004649
+      },
+      "publicationDate": "2026-11-17",
+      "citationCount": 0
+    },
+    {
       "id": "4c94d04afa4309ec2f06bdd0fe3781f91461b362",
       "title": "DreamFusion: Text-to-3D using 2D Diffusion",
       "externalIds": {
@@ -1937,7 +2048,7 @@
         "CorpusId": 252596091
       },
       "publicationDate": "2022-09-29",
-      "citationCount": 301
+      "citationCount": 306
     },
     {
       "id": "4d7de7b64be6dce4c7beece2ed1553ce5653abaf",
@@ -2008,7 +2119,7 @@
         "CorpusId": 277104133
       },
       "publicationDate": "2025-03-17",
-      "citationCount": 7
+      "citationCount": 9
     },
     {
       "id": "505d165f3f2cb1ecae156bad3f061d30f3a1b083",
@@ -2071,6 +2182,16 @@
       "citationCount": 4
     },
     {
+      "id": "52f2087ff311bacaaa267429b68cd70ffe3aa921",
+      "title": "UniDriveDreamer2: Geometry-Guided Dual-Stream Diffusion for Joint Driving Video and LiDAR Generation",
+      "externalIds": {
+        "ArXiv": "2612.20349",
+        "CorpusId": 297700720
+      },
+      "publicationDate": "2026-12-13",
+      "citationCount": 0
+    },
+    {
       "id": "533fb8568919b655b287ce2f7097f1a3327ce59d",
       "title": "RoamScene3D: Immersive Text-to-3D Scene Generation via Adaptive Object-aware Roaming",
       "externalIds": {
@@ -2104,7 +2225,7 @@
         "CorpusId": 257636679
       },
       "publicationDate": "2023-03-20",
-      "citationCount": 37
+      "citationCount": 38
     },
     {
       "id": "53fb186998563080b1807684570d8368ef5bab49",
@@ -2130,6 +2251,17 @@
       },
       "publicationDate": "2024-02-14",
       "citationCount": 1
+    },
+    {
+      "id": "54432e68bbdaa55062af4834ed85c756defec1b4",
+      "title": "Mosaic4D: Ray-Anchored 4D Mesh Generation",
+      "externalIds": {
+        "ArXiv": "2612.18685",
+        "DOI": "10.48550/arxiv.2612.18685",
+        "CorpusId": 297608434
+      },
+      "publicationDate": "2026-12-11",
+      "citationCount": 0
     },
     {
       "id": "553fd3891aaa51991b277a175aeff3e363508aab",
@@ -2185,7 +2317,7 @@
         "CorpusId": 270062618
       },
       "publicationDate": "2024-05-27",
-      "citationCount": 6
+      "citationCount": 7
     },
     {
       "id": "5749fa6343d757caa7ef6b2a25ca14c14f22cee0",
@@ -2288,7 +2420,7 @@
         "CorpusId": 291257636
       },
       "publicationDate": "2026-08-20",
-      "citationCount": 0
+      "citationCount": 1
     },
     {
       "id": "59cdaccfa70dd663c4a57291c4d502bea31745ed",
@@ -2313,6 +2445,16 @@
       "citationCount": 1
     },
     {
+      "id": "5a1b49e05e9fdb54c4b6e91a2fb63b81333566ee",
+      "title": "GTR-Mesh: Geometry-Texture-Ready Mesh Reconstruction from Multiview Images",
+      "externalIds": {
+        "ArXiv": "2611.37259",
+        "CorpusId": 296539639
+      },
+      "publicationDate": "2026-11-27",
+      "citationCount": 0
+    },
+    {
       "id": "5affc264027ec9fc95709c059613333b946cf271",
       "title": "TEXTure: Text-Guided Texturing of 3D Shapes",
       "externalIds": {
@@ -2322,7 +2464,7 @@
         "CorpusId": 256597953
       },
       "publicationDate": "2023-02-03",
-      "citationCount": 60
+      "citationCount": 61
     },
     {
       "id": "5b1e44472d359db3ee0ec9be2f4d6402fa474f39",
@@ -2403,6 +2545,26 @@
       "citationCount": 9
     },
     {
+      "id": "61db105a6c6b09e07b3a9ae001757c756d5d0ca7",
+      "title": "GTA: Generative Tower of Agents for Scalable Holonic Scene Generation",
+      "externalIds": {
+        "ArXiv": "2611.23727",
+        "CorpusId": 296004429
+      },
+      "publicationDate": "2026-11-18",
+      "citationCount": 0
+    },
+    {
+      "id": "63866116b46e748a1252e6848f1e524335f6a90f",
+      "title": "Freeforward4d: Annotation-free feed-forward 4d reconstruction of driving scenes",
+      "externalIds": {
+        "ArXiv": "2611.24007",
+        "CorpusId": 296003481
+      },
+      "publicationDate": "2026-11-18",
+      "citationCount": 0
+    },
+    {
       "id": "63958b8b74bb6e1cc40e07634a74c12011b32715",
       "title": "T3lescope: Arbitrary-Resolution High-Fidelity Generative Surface Reconstruction from Images",
       "externalIds": {
@@ -2410,7 +2572,7 @@
         "CorpusId": 292589935
       },
       "publicationDate": "2026-10-02",
-      "citationCount": 0
+      "citationCount": 1
     },
     {
       "id": "63f9e703713a0eea40cc428e5e81d61f77adae11",
@@ -2473,6 +2635,16 @@
       "citationCount": 4
     },
     {
+      "id": "67ba4e7c36e7a73e3d1d2348f59554f52da60061",
+      "title": "Geometrically Accurate Feed-Forward Gaussian Splatting for Unbounded Scenes",
+      "externalIds": {
+        "ArXiv": "2611.35287",
+        "CorpusId": 296541430
+      },
+      "publicationDate": "2026-11-25",
+      "citationCount": 0
+    },
+    {
       "id": "67eb64096c4a0c3aca92f1a1229bdae06eaa73c4",
       "title": "One-shot Implicit Animatable Avatars with Model-based Priors",
       "externalIds": {
@@ -2482,7 +2654,7 @@
         "CorpusId": 254246303
       },
       "publicationDate": "2022-12-05",
-      "citationCount": 5
+      "citationCount": 6
     },
     {
       "id": "697667ff070c0e631f219b0fafbfea102e08b39a",
@@ -2510,6 +2682,16 @@
       "citationCount": 2
     },
     {
+      "id": "6a91e4c0d0595690c693e4a09c390c5d978d7998",
+      "title": "RigiTree: Pose-Free 4D Reconstruction of Dynamic Urban Scenes from a Moving Camera Rig",
+      "externalIds": {
+        "ArXiv": "2612.27727",
+        "CorpusId": 298117097
+      },
+      "publicationDate": "2026-12-17",
+      "citationCount": 0
+    },
+    {
       "id": "6acba611d0395530b3b6a6ed935c4f5d933169ee",
       "title": "Hi3D: Pursuing High-Resolution Image-to-3D Generation with Video Diffusion Models",
       "externalIds": {
@@ -2531,7 +2713,7 @@
         "CorpusId": 261030350
       },
       "publicationDate": "2023-08-18",
-      "citationCount": 10
+      "citationCount": 11
     },
     {
       "id": "6b7f4e9947707a9b66eb6448cdb2200dcebf6ebc",
@@ -2555,7 +2737,7 @@
         "CorpusId": 261397321
       },
       "publicationDate": "2023-08-31",
-      "citationCount": 3
+      "citationCount": 4
     },
     {
       "id": "6c06fc704c4c0a8d5ef43e48e615eede81ad4531",
@@ -2579,7 +2761,17 @@
         "CorpusId": 277103685
       },
       "publicationDate": "2025-03-18",
-      "citationCount": 11
+      "citationCount": 14
+    },
+    {
+      "id": "6d953bb8c618fb2249cd7271f3c1372b67f5ecbc",
+      "title": "WorldWithin: Native 3D Scene Generation in World Space with Video Diffusion Priors",
+      "externalIds": {
+        "ArXiv": "2612.16406",
+        "CorpusId": 297522018
+      },
+      "publicationDate": "2026-12-10",
+      "citationCount": 0
     },
     {
       "id": "6d9609ccf84e0ecb2d59844b5135e77933939003",
@@ -2603,7 +2795,19 @@
         "CorpusId": 278535499
       },
       "publicationDate": "2025-05-12",
-      "citationCount": 10
+      "citationCount": 11
+    },
+    {
+      "id": "6db1a534a96e836856df7b7b4bafce8e5e45c873",
+      "title": "Geometry-Aware Representation Denoising for Robust Multi-view 3D Reconstruction",
+      "externalIds": {
+        "DBLP": "journals/corr/abs-2605-26230",
+        "ArXiv": "2605.26230",
+        "DOI": "10.48550/arXiv.2605.26230",
+        "CorpusId": 288672074
+      },
+      "publicationDate": "2026-05-25",
+      "citationCount": 0
     },
     {
       "id": "6e728f4d7c6866b97e1093818c745e5e70704e09",
@@ -2697,7 +2901,7 @@
         "CorpusId": 280128417
       },
       "publicationDate": "2025-07-09",
-      "citationCount": 2
+      "citationCount": 3
     },
     {
       "id": "72e54db6eebb99d4039cd66cb5dad6a40b31cf87",
@@ -2894,6 +3098,27 @@
         "CorpusId": 269292891
       },
       "publicationDate": "2024-04-22",
+      "citationCount": 0
+    },
+    {
+      "id": "76a0f6ac89fced18aefd62acf1790d93e2c61abb",
+      "title": "Faithful Observation-Grounded 3D Mesh Generation via Latent Forcing",
+      "externalIds": {
+        "ArXiv": "2612.18731",
+        "DOI": "10.48550/arxiv.2612.18731",
+        "CorpusId": 297608038
+      },
+      "publicationDate": "2026-12-11",
+      "citationCount": 0
+    },
+    {
+      "id": "76b3f46337a65f77feeebc2f9ac2a734c787eda7",
+      "title": "Invers3R: Streaming Scene-scale Inverse Rendering",
+      "externalIds": {
+        "ArXiv": "2612.23760",
+        "CorpusId": 297714259
+      },
+      "publicationDate": "2026-12-15",
       "citationCount": 0
     },
     {
@@ -3230,7 +3455,7 @@
         "CorpusId": 266359283
       },
       "publicationDate": "2023-12-18",
-      "citationCount": 8
+      "citationCount": 9
     },
     {
       "id": "836f0d803332853bb12a89495ea30f0e91c97bf6",
@@ -3369,6 +3594,16 @@
       "citationCount": 0
     },
     {
+      "id": "874fc16052217eb10b68c55884e395da320e6a1e",
+      "title": "PNFSurf: Gaussian Surface Reconstruction Guided by Projective Normal Fields",
+      "externalIds": {
+        "ArXiv": "2612.24706",
+        "CorpusId": 297713954
+      },
+      "publicationDate": "2026-12-15",
+      "citationCount": 0
+    },
+    {
       "id": "8780c752e144b9f1548ea765c713a6d000dfca59",
       "title": "ThinkBLOX: 3D Indoor Scene Generation with Progressive Reasoning",
       "externalIds": {
@@ -3432,7 +3667,7 @@
         "CorpusId": 290788668
       },
       "publicationDate": "2026-07-30",
-      "citationCount": 1
+      "citationCount": 2
     },
     {
       "id": "8941e477b2f39eb92712f04400412da60d349ec1",
@@ -3444,7 +3679,7 @@
         "CorpusId": 252089441
       },
       "publicationDate": "2022-03-24",
-      "citationCount": 73
+      "citationCount": 74
     },
     {
       "id": "89427868fea9cad2d51986e862931771993c22ef",
@@ -3562,7 +3797,7 @@
         "CorpusId": 290148536
       },
       "publicationDate": "2026-07-14",
-      "citationCount": 0
+      "citationCount": 1
     },
     {
       "id": "8bbaea34567e3693653335ce0f70068b3a977c92",
@@ -3586,7 +3821,7 @@
         "CorpusId": 268987482
       },
       "publicationDate": "2024-04-04",
-      "citationCount": 4
+      "citationCount": 6
     },
     {
       "id": "8cb0d1bd37874733933ac57edd8c70daa4833be7",
@@ -3625,6 +3860,26 @@
       "citationCount": 12
     },
     {
+      "id": "8ee14f8a99ec65ac74f2c0a9fc600ec5de0d5f90",
+      "title": "LuxAvatar: Real-Time Relightable Head Avatars via Causal Neural Shading of 3D Intrinsic Proxies",
+      "externalIds": {
+        "ArXiv": "2611.34940",
+        "CorpusId": 296293035
+      },
+      "publicationDate": "2026-11-25",
+      "citationCount": 0
+    },
+    {
+      "id": "8f6a378ce862e5dda23760c6d131e59d8926c349",
+      "title": "FoundSurface: Feedforward Ray-Based 3D Scene Surface Reconstruction from Unposed Images",
+      "externalIds": {
+        "ArXiv": "2611.34128",
+        "CorpusId": 296292833
+      },
+      "publicationDate": "2026-11-25",
+      "citationCount": 0
+    },
+    {
       "id": "8f80620a8bf12fc6001248ca0cc3d2449db10a8f",
       "title": "DATID-3D: Diversity-Preserved Domain Adaptation Using Text-to-Image Diffusion for 3D Generative Model",
       "externalIds": {
@@ -3659,6 +3914,26 @@
       },
       "publicationDate": "2024-05-22",
       "citationCount": 2
+    },
+    {
+      "id": "90969efd40c80d95bd0d053c2da863ce81da9006",
+      "title": "PivotSplat: Geometrically Accurate Feed-Forward Gaussian Splatting from Dense Views",
+      "externalIds": {
+        "ArXiv": "2612.23577",
+        "CorpusId": 297715085
+      },
+      "publicationDate": "2026-12-15",
+      "citationCount": 0
+    },
+    {
+      "id": "92806260e5f556ff2d07bba9bc239072730e9f40",
+      "title": "Ani4D: Animatable 4D Mesh Reconstruction from Monocular Video",
+      "externalIds": {
+        "ArXiv": "2612.06393",
+        "CorpusId": 297290879
+      },
+      "publicationDate": "2026-12-03",
+      "citationCount": 0
     },
     {
       "id": "9282caf1a637a43a13b6ffa357ffb438ccc2edc1",
@@ -3748,7 +4023,7 @@
         "CorpusId": 287472529
       },
       "publicationDate": "2026-04-14",
-      "citationCount": 4
+      "citationCount": 7
     },
     {
       "id": "953376636504b88239d881704a567552fed466f4",
@@ -3772,7 +4047,7 @@
         "CorpusId": 288649325
       },
       "publicationDate": "2026-05-22",
-      "citationCount": 1
+      "citationCount": 4
     },
     {
       "id": "95aa6fa4e42387561cff22378348d528adea37f2",
@@ -3784,7 +4059,7 @@
         "CorpusId": 257636653
       },
       "publicationDate": "2023-03-21",
-      "citationCount": 32
+      "citationCount": 33
     },
     {
       "id": "95aed32d88c74bb7dcd66951e09bf12c09d5db98",
@@ -3854,6 +4129,16 @@
       "citationCount": 0
     },
     {
+      "id": "96f29a55a6fcaf4c0f1863f04835b1be991d390b",
+      "title": "Splatting the Invisible: Geometry and Appearance Scene Completion from Sparse Views",
+      "externalIds": {
+        "ArXiv": "2612.00753",
+        "CorpusId": 296715805
+      },
+      "publicationDate": "2026-12-01",
+      "citationCount": 0
+    },
+    {
       "id": "97adc5b9674a85d430ab8e85e67cf40895927e20",
       "title": "Text-based Animatable 3D Avatars with Morphable Model Alignment",
       "externalIds": {
@@ -3909,7 +4194,18 @@
         "CorpusId": 261395233
       },
       "publicationDate": "2023-08-31",
-      "citationCount": 131
+      "citationCount": 133
+    },
+    {
+      "id": "9b78b7446452c99915cd9a21650a2f8d04b50bcf",
+      "title": "Coloring Plato's Cave: Generative Single-View 3D Reconstruction from RGB and Two-Bounce LiDAR",
+      "externalIds": {
+        "ArXiv": "2612.20292",
+        "DOI": "10.48550/arxiv.2612.20292",
+        "CorpusId": 297700802
+      },
+      "publicationDate": "2026-12-12",
+      "citationCount": 0
     },
     {
       "id": "9c3620b579733cdab76ce2aed87b69674b5dc877",
@@ -3946,6 +4242,16 @@
       },
       "publicationDate": "2026-01-23",
       "citationCount": 1
+    },
+    {
+      "id": "9d38656aba21af17df634813366b94788822b49b",
+      "title": "Surf-Style: Surface-Based Scene Stylization",
+      "externalIds": {
+        "ArXiv": "2611.34062",
+        "CorpusId": 296292403
+      },
+      "publicationDate": "2026-11-25",
+      "citationCount": 0
     },
     {
       "id": "9d4de53b20c0cccb1372f22a4c43c8cfd5da3e94",
@@ -4063,6 +4369,16 @@
       "citationCount": 0
     },
     {
+      "id": "9fa0468874d6f5a09016576ccf66f3b61beb47ed",
+      "title": "View-Consistent 3D Material Editing with Physically Based Inverse Rendering",
+      "externalIds": {
+        "ArXiv": "2612.25265",
+        "CorpusId": 297773779
+      },
+      "publicationDate": "2026-12-15",
+      "citationCount": 0
+    },
+    {
       "id": "a0c81896779c786bf69afb1374405b46704251b6",
       "title": "FreeAnimate: Training-Free Human Image Animation with Preview-Guided Denoising",
       "externalIds": {
@@ -4084,6 +4400,16 @@
         "CorpusId": 277043904
       },
       "publicationDate": "2025-03-14",
+      "citationCount": 1
+    },
+    {
+      "id": "a217c520bf5efbc2c84c8ae69c08dbd5b13562bd",
+      "title": "VSurf: Feed-forward Visual Surface Learning with Structured Scene States",
+      "externalIds": {
+        "ArXiv": "2612.10398",
+        "CorpusId": 297354618
+      },
+      "publicationDate": "2026-12-07",
       "citationCount": 0
     },
     {
@@ -4155,7 +4481,17 @@
         "CorpusId": 276421721
       },
       "publicationDate": "2025-02-17",
-      "citationCount": 4
+      "citationCount": 5
+    },
+    {
+      "id": "a4e3b22b50dd9ad00a6165649d293aa1d607be54",
+      "title": "Multi-Band Galaxy Novel-View Synthesis with Radiative Gaussian Fields",
+      "externalIds": {
+        "ArXiv": "2611.24723",
+        "CorpusId": 296004196
+      },
+      "publicationDate": "2026-11-18",
+      "citationCount": 0
     },
     {
       "id": "a55de8fa62869389ee3e84a10c4f9476d38d640b",
@@ -4192,6 +4528,26 @@
       "citationCount": 0
     },
     {
+      "id": "a62306aea8df51a88e3f5cf702ddb5cd508dae27",
+      "title": "TSIR: Ray-Traced Triangle Splats for Inverse Rendering",
+      "externalIds": {
+        "ArXiv": "2611.27030",
+        "CorpusId": 296144550
+      },
+      "publicationDate": "2026-11-20",
+      "citationCount": 0
+    },
+    {
+      "id": "a7a04ccb844c41ba23444743c2315aa8c0ce9de8",
+      "title": "RAPID: Reconstruction Accelerated by Polarization-Informed Depth for 2D Gaussian Splatting",
+      "externalIds": {
+        "ArXiv": "2611.24404",
+        "CorpusId": 296003012
+      },
+      "publicationDate": "2026-11-18",
+      "citationCount": 0
+    },
+    {
       "id": "a7fc93336d227bdb5d75966cc4555c62b501f26d",
       "title": "RelaxFlow: Text-Driven Amodal 3D Generation",
       "externalIds": {
@@ -4214,6 +4570,17 @@
       },
       "publicationDate": "2025-09-22",
       "citationCount": 1
+    },
+    {
+      "id": "a89244e034c5edec5cc5fa951f1eda2835f15e97",
+      "title": "Free360Head: Continuous-View Full-Head Generation via 3D-Aware Guidance",
+      "externalIds": {
+        "ArXiv": "2612.19307",
+        "DOI": "10.48550/arxiv.2612.19307",
+        "CorpusId": 297702506
+      },
+      "publicationDate": "2026-12-09",
+      "citationCount": 0
     },
     {
       "id": "a8efa7087fd6d84d5d84fd6c7c7cfb9d7ddb6dce",
@@ -4261,7 +4628,7 @@
         "CorpusId": 286223759
       },
       "publicationDate": "2026-02-28",
-      "citationCount": 1
+      "citationCount": 3
     },
     {
       "id": "abb90417b9f4f7783873494237ab3cc7dc0086c5",
@@ -4333,7 +4700,7 @@
         "CorpusId": 289706610
       },
       "publicationDate": "2026-07-01",
-      "citationCount": 0
+      "citationCount": 1
     },
     {
       "id": "afcfa12b0e922c8b9b7f811e08d9526721462edf",
@@ -4393,7 +4760,7 @@
         "CorpusId": 267028244
       },
       "publicationDate": "2024-01-17",
-      "citationCount": 1
+      "citationCount": 2
     },
     {
       "id": "b05dfae80f8c07e15b701381e2bce91bb3f69d1d",
@@ -4405,7 +4772,7 @@
         "CorpusId": 284935670
       },
       "publicationDate": "2026-01-22",
-      "citationCount": 2
+      "citationCount": 6
     },
     {
       "id": "b068f56f94c74340160a15caa9e0d2f0c72ffb79",
@@ -4415,7 +4782,7 @@
         "CorpusId": 292738097
       },
       "publicationDate": "2026-10-08",
-      "citationCount": 0
+      "citationCount": 1
     },
     {
       "id": "b12aa243528dc632551c7285628694cd4286bb14",
@@ -4464,6 +4831,16 @@
       "citationCount": 1
     },
     {
+      "id": "b2ad47b08e4cb35ea5c045101151035bd2a79ffc",
+      "title": "MoWorld-1.5: A Reconstruction-Native World Model for Navigable 3D Worlds",
+      "externalIds": {
+        "ArXiv": "2612.27264",
+        "CorpusId": 298116923
+      },
+      "publicationDate": "2026-12-16",
+      "citationCount": 0
+    },
+    {
       "id": "b41944dbf5833dd4e6db4aee05ab4fbd60398397",
       "title": "FlashWorld: High-quality 3D Scene Generation within Seconds",
       "externalIds": {
@@ -4473,7 +4850,17 @@
         "CorpusId": 282102520
       },
       "publicationDate": "2025-10-15",
-      "citationCount": 5
+      "citationCount": 6
+    },
+    {
+      "id": "b45dda818d57c91c8fbaa234ed95918872fae94c",
+      "title": "Beyond Appearance: Evidence-Guided Programmatic 3D Scene Reconstruction with Agentic Lighting Reasoning",
+      "externalIds": {
+        "ArXiv": "2611.24565",
+        "CorpusId": 296004628
+      },
+      "publicationDate": "2026-11-18",
+      "citationCount": 0
     },
     {
       "id": "b4746593e475324cd3b9f011fade41e201977f4f",
@@ -4485,7 +4872,7 @@
         "CorpusId": 288254740
       },
       "publicationDate": "2026-05-14",
-      "citationCount": 1
+      "citationCount": 2
     },
     {
       "id": "b4ece600c6dadd41b0b38d8359ce8e5b544305a9",
@@ -4497,7 +4884,7 @@
         "CorpusId": 254125457
       },
       "publicationDate": "2022-12-01",
-      "citationCount": 29
+      "citationCount": 30
     },
     {
       "id": "b564d3673bbe1258b77dab5b6b4144bb40fdd399",
@@ -4522,6 +4909,17 @@
       },
       "publicationDate": "2024-01-02",
       "citationCount": 4
+    },
+    {
+      "id": "b5bc8dab561ee4cb6e4ea51b6a609b814ed753ba",
+      "title": "Ultimate3D: teaching multimodal LLMs 3D camera-object relations by large-scale visual instruction data",
+      "externalIds": {
+        "ArXiv": "2611.24795",
+        "DOI": "10.1007/s00138-026-01968-w",
+        "CorpusId": 296003618
+      },
+      "publicationDate": "2026-11-18",
+      "citationCount": 0
     },
     {
       "id": "b5cb6f50c20b1ecc5e8bb1af9611527f9a23184d",
@@ -4588,6 +4986,16 @@
       "citationCount": 5
     },
     {
+      "id": "b7ac0dff74702a5e4614500d1fd9bdd480740fae",
+      "title": "PlayRender: Streaming Neural Rendering for Interactive Worlds",
+      "externalIds": {
+        "ArXiv": "2611.38025",
+        "CorpusId": 296639482
+      },
+      "publicationDate": "2026-11-24",
+      "citationCount": 0
+    },
+    {
       "id": "b83f69213504e1e56c4ddcd2c1393a1c168f26a7",
       "title": "Vision-as-Inverse-Graphics Agent via Interleaved Multimodal Reasoning",
       "externalIds": {
@@ -4597,7 +5005,7 @@
         "CorpusId": 284860807
       },
       "publicationDate": "2026-01-16",
-      "citationCount": 7
+      "citationCount": 8
     },
     {
       "id": "b8f8ccbd44491eb63fc8f1eaba0a1e2c5070fbef",
@@ -4607,7 +5015,7 @@
         "CorpusId": 291033577
       },
       "publicationDate": "2026-08-12",
-      "citationCount": 0
+      "citationCount": 1
     },
     {
       "id": "ba44d45d7e0614b5c3bc5bb00328a692860019c3",
@@ -4727,7 +5135,7 @@
         "CorpusId": 253708074
       },
       "publicationDate": "2022-11-18",
-      "citationCount": 204
+      "citationCount": 205
     },
     {
       "id": "be50b554fd2fb37982bae3d0e359f1520b8665f9",
@@ -4829,7 +5237,7 @@
         "CorpusId": 283226150
       },
       "publicationDate": "2025-11-20",
-      "citationCount": 2
+      "citationCount": 3
     },
     {
       "id": "c2917da5abbf0f0cfb4ce366b180359ff8a9deae",
@@ -4868,6 +5276,16 @@
       "citationCount": 3
     },
     {
+      "id": "c4837273fd75f2e7008e5841e9e13548bc610199",
+      "title": "UnboundRun: Real-Time Endless Parkour Worlds with 3D Visibility-Guided Memory",
+      "externalIds": {
+        "ArXiv": "2612.02942",
+        "CorpusId": 296770601
+      },
+      "publicationDate": "2026-12-02",
+      "citationCount": 0
+    },
+    {
       "id": "c4de03828e940d065f8db487917fc5ea18573d6e",
       "title": "Towards Alias-Free 4D Gaussian Representations with Motion-Aware Filtering",
       "externalIds": {
@@ -4875,6 +5293,16 @@
         "CorpusId": 291325218
       },
       "publicationDate": "2026-08-22",
+      "citationCount": 0
+    },
+    {
+      "id": "c530c641473b0d8245358a8fea71739982774192",
+      "title": "WaveView: The Novel View Is in the Noise",
+      "externalIds": {
+        "ArXiv": "2611.23994",
+        "CorpusId": 296004174
+      },
+      "publicationDate": "2026-11-18",
       "citationCount": 0
     },
     {
@@ -4921,7 +5349,7 @@
         "CorpusId": 258887357
       },
       "publicationDate": "2023-05-25",
-      "citationCount": 167
+      "citationCount": 169
     },
     {
       "id": "c631e3d465d8a9f0b39aa865f1c867081998f856",
@@ -5006,7 +5434,7 @@
         "CorpusId": 277104152
       },
       "publicationDate": "2025-03-18",
-      "citationCount": 12
+      "citationCount": 13
     },
     {
       "id": "c7f4a93754a29426acc9bf9c03db27b6106eecaf",
@@ -5018,7 +5446,7 @@
         "CorpusId": 265034292
       },
       "publicationDate": "2023-11-06",
-      "citationCount": 12
+      "citationCount": 16
     },
     {
       "id": "c8a20e10b4c77983fdda9bb6ac336917ccb45cd9",
@@ -5073,7 +5501,7 @@
         "CorpusId": 289301530
       },
       "publicationDate": "2026-06-15",
-      "citationCount": 3
+      "citationCount": 4
     },
     {
       "id": "cae2a7bacfde502a04af010b04e47800b8f20d26",
@@ -5095,6 +5523,16 @@
         "CorpusId": 292589996
       },
       "publicationDate": "2026-10-02",
+      "citationCount": 0
+    },
+    {
+      "id": "cb86f1caee818d520aa59166834e23148df323f0",
+      "title": "PUG: Prior-Guided Anisotropy for Expressive 3D Gaussian Human Avatars",
+      "externalIds": {
+        "ArXiv": "2612.14184",
+        "CorpusId": 297451467
+      },
+      "publicationDate": "2026-12-09",
       "citationCount": 0
     },
     {
@@ -5199,7 +5637,7 @@
         "CorpusId": 257952179
       },
       "publicationDate": "2023-04-05",
-      "citationCount": 40
+      "citationCount": 41
     },
     {
       "id": "cfed5690764538a0abe59bd64b75442e794ced50",
@@ -5257,7 +5695,7 @@
         "CorpusId": 289628796
       },
       "publicationDate": "2026-06-25",
-      "citationCount": 0
+      "citationCount": 1
     },
     {
       "id": "d0b04635d7c9602a1e8fd0b2df3a61bd68954f0b",
@@ -5354,6 +5792,16 @@
       "citationCount": 2
     },
     {
+      "id": "d63823f2afce025934011e59d7895863d2614aad",
+      "title": "Autoregressive View Model",
+      "externalIds": {
+        "ArXiv": "2611.23417",
+        "CorpusId": 296003039
+      },
+      "publicationDate": "2026-11-17",
+      "citationCount": 0
+    },
+    {
       "id": "d65e6130f30b66b2d5a6b14ae304831286f87a20",
       "title": "MVD^2: Efficient Multiview 3D Reconstruction for Multiview Diffusion",
       "externalIds": {
@@ -5407,6 +5855,16 @@
         "CorpusId": 291905866
       },
       "publicationDate": "2026-09-10",
+      "citationCount": 0
+    },
+    {
+      "id": "d7643b20b4889c3b7011f1c620fc3fad3e566fa6",
+      "title": "Grog3D: 3D Grounded Generation of Complete Scenes from Sparse Views",
+      "externalIds": {
+        "ArXiv": "2612.16782",
+        "CorpusId": 297521583
+      },
+      "publicationDate": "2026-12-10",
       "citationCount": 0
     },
     {
@@ -5542,7 +6000,7 @@
         "CorpusId": 288862300
       },
       "publicationDate": "2026-06-01",
-      "citationCount": 1
+      "citationCount": 2
     },
     {
       "id": "db9fe76a3f03d4d29c919d23e046b7450dd70199",
@@ -5591,6 +6049,16 @@
       "citationCount": 8
     },
     {
+      "id": "dccc8cad710916322b5e8b3004fa581dc40e5254",
+      "title": "GeoDYN: 4D Geometry-Grounded Video Diffusion for Dynamic View Synthesis",
+      "externalIds": {
+        "ArXiv": "2612.03356",
+        "CorpusId": 296770937
+      },
+      "publicationDate": "2026-12-02",
+      "citationCount": 0
+    },
+    {
       "id": "dcf1a56dbefb5c8934c4e59a4b036f31452c2a22",
       "title": "UV-IDM: Identity-Conditioned Latent Diffusion Model for Face UV-Texture Generation",
       "externalIds": {
@@ -5599,6 +6067,16 @@
         "CorpusId": 272722718
       },
       "publicationDate": "2024-06-16",
+      "citationCount": 0
+    },
+    {
+      "id": "dd37855d6828539326bda4d034a68745b1085547",
+      "title": "Mono4D: Lifting Single-Image 3D Gaussian Reconstruction to Coherent 4D Scenes from Monocular Videos",
+      "externalIds": {
+        "ArXiv": "2612.14568",
+        "CorpusId": 297452392
+      },
+      "publicationDate": "2026-12-09",
       "citationCount": 0
     },
     {
@@ -5623,7 +6101,7 @@
         "CorpusId": 266052715
       },
       "publicationDate": "2023-12-07",
-      "citationCount": 2
+      "citationCount": 3
     },
     {
       "id": "dec99b714f35a1fa6086e376507a88321b805ff7",
@@ -5681,6 +6159,16 @@
       "citationCount": 2
     },
     {
+      "id": "dfacbdf94beacdc3125b7cd87c61a4cc9dff9a68",
+      "title": "OCLDA-GS: Object-Centric Local Deformation-Aware Gaussian Streaming",
+      "externalIds": {
+        "ArXiv": "2611.23416",
+        "CorpusId": 296003681
+      },
+      "publicationDate": "2026-11-17",
+      "citationCount": 0
+    },
+    {
       "id": "e075577f6009b707439792696fd4f6a7ddc39145",
       "title": "Reconstruction or Semantics? What Makes a Latent Space Useful for Robotic World Models",
       "externalIds": {
@@ -5722,7 +6210,7 @@
         "CorpusId": 288814598
       },
       "publicationDate": "2026-05-29",
-      "citationCount": 1
+      "citationCount": 2
     },
     {
       "id": "e2be502d17f44420817d009f02006e1d5de5da62",
@@ -5878,6 +6366,16 @@
       "citationCount": 0
     },
     {
+      "id": "e671d1dc3eebc51aeb26dc033c9f4cb213b9a419",
+      "title": "VFOM-GS: Volumetric Fourier Opacity Maps for Relightable Gaussian Smoke Reconstruction",
+      "externalIds": {
+        "ArXiv": "2612.03104",
+        "CorpusId": 296770500
+      },
+      "publicationDate": "2026-12-02",
+      "citationCount": 0
+    },
+    {
       "id": "e6cb30effd90d563bc680430ecc1317842d33b6e",
       "title": "GRM: Large Gaussian Reconstruction Model for Efficient 3D Reconstruction and Generation",
       "externalIds": {
@@ -5887,7 +6385,7 @@
         "CorpusId": 268554137
       },
       "publicationDate": "2024-03-21",
-      "citationCount": 36
+      "citationCount": 38
     },
     {
       "id": "e6e9f1c45b98fddf1243a06f50d1dd8dcd544df8",
@@ -5939,6 +6437,26 @@
       "citationCount": 3
     },
     {
+      "id": "e8997fe5a5c7e806db28c6960c39df1ceace43c0",
+      "title": "MaLiang: Painting Playable Game Worlds from Numbers",
+      "externalIds": {
+        "ArXiv": "2611.35782",
+        "CorpusId": 296541413
+      },
+      "publicationDate": "2026-11-26",
+      "citationCount": 0
+    },
+    {
+      "id": "e90fb7d33d39ebf47416a4583f2bc9bf2b2073f6",
+      "title": "RASplat: Reliability-Aware Gaussian Splatting for Generalizable Human Novel View Synthesis",
+      "externalIds": {
+        "ArXiv": "2612.26485",
+        "CorpusId": 297773784
+      },
+      "publicationDate": "2026-12-16",
+      "citationCount": 0
+    },
+    {
       "id": "e99e284aae4efd05302a99e94aa11be1074615b9",
       "title": "UnfoldArt: Zero-Shot Recovery of Full Articulated 3D Objects from Text or Image",
       "externalIds": {
@@ -5948,6 +6466,16 @@
         "CorpusId": 289683471
       },
       "publicationDate": "2026-06-29",
+      "citationCount": 0
+    },
+    {
+      "id": "e9aadec45c975b34ce931c71af2ec2809e680d10",
+      "title": "UniFoS: Unifying 3D Foundation Priors with Stereo Geometry for Real-Time Human Gaussian Splatting",
+      "externalIds": {
+        "ArXiv": "2611.37087",
+        "CorpusId": 296540265
+      },
+      "publicationDate": "2026-11-27",
       "citationCount": 0
     },
     {
@@ -5971,6 +6499,16 @@
       "citationCount": 0
     },
     {
+      "id": "eabb0e3dea7c3e3309d0ce82125f0b2918436ee5",
+      "title": "Scaffold3D: SfM-Conditioned Pointmap Prediction for Multi-View 3D Reconstruction",
+      "externalIds": {
+        "ArXiv": "2611.41905",
+        "CorpusId": 296642827
+      },
+      "publicationDate": "2026-11-30",
+      "citationCount": 0
+    },
+    {
       "id": "eb2cbd12f749f14716296f7f415e921562c9079b",
       "title": "LRM: Large Reconstruction Model for Single Image to 3D",
       "externalIds": {
@@ -5980,7 +6518,7 @@
         "CorpusId": 265050698
       },
       "publicationDate": "2023-11-08",
-      "citationCount": 96
+      "citationCount": 104
     },
     {
       "id": "eb33fe4db171c33a96cea4cf77bda7cff769a0c4",
@@ -5990,7 +6528,7 @@
         "CorpusId": 291334238
       },
       "publicationDate": "2026-08-25",
-      "citationCount": 0
+      "citationCount": 1
     },
     {
       "id": "eb6ca77d28285c95ac370052deda4a53f65e05e6",
@@ -6002,7 +6540,7 @@
         "CorpusId": 281496574
       },
       "publicationDate": "2025-09-23",
-      "citationCount": 6
+      "citationCount": 9
     },
     {
       "id": "ec97a7f4a0e1378341ec9f4f95905f81af67e671",
@@ -6038,7 +6576,7 @@
         "CorpusId": 283909568
       },
       "publicationDate": "2025-12-16",
-      "citationCount": 33
+      "citationCount": 41
     },
     {
       "id": "ed1d274ef73f640361f0614835e46468fe489386",
@@ -6062,7 +6600,7 @@
         "CorpusId": 283110051
       },
       "publicationDate": "2025-11-20",
-      "citationCount": 20
+      "citationCount": 25
     },
     {
       "id": "efda2446411fcef4eade3099ea0766d25959a668",
@@ -6074,7 +6612,7 @@
         "CorpusId": 261048763
       },
       "publicationDate": "2023-08-21",
-      "citationCount": 10
+      "citationCount": 11
     },
     {
       "id": "f03a7a6d40afbe662a6023dc59e13f0f2ba97f46",
@@ -6154,7 +6692,7 @@
         "CorpusId": 274192308
       },
       "publicationDate": "2024-11-22",
-      "citationCount": 2
+      "citationCount": 4
     },
     {
       "id": "f25a8c4b795c7194916098baebf28eec5f1d591a",
@@ -6164,6 +6702,17 @@
         "CorpusId": 291328244
       },
       "publicationDate": "2026-08-24",
+      "citationCount": 2
+    },
+    {
+      "id": "f314062e98cc6a9988754d11d3fef20f53940106",
+      "title": "Enabling VGGT for Pose-Free Sparse-View 3D Gaussian Splatting",
+      "externalIds": {
+        "ArXiv": "2612.17828",
+        "DOI": "10.48550/arxiv.2612.17828",
+        "CorpusId": 297608383
+      },
+      "publicationDate": "2026-12-11",
       "citationCount": 0
     },
     {
@@ -6210,6 +6759,16 @@
         "CorpusId": 292360748
       },
       "publicationDate": "2026-09-25",
+      "citationCount": 0
+    },
+    {
+      "id": "f392e47403b3274ab0bd550ac1b3a745a5196972",
+      "title": "One Shot, Any View: High-Fidelity Video Reshooting with Geometry Guidance and Visual References",
+      "externalIds": {
+        "ArXiv": "2611.24253",
+        "CorpusId": 296003411
+      },
+      "publicationDate": "2026-11-18",
       "citationCount": 0
     },
     {
@@ -6312,7 +6871,7 @@
         "CorpusId": 288255525
       },
       "publicationDate": "2026-05-11",
-      "citationCount": 7
+      "citationCount": 10
     },
     {
       "id": "f6dfb1e9539f3f50ffc8fe3ebae318d4607b098f",
@@ -6349,6 +6908,16 @@
       },
       "publicationDate": "2024-04-16",
       "citationCount": 2
+    },
+    {
+      "id": "f7d91d6088a427d0b8b56f1788829cbb90c2b55c",
+      "title": "GeoFix: Repairing Sparse-View 3DGS Renders with Multi-View Geometric Diffusion",
+      "externalIds": {
+        "ArXiv": "2612.08438",
+        "CorpusId": 297356639
+      },
+      "publicationDate": "2026-12-05",
+      "citationCount": 0
     },
     {
       "id": "f80e837dfc8fdcb7bc4bf6e4f139393602e1cb09",
@@ -6399,6 +6968,16 @@
       "citationCount": 2
     },
     {
+      "id": "f9cc8a91e03571c20d451e2e8da6127f87f8fda8",
+      "title": "IntrinsicGrid: Fast Material-Aware 3D Intrinsic Decomposition and Editing on Sparse Voxel Grids",
+      "externalIds": {
+        "ArXiv": "2612.10270",
+        "CorpusId": 297354644
+      },
+      "publicationDate": "2026-12-07",
+      "citationCount": 0
+    },
+    {
       "id": "f9dda01c46a244f983b662b7a93f2aeeb1418cca",
       "title": "SpaceControl: Introducing Test-Time Spatial Control to 3D Generative Modeling",
       "externalIds": {
@@ -6440,7 +7019,7 @@
         "CorpusId": 289187222
       },
       "publicationDate": "2026-06-11",
-      "citationCount": 0
+      "citationCount": 2
     },
     {
       "id": "fb47ea183e19247def4029c141bed9ad73b36b26",
@@ -6491,6 +7070,16 @@
       "citationCount": 122
     },
     {
+      "id": "fc5bab6b9138ebec22c989fe6c6236eb7fecc9c5",
+      "title": "A Mesh for Every Moment",
+      "externalIds": {
+        "ArXiv": "2611.34939",
+        "CorpusId": 296292389
+      },
+      "publicationDate": "2026-11-25",
+      "citationCount": 0
+    },
+    {
       "id": "fc628f68fdc21443c6e0239b6d06f81b450594df",
       "title": "Geometry-Aware Diffusion Models for Multiview Scene Inpainting",
       "externalIds": {
@@ -6523,6 +7112,16 @@
       },
       "publicationDate": "2026-08-28",
       "citationCount": 1
+    },
+    {
+      "id": "fd88885e3a0c5d97453f73bef7844b2caad407a2",
+      "title": "ReflectScene:MLLM-Guided Closed-Loop Diffusion for 3D Indoor Scene Generation",
+      "externalIds": {
+        "ArXiv": "2611.23845",
+        "CorpusId": 296003641
+      },
+      "publicationDate": "2026-11-18",
+      "citationCount": 0
     },
     {
       "id": "fdfbea1d79be0d48ec725c79e53e2046adec494a",
@@ -6581,7 +7180,38 @@
         "CorpusId": 265506421
       },
       "publicationDate": "2023-11-29",
-      "citationCount": 14
+      "citationCount": 15
+    },
+    {
+      "id": "ff35ceb18ba1d68395773513c5fbe3e2fa12e2f5",
+      "title": "NeuSOGA2.5D: Multi-View Neuro-Symbolic Implicit Geometric Abstraction",
+      "externalIds": {
+        "ArXiv": "2612.16721",
+        "CorpusId": 297521063
+      },
+      "publicationDate": "2026-12-10",
+      "citationCount": 0
+    },
+    {
+      "id": "ff5867b80d3a668db06fc8671f860c4fb70221c0",
+      "title": "High-Speed Human Reconstruction with Events and Frames",
+      "externalIds": {
+        "ArXiv": "2612.20969",
+        "DOI": "10.48550/arxiv.2612.20969",
+        "CorpusId": 297702121
+      },
+      "publicationDate": "2026-12-13",
+      "citationCount": 0
+    },
+    {
+      "id": "ffa21c47e9d705c8d5e176ce046b8b26bbfc424f",
+      "title": "Let It Glow: Controllable Emissification of Non-Emissive Textured 3D Assets with Video Diffusion Priors",
+      "externalIds": {
+        "ArXiv": "2611.37798",
+        "CorpusId": 296541504
+      },
+      "publicationDate": "2026-11-27",
+      "citationCount": 0
     }
   ],
   "edges": [
@@ -6872,6 +7502,70 @@
     {
       "source": "00d3c25193aa2d08b954ba769734689051aa1e82",
       "target": "ff0baeb316df06d017f381c80a2c3aa6399fe938"
+    },
+    {
+      "source": "00e60d5a0e0ac993662f3fe173792bd9fefb5f06",
+      "target": "1806ae222b5d5941eb621f8e366e2ebdbf96afa7"
+    },
+    {
+      "source": "00e60d5a0e0ac993662f3fe173792bd9fefb5f06",
+      "target": "94cb7880f208d15b5c7daf82b8fa8425c2cfebe2"
+    },
+    {
+      "source": "0110fb0a8ddcbd35b6ac1ad00d9bb48afd559252",
+      "target": "03e2cfa44b64489fb98f09dfbd940043fbef90ad"
+    },
+    {
+      "source": "0110fb0a8ddcbd35b6ac1ad00d9bb48afd559252",
+      "target": "11665dbecb17ef4d3d71b75b8666ce0e61bd43fa"
+    },
+    {
+      "source": "0110fb0a8ddcbd35b6ac1ad00d9bb48afd559252",
+      "target": "2c70684973bc4d7b6f8404a647b8031c4d3c8383"
+    },
+    {
+      "source": "0110fb0a8ddcbd35b6ac1ad00d9bb48afd559252",
+      "target": "34276d30da30285f4ad348848ec746457730899a"
+    },
+    {
+      "source": "0110fb0a8ddcbd35b6ac1ad00d9bb48afd559252",
+      "target": "3c13686750c9b2541bff9567ea440c96df810764"
+    },
+    {
+      "source": "0110fb0a8ddcbd35b6ac1ad00d9bb48afd559252",
+      "target": "4299b79ef41601cf6e3e0603f7216d72b6d1315f"
+    },
+    {
+      "source": "0110fb0a8ddcbd35b6ac1ad00d9bb48afd559252",
+      "target": "8c6583a8334bb7688505d6f745a0dcf29203ee47"
+    },
+    {
+      "source": "0110fb0a8ddcbd35b6ac1ad00d9bb48afd559252",
+      "target": "b05dfae80f8c07e15b701381e2bce91bb3f69d1d"
+    },
+    {
+      "source": "0110fb0a8ddcbd35b6ac1ad00d9bb48afd559252",
+      "target": "b068f56f94c74340160a15caa9e0d2f0c72ffb79"
+    },
+    {
+      "source": "0110fb0a8ddcbd35b6ac1ad00d9bb48afd559252",
+      "target": "c7f4a93754a29426acc9bf9c03db27b6106eecaf"
+    },
+    {
+      "source": "0110fb0a8ddcbd35b6ac1ad00d9bb48afd559252",
+      "target": "eb2cbd12f749f14716296f7f415e921562c9079b"
+    },
+    {
+      "source": "0110fb0a8ddcbd35b6ac1ad00d9bb48afd559252",
+      "target": "ecd0d6c7e8093bd69655edc511e408216d52c7fb"
+    },
+    {
+      "source": "0110fb0a8ddcbd35b6ac1ad00d9bb48afd559252",
+      "target": "ef19e75521087bda065b33ed78c3b358285ce18e"
+    },
+    {
+      "source": "0110fb0a8ddcbd35b6ac1ad00d9bb48afd559252",
+      "target": "faf56cbe01e459829d887e76ff7a2ce55ce7bdce"
     },
     {
       "source": "012d7d3ee690e5acadf416787651a8fe425e8eb3",
@@ -7624,6 +8318,22 @@
     {
       "source": "085b9ef2d76e54538f842d569676c8319208509e",
       "target": "94cb7880f208d15b5c7daf82b8fa8425c2cfebe2"
+    },
+    {
+      "source": "086eef13d7c5c7257bdd4583b0ef835d9aff291b",
+      "target": "3c13686750c9b2541bff9567ea440c96df810764"
+    },
+    {
+      "source": "086eef13d7c5c7257bdd4583b0ef835d9aff291b",
+      "target": "b05dfae80f8c07e15b701381e2bce91bb3f69d1d"
+    },
+    {
+      "source": "086eef13d7c5c7257bdd4583b0ef835d9aff291b",
+      "target": "c7f4a93754a29426acc9bf9c03db27b6106eecaf"
+    },
+    {
+      "source": "086eef13d7c5c7257bdd4583b0ef835d9aff291b",
+      "target": "ff0baeb316df06d017f381c80a2c3aa6399fe938"
     },
     {
       "source": "09211888bb1c4f4ccd5057e5c529570369a6daf0",
@@ -8448,6 +9158,18 @@
     {
       "source": "11665dbecb17ef4d3d71b75b8666ce0e61bd43fa",
       "target": "fcd0de4066d93fa3822a14898008fa2dd99f7be6"
+    },
+    {
+      "source": "118d45c80fff8d97bc41e685d22ccc47d9ac3b34",
+      "target": "07271f1f0c239848db1ec58e708b7647753c05a2"
+    },
+    {
+      "source": "118d45c80fff8d97bc41e685d22ccc47d9ac3b34",
+      "target": "2574a85178d9d13d447b55cb856d3b1f124cb28e"
+    },
+    {
+      "source": "118d45c80fff8d97bc41e685d22ccc47d9ac3b34",
+      "target": "eb2cbd12f749f14716296f7f415e921562c9079b"
     },
     {
       "source": "120c370cae306b03c712045db72a33276ae95685",
@@ -9486,6 +10208,22 @@
       "target": "ff0baeb316df06d017f381c80a2c3aa6399fe938"
     },
     {
+      "source": "2029aa3347c118c1b8086feef469dd9bdb96ebf3",
+      "target": "30c664670902f210abfdfc8bb016874d39e0fd56"
+    },
+    {
+      "source": "2029aa3347c118c1b8086feef469dd9bdb96ebf3",
+      "target": "3c13686750c9b2541bff9567ea440c96df810764"
+    },
+    {
+      "source": "2029aa3347c118c1b8086feef469dd9bdb96ebf3",
+      "target": "e6cb30effd90d563bc680430ecc1317842d33b6e"
+    },
+    {
+      "source": "2029aa3347c118c1b8086feef469dd9bdb96ebf3",
+      "target": "eb2cbd12f749f14716296f7f415e921562c9079b"
+    },
+    {
       "source": "20cb868a466afd13c4fbea6ec24510181f1764ec",
       "target": "0483be6c3ec6cd41ffe248f86effc7468d3ac7be"
     },
@@ -9748,6 +10486,14 @@
     {
       "source": "2177967931f395f88faa630019e3cd9b1831ffc1",
       "target": "fcd0de4066d93fa3822a14898008fa2dd99f7be6"
+    },
+    {
+      "source": "21c31cdc826c5dff699765699466904277053b23",
+      "target": "128d893ce9c71599742ceb950656cc232b1b928e"
+    },
+    {
+      "source": "21c31cdc826c5dff699765699466904277053b23",
+      "target": "4378f319c75116868dc535a92462c3e0e9c79f89"
     },
     {
       "source": "2222f7e497e9ed59a8dc01996dacd14eef98b464",
@@ -10540,6 +11286,66 @@
     {
       "source": "2ae5e9adb6540e9c110352751faec3fe1a2c19ef",
       "target": "82660ea43e4ea63688bdff9ca6f0485822f2d6f3"
+    },
+    {
+      "source": "2b3901e98e5be8e157b7fe19edd9ddc3a90fe12e",
+      "target": "02c762ee0da8295e1dcf856782d84ed24331e6e5"
+    },
+    {
+      "source": "2b3901e98e5be8e157b7fe19edd9ddc3a90fe12e",
+      "target": "1b90e9e9734bed6b379ae87d688cb3b887baf597"
+    },
+    {
+      "source": "2b3901e98e5be8e157b7fe19edd9ddc3a90fe12e",
+      "target": "44e49f72fb6b97f52c25a30f0adc68c2384430ba"
+    },
+    {
+      "source": "2b3901e98e5be8e157b7fe19edd9ddc3a90fe12e",
+      "target": "4c94d04afa4309ec2f06bdd0fe3781f91461b362"
+    },
+    {
+      "source": "2b3901e98e5be8e157b7fe19edd9ddc3a90fe12e",
+      "target": "56c49786c030a20f3a42a3d335bc30521250cb69"
+    },
+    {
+      "source": "2b3901e98e5be8e157b7fe19edd9ddc3a90fe12e",
+      "target": "6af93090c0bef85cf21ef5db9ce16fe001159ab7"
+    },
+    {
+      "source": "2b3901e98e5be8e157b7fe19edd9ddc3a90fe12e",
+      "target": "834d55e57a99d58ea8b490dd7dc2f59aae2b211a"
+    },
+    {
+      "source": "2b3901e98e5be8e157b7fe19edd9ddc3a90fe12e",
+      "target": "8941e477b2f39eb92712f04400412da60d349ec1"
+    },
+    {
+      "source": "2b3901e98e5be8e157b7fe19edd9ddc3a90fe12e",
+      "target": "9aa01997226b5c4d705ae2e2f52c32681006654b"
+    },
+    {
+      "source": "2b3901e98e5be8e157b7fe19edd9ddc3a90fe12e",
+      "target": "a11b19a3b76be5fb3841723b770d7948705e072d"
+    },
+    {
+      "source": "2b3901e98e5be8e157b7fe19edd9ddc3a90fe12e",
+      "target": "c5e9fd131cde68c218d0ea69cd617a67c7f35d42"
+    },
+    {
+      "source": "2b3901e98e5be8e157b7fe19edd9ddc3a90fe12e",
+      "target": "dec89d7009b0ef015d386969daf8e80396dda603"
+    },
+    {
+      "source": "2b3901e98e5be8e157b7fe19edd9ddc3a90fe12e",
+      "target": "ecd0d6c7e8093bd69655edc511e408216d52c7fb"
+    },
+    {
+      "source": "2b3901e98e5be8e157b7fe19edd9ddc3a90fe12e",
+      "target": "efda2446411fcef4eade3099ea0766d25959a668"
+    },
+    {
+      "source": "2b3901e98e5be8e157b7fe19edd9ddc3a90fe12e",
+      "target": "f220a751a573ff74b97e26624f36873080d4a3a9"
     },
     {
       "source": "2b94785cbfd865a01cc68d7d4c7500b710e5e2fb",
@@ -11632,6 +12438,22 @@
     {
       "source": "3f80fd5a44fd7bea9314088ee082606bffecff97",
       "target": "7285a63958bc8cdd4e7617f0b8b8838a01b6c8f6"
+    },
+    {
+      "source": "400ba96dfdb6fcb1a16560ec556151f6ca98edb9",
+      "target": "4987a76781f299be64ac43419c8b489ca1f4515b"
+    },
+    {
+      "source": "400ba96dfdb6fcb1a16560ec556151f6ca98edb9",
+      "target": "63958b8b74bb6e1cc40e07634a74c12011b32715"
+    },
+    {
+      "source": "400ba96dfdb6fcb1a16560ec556151f6ca98edb9",
+      "target": "ecd0d6c7e8093bd69655edc511e408216d52c7fb"
+    },
+    {
+      "source": "400ba96dfdb6fcb1a16560ec556151f6ca98edb9",
+      "target": "f6942b91a072028b07981dc843c8ccda9e06a094"
     },
     {
       "source": "426876d89595022b0f90ba2c108874fbc6ba8212",
@@ -13330,6 +14152,70 @@
       "target": "c5e9fd131cde68c218d0ea69cd617a67c7f35d42"
     },
     {
+      "source": "54432e68bbdaa55062af4834ed85c756defec1b4",
+      "target": "02c762ee0da8295e1dcf856782d84ed24331e6e5"
+    },
+    {
+      "source": "54432e68bbdaa55062af4834ed85c756defec1b4",
+      "target": "03ebe0fb80d3253a5231d0f1cbac7f3f20fa3aec"
+    },
+    {
+      "source": "54432e68bbdaa55062af4834ed85c756defec1b4",
+      "target": "06f52b5bde025a6f32ab4522b2a9c40068137603"
+    },
+    {
+      "source": "54432e68bbdaa55062af4834ed85c756defec1b4",
+      "target": "11665dbecb17ef4d3d71b75b8666ce0e61bd43fa"
+    },
+    {
+      "source": "54432e68bbdaa55062af4834ed85c756defec1b4",
+      "target": "1b31dbf44e68b698120552366df03e6e35a1e428"
+    },
+    {
+      "source": "54432e68bbdaa55062af4834ed85c756defec1b4",
+      "target": "1b90e9e9734bed6b379ae87d688cb3b887baf597"
+    },
+    {
+      "source": "54432e68bbdaa55062af4834ed85c756defec1b4",
+      "target": "34276d30da30285f4ad348848ec746457730899a"
+    },
+    {
+      "source": "54432e68bbdaa55062af4834ed85c756defec1b4",
+      "target": "4c94d04afa4309ec2f06bdd0fe3781f91461b362"
+    },
+    {
+      "source": "54432e68bbdaa55062af4834ed85c756defec1b4",
+      "target": "4f7af27daff614eb4e7c58461743f6405f7c265f"
+    },
+    {
+      "source": "54432e68bbdaa55062af4834ed85c756defec1b4",
+      "target": "957304867a36e15ec6181d67e37a7b40058bd5a4"
+    },
+    {
+      "source": "54432e68bbdaa55062af4834ed85c756defec1b4",
+      "target": "b05dfae80f8c07e15b701381e2bce91bb3f69d1d"
+    },
+    {
+      "source": "54432e68bbdaa55062af4834ed85c756defec1b4",
+      "target": "c7f4a93754a29426acc9bf9c03db27b6106eecaf"
+    },
+    {
+      "source": "54432e68bbdaa55062af4834ed85c756defec1b4",
+      "target": "eb2cbd12f749f14716296f7f415e921562c9079b"
+    },
+    {
+      "source": "54432e68bbdaa55062af4834ed85c756defec1b4",
+      "target": "ecd0d6c7e8093bd69655edc511e408216d52c7fb"
+    },
+    {
+      "source": "54432e68bbdaa55062af4834ed85c756defec1b4",
+      "target": "ef19e75521087bda065b33ed78c3b358285ce18e"
+    },
+    {
+      "source": "54432e68bbdaa55062af4834ed85c756defec1b4",
+      "target": "f6942b91a072028b07981dc843c8ccda9e06a094"
+    },
+    {
       "source": "553fd3891aaa51991b277a175aeff3e363508aab",
       "target": "11665dbecb17ef4d3d71b75b8666ce0e61bd43fa"
     },
@@ -14110,6 +14996,18 @@
       "target": "1b31dbf44e68b698120552366df03e6e35a1e428"
     },
     {
+      "source": "61db105a6c6b09e07b3a9ae001757c756d5d0ca7",
+      "target": "128d893ce9c71599742ceb950656cc232b1b928e"
+    },
+    {
+      "source": "61db105a6c6b09e07b3a9ae001757c756d5d0ca7",
+      "target": "c2768bb042df122cd018701315f28b3035100225"
+    },
+    {
+      "source": "61db105a6c6b09e07b3a9ae001757c756d5d0ca7",
+      "target": "ecd0d6c7e8093bd69655edc511e408216d52c7fb"
+    },
+    {
       "source": "63958b8b74bb6e1cc40e07634a74c12011b32715",
       "target": "02c762ee0da8295e1dcf856782d84ed24331e6e5"
     },
@@ -14680,6 +15578,18 @@
     {
       "source": "6c6e7588391dd6d4bc5459e56634f3eac105011a",
       "target": "ff0baeb316df06d017f381c80a2c3aa6399fe938"
+    },
+    {
+      "source": "6d953bb8c618fb2249cd7271f3c1372b67f5ecbc",
+      "target": "1806ae222b5d5941eb621f8e366e2ebdbf96afa7"
+    },
+    {
+      "source": "6d953bb8c618fb2249cd7271f3c1372b67f5ecbc",
+      "target": "4987a76781f299be64ac43419c8b489ca1f4515b"
+    },
+    {
+      "source": "6d953bb8c618fb2249cd7271f3c1372b67f5ecbc",
+      "target": "b41944dbf5833dd4e6db4aee05ab4fbd60398397"
     },
     {
       "source": "6d9609ccf84e0ecb2d59844b5135e77933939003",
@@ -15592,6 +16502,22 @@
     {
       "source": "7688e6dc0fccfb0b69c6b8b9ce8ff44aeed83263",
       "target": "611e2100a3f8ed02b2583d4e53fd27a12d223b4c"
+    },
+    {
+      "source": "76a0f6ac89fced18aefd62acf1790d93e2c61abb",
+      "target": "11665dbecb17ef4d3d71b75b8666ce0e61bd43fa"
+    },
+    {
+      "source": "76a0f6ac89fced18aefd62acf1790d93e2c61abb",
+      "target": "4f7af27daff614eb4e7c58461743f6405f7c265f"
+    },
+    {
+      "source": "76a0f6ac89fced18aefd62acf1790d93e2c61abb",
+      "target": "ef19e75521087bda065b33ed78c3b358285ce18e"
+    },
+    {
+      "source": "76a0f6ac89fced18aefd62acf1790d93e2c61abb",
+      "target": "f6942b91a072028b07981dc843c8ccda9e06a094"
     },
     {
       "source": "775f71214e71ea3a86a26b6e1b6e1c3190dbf470",
@@ -17770,6 +18696,46 @@
       "target": "ff0baeb316df06d017f381c80a2c3aa6399fe938"
     },
     {
+      "source": "92806260e5f556ff2d07bba9bc239072730e9f40",
+      "target": "06f52b5bde025a6f32ab4522b2a9c40068137603"
+    },
+    {
+      "source": "92806260e5f556ff2d07bba9bc239072730e9f40",
+      "target": "1b31dbf44e68b698120552366df03e6e35a1e428"
+    },
+    {
+      "source": "92806260e5f556ff2d07bba9bc239072730e9f40",
+      "target": "1b90e9e9734bed6b379ae87d688cb3b887baf597"
+    },
+    {
+      "source": "92806260e5f556ff2d07bba9bc239072730e9f40",
+      "target": "3b90487328e1763863446086ec0e20cfa961e952"
+    },
+    {
+      "source": "92806260e5f556ff2d07bba9bc239072730e9f40",
+      "target": "3c13686750c9b2541bff9567ea440c96df810764"
+    },
+    {
+      "source": "92806260e5f556ff2d07bba9bc239072730e9f40",
+      "target": "8c6583a8334bb7688505d6f745a0dcf29203ee47"
+    },
+    {
+      "source": "92806260e5f556ff2d07bba9bc239072730e9f40",
+      "target": "a46fcfaec5197c9941c0e99805742fcd2407ef97"
+    },
+    {
+      "source": "92806260e5f556ff2d07bba9bc239072730e9f40",
+      "target": "b05dfae80f8c07e15b701381e2bce91bb3f69d1d"
+    },
+    {
+      "source": "92806260e5f556ff2d07bba9bc239072730e9f40",
+      "target": "c7f4a93754a29426acc9bf9c03db27b6106eecaf"
+    },
+    {
+      "source": "92806260e5f556ff2d07bba9bc239072730e9f40",
+      "target": "ecd0d6c7e8093bd69655edc511e408216d52c7fb"
+    },
+    {
       "source": "9282caf1a637a43a13b6ffa357ffb438ccc2edc1",
       "target": "3c13686750c9b2541bff9567ea440c96df810764"
     },
@@ -18446,6 +19412,42 @@
       "target": "b83f69213504e1e56c4ddcd2c1393a1c168f26a7"
     },
     {
+      "source": "96f29a55a6fcaf4c0f1863f04835b1be991d390b",
+      "target": "00d3c25193aa2d08b954ba769734689051aa1e82"
+    },
+    {
+      "source": "96f29a55a6fcaf4c0f1863f04835b1be991d390b",
+      "target": "0f6d5df23da508163655df4e1ac19a1bc90e5feb"
+    },
+    {
+      "source": "96f29a55a6fcaf4c0f1863f04835b1be991d390b",
+      "target": "11665dbecb17ef4d3d71b75b8666ce0e61bd43fa"
+    },
+    {
+      "source": "96f29a55a6fcaf4c0f1863f04835b1be991d390b",
+      "target": "4987a76781f299be64ac43419c8b489ca1f4515b"
+    },
+    {
+      "source": "96f29a55a6fcaf4c0f1863f04835b1be991d390b",
+      "target": "6c6e7588391dd6d4bc5459e56634f3eac105011a"
+    },
+    {
+      "source": "96f29a55a6fcaf4c0f1863f04835b1be991d390b",
+      "target": "c7398e15b3eb8247ff235ce4d58d94c548e67404"
+    },
+    {
+      "source": "96f29a55a6fcaf4c0f1863f04835b1be991d390b",
+      "target": "e6cb30effd90d563bc680430ecc1317842d33b6e"
+    },
+    {
+      "source": "96f29a55a6fcaf4c0f1863f04835b1be991d390b",
+      "target": "eb2cbd12f749f14716296f7f415e921562c9079b"
+    },
+    {
+      "source": "96f29a55a6fcaf4c0f1863f04835b1be991d390b",
+      "target": "ef19e75521087bda065b33ed78c3b358285ce18e"
+    },
+    {
       "source": "97adc5b9674a85d430ab8e85e67cf40895927e20",
       "target": "04d9cc34fdd128ae94819a5a0bcbc99cc16e1f38"
     },
@@ -18776,6 +19778,26 @@
     {
       "source": "9aa01997226b5c4d705ae2e2f52c32681006654b",
       "target": "fc011ed5ee986332523a62d2783adee1179dc1ed"
+    },
+    {
+      "source": "9b78b7446452c99915cd9a21650a2f8d04b50bcf",
+      "target": "1806ae222b5d5941eb621f8e366e2ebdbf96afa7"
+    },
+    {
+      "source": "9b78b7446452c99915cd9a21650a2f8d04b50bcf",
+      "target": "4987a76781f299be64ac43419c8b489ca1f4515b"
+    },
+    {
+      "source": "9b78b7446452c99915cd9a21650a2f8d04b50bcf",
+      "target": "6c6e7588391dd6d4bc5459e56634f3eac105011a"
+    },
+    {
+      "source": "9b78b7446452c99915cd9a21650a2f8d04b50bcf",
+      "target": "ab0f990ec3558feffe59e05c2c8073416141a1f5"
+    },
+    {
+      "source": "9b78b7446452c99915cd9a21650a2f8d04b50bcf",
+      "target": "eb6ca77d28285c95ac370052deda4a53f65e05e6"
     },
     {
       "source": "9c442297dc6b274917424cd1fce3b102910b7e8a",
@@ -19422,6 +20444,10 @@
       "target": "9432bd77fa374d794bf2c8703b0e0e460380771f"
     },
     {
+      "source": "9fa0468874d6f5a09016576ccf66f3b61beb47ed",
+      "target": "d0af86dc95fd74f22076449f9343035cf21ca263"
+    },
+    {
       "source": "a11b19a3b76be5fb3841723b770d7948705e072d",
       "target": "0cbb518c364067200476a51e5ce7476a4f582770"
     },
@@ -19484,6 +20510,10 @@
     {
       "source": "a11b19a3b76be5fb3841723b770d7948705e072d",
       "target": "fcd0de4066d93fa3822a14898008fa2dd99f7be6"
+    },
+    {
+      "source": "a217c520bf5efbc2c84c8ae69c08dbd5b13562bd",
+      "target": "ecd0d6c7e8093bd69655edc511e408216d52c7fb"
     },
     {
       "source": "a351ed05e767e4819d733f5457a236be15ef77f6",
@@ -19882,6 +20912,10 @@
       "target": "fcd0de4066d93fa3822a14898008fa2dd99f7be6"
     },
     {
+      "source": "a62306aea8df51a88e3f5cf702ddb5cd508dae27",
+      "target": "eb33fe4db171c33a96cea4cf77bda7cff769a0c4"
+    },
+    {
       "source": "a7fc93336d227bdb5d75966cc4555c62b501f26d",
       "target": "1b8a734dd28a9d766a5d3dbc0871e76b6a452b65"
     },
@@ -19956,6 +20990,26 @@
     {
       "source": "a8391b3bbc1a71b6e87e5ab72bd516ebbca7738c",
       "target": "c63736b9348c9bb7d0b4657f065ff77dddc7c376"
+    },
+    {
+      "source": "a89244e034c5edec5cc5fa951f1eda2835f15e97",
+      "target": "03e2cfa44b64489fb98f09dfbd940043fbef90ad"
+    },
+    {
+      "source": "a89244e034c5edec5cc5fa951f1eda2835f15e97",
+      "target": "04d9cc34fdd128ae94819a5a0bcbc99cc16e1f38"
+    },
+    {
+      "source": "a89244e034c5edec5cc5fa951f1eda2835f15e97",
+      "target": "1799398201d38f527cd0edcd23024b053984c4ee"
+    },
+    {
+      "source": "a89244e034c5edec5cc5fa951f1eda2835f15e97",
+      "target": "2c70684973bc4d7b6f8404a647b8031c4d3c8383"
+    },
+    {
+      "source": "a89244e034c5edec5cc5fa951f1eda2835f15e97",
+      "target": "4c94d04afa4309ec2f06bdd0fe3781f91461b362"
     },
     {
       "source": "a8efa7087fd6d84d5d84fd6c7c7cfb9d7ddb6dce",
@@ -20882,6 +21936,54 @@
       "target": "fc011ed5ee986332523a62d2783adee1179dc1ed"
     },
     {
+      "source": "b2ad47b08e4cb35ea5c045101151035bd2a79ffc",
+      "target": "00d3c25193aa2d08b954ba769734689051aa1e82"
+    },
+    {
+      "source": "b2ad47b08e4cb35ea5c045101151035bd2a79ffc",
+      "target": "1806ae222b5d5941eb621f8e366e2ebdbf96afa7"
+    },
+    {
+      "source": "b2ad47b08e4cb35ea5c045101151035bd2a79ffc",
+      "target": "2c70684973bc4d7b6f8404a647b8031c4d3c8383"
+    },
+    {
+      "source": "b2ad47b08e4cb35ea5c045101151035bd2a79ffc",
+      "target": "45ce01446a0b85e84aa29c3209f25e0844a1cd45"
+    },
+    {
+      "source": "b2ad47b08e4cb35ea5c045101151035bd2a79ffc",
+      "target": "4987a76781f299be64ac43419c8b489ca1f4515b"
+    },
+    {
+      "source": "b2ad47b08e4cb35ea5c045101151035bd2a79ffc",
+      "target": "4c94d04afa4309ec2f06bdd0fe3781f91461b362"
+    },
+    {
+      "source": "b2ad47b08e4cb35ea5c045101151035bd2a79ffc",
+      "target": "94cb7880f208d15b5c7daf82b8fa8425c2cfebe2"
+    },
+    {
+      "source": "b2ad47b08e4cb35ea5c045101151035bd2a79ffc",
+      "target": "95aa6fa4e42387561cff22378348d528adea37f2"
+    },
+    {
+      "source": "b2ad47b08e4cb35ea5c045101151035bd2a79ffc",
+      "target": "9aa01997226b5c4d705ae2e2f52c32681006654b"
+    },
+    {
+      "source": "b2ad47b08e4cb35ea5c045101151035bd2a79ffc",
+      "target": "bdf4af8311637c681904e71cf50f96fd0026f578"
+    },
+    {
+      "source": "b2ad47b08e4cb35ea5c045101151035bd2a79ffc",
+      "target": "c5e9fd131cde68c218d0ea69cd617a67c7f35d42"
+    },
+    {
+      "source": "b2ad47b08e4cb35ea5c045101151035bd2a79ffc",
+      "target": "eb2cbd12f749f14716296f7f415e921562c9079b"
+    },
+    {
       "source": "b41944dbf5833dd4e6db4aee05ab4fbd60398397",
       "target": "00d3c25193aa2d08b954ba769734689051aa1e82"
     },
@@ -20932,6 +22034,14 @@
     {
       "source": "b41944dbf5833dd4e6db4aee05ab4fbd60398397",
       "target": "d730d42bb655b3b44727d71c147f9758612043a8"
+    },
+    {
+      "source": "b45dda818d57c91c8fbaa234ed95918872fae94c",
+      "target": "b83f69213504e1e56c4ddcd2c1393a1c168f26a7"
+    },
+    {
+      "source": "b45dda818d57c91c8fbaa234ed95918872fae94c",
+      "target": "db1f54c08c8a1eb13eabf36eec69f40f38077e3c"
     },
     {
       "source": "b4746593e475324cd3b9f011fade41e201977f4f",
@@ -21032,6 +22142,14 @@
     {
       "source": "b58913b431b4d114f97996e3934a6b4935784a7e",
       "target": "4c94d04afa4309ec2f06bdd0fe3781f91461b362"
+    },
+    {
+      "source": "b5bc8dab561ee4cb6e4ea51b6a609b814ed753ba",
+      "target": "1b31dbf44e68b698120552366df03e6e35a1e428"
+    },
+    {
+      "source": "b5bc8dab561ee4cb6e4ea51b6a609b814ed753ba",
+      "target": "1b90e9e9734bed6b379ae87d688cb3b887baf597"
     },
     {
       "source": "b5cb6f50c20b1ecc5e8bb1af9611527f9a23184d",
@@ -21296,6 +22414,22 @@
     {
       "source": "b7699ac7e3fc0a9a3fc16fd32ec00fdbe32e0184",
       "target": "738e3e0623054da29dc57fc6aee5e6711867c4e8"
+    },
+    {
+      "source": "b7ac0dff74702a5e4614500d1fd9bdd480740fae",
+      "target": "1dabc19f769acb4c2aa2789539eac985563a0afd"
+    },
+    {
+      "source": "b7ac0dff74702a5e4614500d1fd9bdd480740fae",
+      "target": "8936adb389719e1f3f47766e918d0f4e4dc7a140"
+    },
+    {
+      "source": "b7ac0dff74702a5e4614500d1fd9bdd480740fae",
+      "target": "8b3bc8d318b5756873d929e92219cbf96d440a4d"
+    },
+    {
+      "source": "b7ac0dff74702a5e4614500d1fd9bdd480740fae",
+      "target": "b8f8ccbd44491eb63fc8f1eaba0a1e2c5070fbef"
     },
     {
       "source": "b83f69213504e1e56c4ddcd2c1393a1c168f26a7",
@@ -22622,6 +23756,10 @@
       "target": "cc1a674bb164d09a060cf5b26fe518c02fae0ddc"
     },
     {
+      "source": "c530c641473b0d8245358a8fea71739982774192",
+      "target": "2c70684973bc4d7b6f8404a647b8031c4d3c8383"
+    },
+    {
       "source": "c57fc45e22559d7a39f9eafb5cae4fffc362cb58",
       "target": "03e2cfa44b64489fb98f09dfbd940043fbef90ad"
     },
@@ -23468,6 +24606,10 @@
     {
       "source": "cae2a7bacfde502a04af010b04e47800b8f20d26",
       "target": "fc011ed5ee986332523a62d2783adee1179dc1ed"
+    },
+    {
+      "source": "cb86f1caee818d520aa59166834e23148df323f0",
+      "target": "67eb64096c4a0c3aca92f1a1229bdae06eaa73c4"
     },
     {
       "source": "cc1a674bb164d09a060cf5b26fe518c02fae0ddc",
@@ -24622,6 +25764,42 @@
       "target": "fcd0de4066d93fa3822a14898008fa2dd99f7be6"
     },
     {
+      "source": "d63823f2afce025934011e59d7895863d2614aad",
+      "target": "3acf83e38d7783ae90dd3e6c58661537e449ee99"
+    },
+    {
+      "source": "d63823f2afce025934011e59d7895863d2614aad",
+      "target": "4987a76781f299be64ac43419c8b489ca1f4515b"
+    },
+    {
+      "source": "d63823f2afce025934011e59d7895863d2614aad",
+      "target": "6c6e7588391dd6d4bc5459e56634f3eac105011a"
+    },
+    {
+      "source": "d63823f2afce025934011e59d7895863d2614aad",
+      "target": "94cb7880f208d15b5c7daf82b8fa8425c2cfebe2"
+    },
+    {
+      "source": "d63823f2afce025934011e59d7895863d2614aad",
+      "target": "ab0f990ec3558feffe59e05c2c8073416141a1f5"
+    },
+    {
+      "source": "d63823f2afce025934011e59d7895863d2614aad",
+      "target": "b4746593e475324cd3b9f011fade41e201977f4f"
+    },
+    {
+      "source": "d63823f2afce025934011e59d7895863d2614aad",
+      "target": "caccbcf4e2b65457fb511c6e64fe76ff615826d7"
+    },
+    {
+      "source": "d63823f2afce025934011e59d7895863d2614aad",
+      "target": "eb6ca77d28285c95ac370052deda4a53f65e05e6"
+    },
+    {
+      "source": "d63823f2afce025934011e59d7895863d2614aad",
+      "target": "f25a8c4b795c7194916098baebf28eec5f1d591a"
+    },
+    {
       "source": "d65e6130f30b66b2d5a6b14ae304831286f87a20",
       "target": "02c0b857b13030a596bd34dc0d75f499aaf4b420"
     },
@@ -24792,6 +25970,38 @@
     {
       "source": "d730d42bb655b3b44727d71c147f9758612043a8",
       "target": "fc011ed5ee986332523a62d2783adee1179dc1ed"
+    },
+    {
+      "source": "d7643b20b4889c3b7011f1c620fc3fad3e566fa6",
+      "target": "03ebe0fb80d3253a5231d0f1cbac7f3f20fa3aec"
+    },
+    {
+      "source": "d7643b20b4889c3b7011f1c620fc3fad3e566fa6",
+      "target": "06f52b5bde025a6f32ab4522b2a9c40068137603"
+    },
+    {
+      "source": "d7643b20b4889c3b7011f1c620fc3fad3e566fa6",
+      "target": "1f50fb9fffe17d660c8eaceb5f0fac8fd8bc071d"
+    },
+    {
+      "source": "d7643b20b4889c3b7011f1c620fc3fad3e566fa6",
+      "target": "957304867a36e15ec6181d67e37a7b40058bd5a4"
+    },
+    {
+      "source": "d7643b20b4889c3b7011f1c620fc3fad3e566fa6",
+      "target": "e2507bac701d3bdfa4c9655b1d54f1d7f4b2b9e5"
+    },
+    {
+      "source": "d7643b20b4889c3b7011f1c620fc3fad3e566fa6",
+      "target": "ecd0d6c7e8093bd69655edc511e408216d52c7fb"
+    },
+    {
+      "source": "d7643b20b4889c3b7011f1c620fc3fad3e566fa6",
+      "target": "ef19e75521087bda065b33ed78c3b358285ce18e"
+    },
+    {
+      "source": "d7643b20b4889c3b7011f1c620fc3fad3e566fa6",
+      "target": "faf56cbe01e459829d887e76ff7a2ce55ce7bdce"
     },
     {
       "source": "d83df73fb9aa10b1e2b46e3bcc58901a8e181fdd",
@@ -25452,6 +26662,22 @@
     {
       "source": "dc9155d45404cb3baf932c311e6ef894eebd9574",
       "target": "fcd0de4066d93fa3822a14898008fa2dd99f7be6"
+    },
+    {
+      "source": "dccc8cad710916322b5e8b3004fa581dc40e5254",
+      "target": "7285a63958bc8cdd4e7617f0b8b8838a01b6c8f6"
+    },
+    {
+      "source": "dccc8cad710916322b5e8b3004fa581dc40e5254",
+      "target": "afb6e01e0f7a92285cc2780ec80ef98646cf98fc"
+    },
+    {
+      "source": "dd37855d6828539326bda4d034a68745b1085547",
+      "target": "59c88e1de06653a2afde582862591aebb3ba0df3"
+    },
+    {
+      "source": "dd37855d6828539326bda4d034a68745b1085547",
+      "target": "eb6ca77d28285c95ac370052deda4a53f65e05e6"
     },
     {
       "source": "de8412872a0577da2c082facca83af41ed60d599",
@@ -26582,6 +27808,14 @@
       "target": "ecd0d6c7e8093bd69655edc511e408216d52c7fb"
     },
     {
+      "source": "e9aadec45c975b34ce931c71af2ec2809e680d10",
+      "target": "11665dbecb17ef4d3d71b75b8666ce0e61bd43fa"
+    },
+    {
+      "source": "e9aadec45c975b34ce931c71af2ec2809e680d10",
+      "target": "eb2cbd12f749f14716296f7f415e921562c9079b"
+    },
+    {
       "source": "ea39730491904a07a6aefb5695067078363999d4",
       "target": "2c70684973bc4d7b6f8404a647b8031c4d3c8383"
     },
@@ -27334,6 +28568,10 @@
       "target": "eb2cbd12f749f14716296f7f415e921562c9079b"
     },
     {
+      "source": "f314062e98cc6a9988754d11d3fef20f53940106",
+      "target": "957304867a36e15ec6181d67e37a7b40058bd5a4"
+    },
+    {
       "source": "f335ec0810bb6063fc8ff7b6046e68ebfa729075",
       "target": "03e1c3b5fdad9b21bbed3d13af7e8d6c73cbcfa6"
     },
@@ -27982,6 +29220,22 @@
       "target": "f6dfb1e9539f3f50ffc8fe3ebae318d4607b098f"
     },
     {
+      "source": "f7d91d6088a427d0b8b56f1788829cbb90c2b55c",
+      "target": "2c70684973bc4d7b6f8404a647b8031c4d3c8383"
+    },
+    {
+      "source": "f7d91d6088a427d0b8b56f1788829cbb90c2b55c",
+      "target": "4987a76781f299be64ac43419c8b489ca1f4515b"
+    },
+    {
+      "source": "f7d91d6088a427d0b8b56f1788829cbb90c2b55c",
+      "target": "cf923fb70bbad20c485cef355444a08096747f68"
+    },
+    {
+      "source": "f7d91d6088a427d0b8b56f1788829cbb90c2b55c",
+      "target": "f25a8c4b795c7194916098baebf28eec5f1d591a"
+    },
+    {
       "source": "f80e837dfc8fdcb7bc4bf6e4f139393602e1cb09",
       "target": "1b8a734dd28a9d766a5d3dbc0871e76b6a452b65"
     },
@@ -28290,6 +29544,10 @@
       "target": "8941e477b2f39eb92712f04400412da60d349ec1"
     },
     {
+      "source": "fc5bab6b9138ebec22c989fe6c6236eb7fecc9c5",
+      "target": "1b31dbf44e68b698120552366df03e6e35a1e428"
+    },
+    {
       "source": "fc628f68fdc21443c6e0239b6d06f81b450594df",
       "target": "071c61e03737de1297c07d6bae6aa9c8a2a669c7"
     },
@@ -28502,6 +29760,22 @@
       "target": "eb6ca77d28285c95ac370052deda4a53f65e05e6"
     },
     {
+      "source": "fd88885e3a0c5d97453f73bef7844b2caad407a2",
+      "target": "31e0c05a785c7c41a53a0f922e11151577246a57"
+    },
+    {
+      "source": "fd88885e3a0c5d97453f73bef7844b2caad407a2",
+      "target": "47f574c6ffa3ced5881a170b5cdffabafea01eab"
+    },
+    {
+      "source": "fd88885e3a0c5d97453f73bef7844b2caad407a2",
+      "target": "6bcc6ab9c28805d4067e99b2cdc7524550fe80e1"
+    },
+    {
+      "source": "fd88885e3a0c5d97453f73bef7844b2caad407a2",
+      "target": "b01e8f939c685dbf11cb38d3af7604ef1e77306f"
+    },
+    {
       "source": "fefe5ccb33c99b1f6ad00c9dd5851869798be4cb",
       "target": "11665dbecb17ef4d3d71b75b8666ce0e61bd43fa"
     },
@@ -28672,6 +29946,46 @@
     {
       "source": "ff0baeb316df06d017f381c80a2c3aa6399fe938",
       "target": "fcd0de4066d93fa3822a14898008fa2dd99f7be6"
+    },
+    {
+      "source": "ff35ceb18ba1d68395773513c5fbe3e2fa12e2f5",
+      "target": "1fc11ee46cd6c241b376dcb9b6dd32457c27f2dc"
+    },
+    {
+      "source": "ff35ceb18ba1d68395773513c5fbe3e2fa12e2f5",
+      "target": "b4ece600c6dadd41b0b38d8359ce8e5b544305a9"
+    },
+    {
+      "source": "ff35ceb18ba1d68395773513c5fbe3e2fa12e2f5",
+      "target": "eb2cbd12f749f14716296f7f415e921562c9079b"
+    },
+    {
+      "source": "ffa21c47e9d705c8d5e176ce046b8b26bbfc424f",
+      "target": "03e2cfa44b64489fb98f09dfbd940043fbef90ad"
+    },
+    {
+      "source": "ffa21c47e9d705c8d5e176ce046b8b26bbfc424f",
+      "target": "26c22380282a00166273038bc5ba785d845d61ad"
+    },
+    {
+      "source": "ffa21c47e9d705c8d5e176ce046b8b26bbfc424f",
+      "target": "4c94d04afa4309ec2f06bdd0fe3781f91461b362"
+    },
+    {
+      "source": "ffa21c47e9d705c8d5e176ce046b8b26bbfc424f",
+      "target": "53974e68d7ea681349e9cd13babb5d511dc86460"
+    },
+    {
+      "source": "ffa21c47e9d705c8d5e176ce046b8b26bbfc424f",
+      "target": "5affc264027ec9fc95709c059613333b946cf271"
+    },
+    {
+      "source": "ffa21c47e9d705c8d5e176ce046b8b26bbfc424f",
+      "target": "6da84f798de781b6dfa6308abffa00a5168099bc"
+    },
+    {
+      "source": "ffa21c47e9d705c8d5e176ce046b8b26bbfc424f",
+      "target": "f220a751a573ff74b97e26624f36873080d4a3a9"
     }
   ]
 }
