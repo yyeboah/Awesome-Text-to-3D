@@ -31,6 +31,8 @@ This README is intended to work as a fast research index:
 <details close>
 <summary>X-to-3D</summary>
 
+- [Bridging Scene Generation and Reconstruction through Anchor-Guided Correspondences](https://arxiv.org/abs/2612.28724), Jinshen Zhang et al., Arxiv 2026 | [citation](./references/citations.bib#L4482-L4487) | [site]() | [code]() | ▲ citation count: unavailable
+
 - [PNFSurf: Gaussian Surface Reconstruction Guided by Projective Normal Fields](https://arxiv.org/abs/2612.24706), Jianan Zou et al., Arxiv 2026 | [citation](./references/citations.bib#L4419-L4424) | [site](https://elezou.github.io/PNFSurf/) | [code]() | <a href="./references/internal-citations.md#s2-874fc16052217eb10b68c55884e395da320e6a1e" title="No indexed papers cite this paper yet.">▲</a> citation count: 0
 
 - [Invers3R: Streaming Scene-scale Inverse Rendering](https://arxiv.org/abs/2612.23760), Jinnyeong Kim et al., Arxiv 2026 | [citation](./references/citations.bib#L4426-L4431) | [site]() | [code]() | <a href="./references/internal-citations.md#s2-76b3f46337a65f77feeebc2f9ac2a734c787eda7" title="No indexed papers cite this paper yet.">▲</a> citation count: 0
@@ -1123,6 +1125,8 @@ This README is intended to work as a fast research index:
 <a id="dynamic-content-generation"></a>
 <details close>
 <summary>Dynamic Content Generation</summary>
+
+- [LatentSurflo: Generative Model of Consistent 3D Surface Flows](https://arxiv.org/abs/2612.29386), Antoine Guédon et al., Arxiv 2026 | [citation](./references/citations.bib#L4489-L4494) | [site](https://anttwo.github.io/latentsurflo/) | [code]() | ▲ citation count: unavailable
 
 - [Seeing Around Occlusions: Steering Video Diffusion with Geometric Anchors for Training-Free Stereo Video Synthesis](https://arxiv.org/abs/2612.28176), Yu Jiang et al., Arxiv 2026 | [citation](./references/citations.bib#L4475-L4480) | [site]() | [code](https://github.com/MindVision-AI/GeoSVS) | <a href="./references/internal-citations.md#s2-00bc878df11dd5e29f424c70fb53fb1ad17c7ffb" title="No indexed papers cite this paper yet.">▲</a> citation count: 0
 
