@@ -31,6 +31,8 @@ This README is intended to work as a fast research index:
 <details close>
 <summary>X-to-3D</summary>
 
+- [Bridging Scene Generation and Reconstruction through Anchor-Guided Correspondences](https://arxiv.org/abs/2612.28724), Jinshen Zhang et al., Arxiv 2026 | [citation](./references/citations.bib#L4358-L4363) | [site]() | [code]() | ▲ citation count: unavailable
+
 - [PNFSurf: Gaussian Surface Reconstruction Guided by Projective Normal Fields](https://arxiv.org/abs/2612.24706), Jianan Zou et al., Arxiv 2026 | [citation](./references/citations.bib#L4323-L4328) | [site](https://elezou.github.io/PNFSurf/) | [code]() | ▲ citation count: unavailable
 
 - [Invers3R: Streaming Scene-scale Inverse Rendering](https://arxiv.org/abs/2612.23760), Jinnyeong Kim et al., Arxiv 2026 | [citation](./references/citations.bib#L4330-L4335) | [site]() | [code]() | ▲ citation count: unavailable
@@ -1101,6 +1103,8 @@ This README is intended to work as a fast research index:
 <details close>
 <summary>Dynamic Content Generation</summary>
 
+- [RigiTree: Pose-Free 4D Reconstruction of Dynamic Urban Scenes from a Moving Camera Rig](https://arxiv.org/abs/2612.27727), Vladislav Lomtev et al., Arxiv 2026 | [citation](./references/citations.bib#L4351-L4356) | [site]() | [code](https://github.com/Irautak/Panoramic_rec4D) | ▲ citation count: unavailable
+- [LatentSurflo: Generative Model of Consistent 3D Surface Flows](https://arxiv.org/abs/2612.29386), Antoine Guédon et al., Arxiv 2026 | [citation](./references/citations.bib#L4365-L4370) | [site](https://anttwo.github.io/latentsurflo/) | [code]() | ▲ citation count: unavailable
 - [Mosaic4D: Ray-Anchored 4D Mesh Generation](https://arxiv.org/abs/2612.18685), Robin Borth and Matthias Nießner, Arxiv 2026 | [citation](./references/citations.bib#L4281-L4286) | [site](https://robinborth.com/mosaic4d/) | [code](https://github.com/robinborth/Mosaic4D) | ▲ citation count: unavailable
 - [GAMMA: A Feed-Forward 4D Gaussian Reconstruction Model for Novel View Synthesis of Monocular Videos](https://arxiv.org/abs/2612.04905), Weiqi Zhang et al., NeurIPS 2026 | [citation](./references/citations.bib#L4253-L4258) | [site](https://weiqi-zhang.github.io/GAMMA/) | [code]() | ▲ citation count: unavailable
 - [Ani4D: Animatable 4D Mesh Reconstruction from Monocular Video](https://arxiv.org/abs/2612.06393), Angel Y. He et al., NeurIPS 2026 | [citation](./references/citations.bib#L4260-L4265) | [site](https://7angel4.github.io/ani-4d/) | [code]() | ▲ citation count: unavailable
@@ -1164,6 +1168,8 @@ This README is intended to work as a fast research index:
 <a id="world-models"></a>
 <details close>
 <summary>World Models</summary>
+
+- [MoWorld-1.5: A Reconstruction-Native World Model for Navigable 3D Worlds](https://arxiv.org/abs/2612.27264), Qi Zhu et al., Arxiv 2026 | [citation](./references/citations.bib#L4344-L4349) | [site]() | [code]() | ▲ citation count: unavailable
 
 - [UniDriveDreamer2: Geometry-Guided Dual-Stream Diffusion for Joint Driving Video and LiDAR Generation](https://arxiv.org/abs/2612.20349), Ziang Cui et al., Arxiv 2026 | [citation](./references/citations.bib#L4309-L4314) | [site]() | [code]() | ▲ citation count: unavailable
 
