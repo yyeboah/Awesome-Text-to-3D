@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T16:43:42.513Z",
+  "generatedAt": "2026-12-22T16:29:50.631Z",
   "source": "Semantic Scholar Academic Graph API",
   "direction": "source cites target",
   "nodes": [
@@ -220,7 +220,7 @@
         "CorpusId": 278886869
       },
       "publicationDate": "2025-05-23",
-      "citationCount": 19
+      "citationCount": 21
     },
     {
       "id": "0483be6c3ec6cd41ffe248f86effc7468d3ac7be",
@@ -292,7 +292,7 @@
         "PubMed": "41247906"
       },
       "publicationDate": "2025-02-10",
-      "citationCount": 37
+      "citationCount": 38
     },
     {
       "id": "071c61e03737de1297c07d6bae6aa9c8a2a669c7",
@@ -770,7 +770,7 @@
         "CorpusId": 254685588
       },
       "publicationDate": "2022-12-15",
-      "citationCount": 145
+      "citationCount": 146
     },
     {
       "id": "1b610296563ef5ce6de78e096d9bcc52543607d6",
@@ -947,7 +947,7 @@
         "CorpusId": 276421492
       },
       "publicationDate": "2025-02-18",
-      "citationCount": 11
+      "citationCount": 12
     },
     {
       "id": "1fc11ee46cd6c241b376dcb9b6dd32457c27f2dc",
@@ -1990,7 +1990,7 @@
         "CorpusId": 269791465
       },
       "publicationDate": "2024-05-16",
-      "citationCount": 48
+      "citationCount": 50
     },
     {
       "id": "49b4485b2034f7d3215d5d5c78131a1a32748aad",
@@ -2572,7 +2572,7 @@
         "CorpusId": 292589935
       },
       "publicationDate": "2026-10-02",
-      "citationCount": 1
+      "citationCount": 2
     },
     {
       "id": "63f9e703713a0eea40cc428e5e81d61f77adae11",
@@ -2834,6 +2834,16 @@
       "citationCount": 0
     },
     {
+      "id": "6f42a660f2c36cc0a73ff8b2aaf929007235f9ba",
+      "title": "Bridging Scene Generation and Reconstruction through Anchor-Guided Correspondences",
+      "externalIds": {
+        "ArXiv": "2612.28724",
+        "CorpusId": 298117069
+      },
+      "publicationDate": "2026-12-17",
+      "citationCount": 0
+    },
+    {
       "id": "6f709278506813d04a074e6fa20188cce9bb927b",
       "title": "LucidDreamer: Towards High-Fidelity Text-to-3D Generation via Interval Score Matching",
       "externalIds": {
@@ -3041,7 +3051,7 @@
         "CorpusId": 275357723
       },
       "publicationDate": "2025-01-08",
-      "citationCount": 4
+      "citationCount": 5
     },
     {
       "id": "7569bb6fc722694eeb267642eccc8ee4766f915d",
@@ -3443,7 +3453,7 @@
         "CorpusId": 259287391
       },
       "publicationDate": "2023-06-29",
-      "citationCount": 27
+      "citationCount": 28
     },
     {
       "id": "834d55e57a99d58ea8b490dd7dc2f59aae2b211a",
@@ -4047,7 +4057,7 @@
         "CorpusId": 288649325
       },
       "publicationDate": "2026-05-22",
-      "citationCount": 4
+      "citationCount": 6
     },
     {
       "id": "95aa6fa4e42387561cff22378348d528adea37f2",
@@ -5434,7 +5444,7 @@
         "CorpusId": 277104152
       },
       "publicationDate": "2025-03-18",
-      "citationCount": 13
+      "citationCount": 14
     },
     {
       "id": "c7f4a93754a29426acc9bf9c03db27b6106eecaf",
@@ -5637,7 +5647,7 @@
         "CorpusId": 257952179
       },
       "publicationDate": "2023-04-05",
-      "citationCount": 41
+      "citationCount": 42
     },
     {
       "id": "cfed5690764538a0abe59bd64b75442e794ced50",
@@ -5708,6 +5718,16 @@
       },
       "publicationDate": "2023-06-12",
       "citationCount": 1
+    },
+    {
+      "id": "d0bb8229cd2183a9a9bce6edbc2e73517a4bffae",
+      "title": "LatentSurflo: Generative Model of Consistent 3D Surface Flows",
+      "externalIds": {
+        "ArXiv": "2612.29386",
+        "CorpusId": 298117031
+      },
+      "publicationDate": "2026-12-17",
+      "citationCount": 0
     },
     {
       "id": "d14e9f77d0847eea0a4660bd3f0c20e8b1113138",
@@ -5833,7 +5853,7 @@
         "CorpusId": 291334315
       },
       "publicationDate": "2026-08-25",
-      "citationCount": 0
+      "citationCount": 1
     },
     {
       "id": "d730d42bb655b3b44727d71c147f9758612043a8",
@@ -5865,7 +5885,7 @@
         "CorpusId": 297521583
       },
       "publicationDate": "2026-12-10",
-      "citationCount": 0
+      "citationCount": 1
     },
     {
       "id": "d78c5a04549658649c7a8d93af4b5ef05c8dac20",
@@ -6022,7 +6042,7 @@
         "CorpusId": 292220521
       },
       "publicationDate": "2026-09-20",
-      "citationCount": 0
+      "citationCount": 1
     },
     {
       "id": "dc7b2a39421f93ae134fbb43ef62763056ebe1c7",
@@ -6210,7 +6230,7 @@
         "CorpusId": 288814598
       },
       "publicationDate": "2026-05-29",
-      "citationCount": 2
+      "citationCount": 3
     },
     {
       "id": "e2be502d17f44420817d009f02006e1d5de5da62",
@@ -6518,7 +6538,7 @@
         "CorpusId": 265050698
       },
       "publicationDate": "2023-11-08",
-      "citationCount": 104
+      "citationCount": 105
     },
     {
       "id": "eb33fe4db171c33a96cea4cf77bda7cff769a0c4",
@@ -6576,7 +6596,7 @@
         "CorpusId": 283909568
       },
       "publicationDate": "2025-12-16",
-      "citationCount": 41
+      "citationCount": 43
     },
     {
       "id": "ed1d274ef73f640361f0614835e46468fe489386",
@@ -6871,7 +6891,7 @@
         "CorpusId": 288255525
       },
       "publicationDate": "2026-05-11",
-      "citationCount": 10
+      "citationCount": 11
     },
     {
       "id": "f6dfb1e9539f3f50ffc8fe3ebae318d4607b098f",
@@ -15794,6 +15814,42 @@
     {
       "source": "6f0095e2076d46a490fe7f8fc7e088d3af7e1716",
       "target": "9aa01997226b5c4d705ae2e2f52c32681006654b"
+    },
+    {
+      "source": "6f42a660f2c36cc0a73ff8b2aaf929007235f9ba",
+      "target": "03ebe0fb80d3253a5231d0f1cbac7f3f20fa3aec"
+    },
+    {
+      "source": "6f42a660f2c36cc0a73ff8b2aaf929007235f9ba",
+      "target": "1b31dbf44e68b698120552366df03e6e35a1e428"
+    },
+    {
+      "source": "6f42a660f2c36cc0a73ff8b2aaf929007235f9ba",
+      "target": "1f7b8b462af062f7f80cbcda4bb80e097e3f8e1f"
+    },
+    {
+      "source": "6f42a660f2c36cc0a73ff8b2aaf929007235f9ba",
+      "target": "4987a76781f299be64ac43419c8b489ca1f4515b"
+    },
+    {
+      "source": "6f42a660f2c36cc0a73ff8b2aaf929007235f9ba",
+      "target": "957304867a36e15ec6181d67e37a7b40058bd5a4"
+    },
+    {
+      "source": "6f42a660f2c36cc0a73ff8b2aaf929007235f9ba",
+      "target": "d6fd9910db4d81f240c0f227e1d3f93de4c6e94d"
+    },
+    {
+      "source": "6f42a660f2c36cc0a73ff8b2aaf929007235f9ba",
+      "target": "dc16b64e4055570dbd8c32dc2da8f1c4a2dc5fb6"
+    },
+    {
+      "source": "6f42a660f2c36cc0a73ff8b2aaf929007235f9ba",
+      "target": "ecd0d6c7e8093bd69655edc511e408216d52c7fb"
+    },
+    {
+      "source": "6f42a660f2c36cc0a73ff8b2aaf929007235f9ba",
+      "target": "f6942b91a072028b07981dc843c8ccda9e06a094"
     },
     {
       "source": "6f709278506813d04a074e6fa20188cce9bb927b",
@@ -25474,6 +25530,58 @@
     {
       "source": "d0b04635d7c9602a1e8fd0b2df3a61bd68954f0b",
       "target": "f68d4b4c5e8f969b3118fc2c94ab876bff561866"
+    },
+    {
+      "source": "d0bb8229cd2183a9a9bce6edbc2e73517a4bffae",
+      "target": "03ebe0fb80d3253a5231d0f1cbac7f3f20fa3aec"
+    },
+    {
+      "source": "d0bb8229cd2183a9a9bce6edbc2e73517a4bffae",
+      "target": "06f52b5bde025a6f32ab4522b2a9c40068137603"
+    },
+    {
+      "source": "d0bb8229cd2183a9a9bce6edbc2e73517a4bffae",
+      "target": "4987a76781f299be64ac43419c8b489ca1f4515b"
+    },
+    {
+      "source": "d0bb8229cd2183a9a9bce6edbc2e73517a4bffae",
+      "target": "63958b8b74bb6e1cc40e07634a74c12011b32715"
+    },
+    {
+      "source": "d0bb8229cd2183a9a9bce6edbc2e73517a4bffae",
+      "target": "7526847635f6c717c5e4ef016bb67f1ebf39ff13"
+    },
+    {
+      "source": "d0bb8229cd2183a9a9bce6edbc2e73517a4bffae",
+      "target": "830ed65d226a337088d6d97c3c3b068155bf10ec"
+    },
+    {
+      "source": "d0bb8229cd2183a9a9bce6edbc2e73517a4bffae",
+      "target": "957304867a36e15ec6181d67e37a7b40058bd5a4"
+    },
+    {
+      "source": "d0bb8229cd2183a9a9bce6edbc2e73517a4bffae",
+      "target": "c7398e15b3eb8247ff235ce4d58d94c548e67404"
+    },
+    {
+      "source": "d0bb8229cd2183a9a9bce6edbc2e73517a4bffae",
+      "target": "cf923fb70bbad20c485cef355444a08096747f68"
+    },
+    {
+      "source": "d0bb8229cd2183a9a9bce6edbc2e73517a4bffae",
+      "target": "d7643b20b4889c3b7011f1c620fc3fad3e566fa6"
+    },
+    {
+      "source": "d0bb8229cd2183a9a9bce6edbc2e73517a4bffae",
+      "target": "e2507bac701d3bdfa4c9655b1d54f1d7f4b2b9e5"
+    },
+    {
+      "source": "d0bb8229cd2183a9a9bce6edbc2e73517a4bffae",
+      "target": "eb2cbd12f749f14716296f7f415e921562c9079b"
+    },
+    {
+      "source": "d0bb8229cd2183a9a9bce6edbc2e73517a4bffae",
+      "target": "ecd0d6c7e8093bd69655edc511e408216d52c7fb"
     },
     {
       "source": "d1d6cbfcdcfb30e692132c3e893dd4230720ddb9",
