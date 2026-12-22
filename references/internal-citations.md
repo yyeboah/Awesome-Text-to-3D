@@ -1,6 +1,6 @@
 # Citation counts
 
-Generated 2026-12-19 from the Semantic Scholar reference graph. Counts include only distinct papers indexed in this repository.
+Generated 2026-12-22 from the Semantic Scholar reference graph. Counts include only distinct papers indexed in this repository.
 
 <a id="s2-4c94d04afa4309ec2f06bdd0fe3781f91461b362"></a>
 ## DreamFusion: Text-to-3D using 2D Diffusion
@@ -891,7 +891,7 @@ Generated 2026-12-19 from the Semantic Scholar reference graph. Counts include o
 <a id="s2-1b31dbf44e68b698120552366df03e6e35a1e428"></a>
 ## Objaverse: A Universe of Annotated 3D Objects
 
-**Citation count:** 145
+**Citation count:** 146
 
 - 3DCarGen: Scalable 3D Car Generation via 3D-consistent Multi-view Synthesis
 - 3DTopia-XL: Scaling High-quality 3D Asset Generation via Primitive Diffusion
@@ -904,6 +904,7 @@ Generated 2026-12-19 from the Semantic Scholar reference graph. Counts include o
 - AutoDecoding Latent 3D Diffusion Models
 - Bolt3D: Generating 3D Scenes in Seconds
 - Bridging Geometry-Coherent Text-to-3D Generation with Multi-View Diffusion Priors and Gaussian Splatting
+- Bridging Scene Generation and Reconstruction through Anchor-Guided Correspondences
 - CAST: Component-Aligned 3D Scene Reconstruction from an RGB Image
 - CAT3D: Create Anything in 3D with Multi-View Diffusion Models
 - CRM: Single Image to 3D Textured Mesh with Convolutional Reconstruction Model
@@ -1707,7 +1708,7 @@ Generated 2026-12-19 from the Semantic Scholar reference graph. Counts include o
 <a id="s2-eb2cbd12f749f14716296f7f415e921562c9079b"></a>
 ## LRM: Large Reconstruction Model for Single Image to 3D
 
-**Citation count:** 104
+**Citation count:** 105
 
 - 3DTopia-XL: Scaling High-quality 3D Asset Generation via Primitive Diffusion
 - 4D-fy: Text-to-4D Generation Using Hybrid Score Distillation Sampling
@@ -1759,6 +1760,7 @@ Generated 2026-12-19 from the Semantic Scholar reference graph. Counts include o
 - L4GM: Large 4D Gaussian Reconstruction Model
 - LDM: Large Tensorial SDF Model for Textured Mesh Generation
 - LGM: Large Multi-View Gaussian Model for High-Resolution 3D Content Creation
+- LatentSurflo: Generative Model of Consistent 3D Surface Flows
 - Lyra 2.0: Explorable Generative 3D Worlds
 - Lyra: Generative 3D Scene Reconstruction via Video Diffusion Model Self-Distillation
 - MV-SAM3D: Adaptive Multi-View Fusion for Layout-Aware 3D Generation
@@ -3117,6 +3119,62 @@ Generated 2026-12-19 from the Semantic Scholar reference graph. Counts include o
 - World Tracing: Generative Pixel-Aligned Geometry Beyond the Visible
 - WorldSculpt: Generating Compositional Worlds from Grounded Videos
 
+<a id="s2-4987a76781f299be64ac43419c8b489ca1f4515b"></a>
+## CAT3D: Create Anything in 3D with Multi-View Diffusion Models
+
+**Citation count:** 50
+
+- 4DAnyone: Create Anyone in 4D from a Casual Monocular Video
+- ActionMesh: Animated 3D Mesh Generation with Temporal 3D Diffusion
+- AnchoredDream: Zero-Shot 360° Indoor Scene Generation from a Single View via Geometric Grounding
+- ArtiFixer: Enhancing and Extending 3D Reconstruction with Auto-Regressive Diffusion Models
+- Autoregressive View Model
+- Bolt3D: Generating 3D Scenes in Seconds
+- Bridging Scene Generation and Reconstruction through Anchor-Guided Correspondences
+- CAST: Component-Aligned 3D Scene Reconstruction from an RGB Image
+- Coloring Plato's Cave: Generative Single-View 3D Reconstruction from RGB and Two-Bounce LiDAR
+- Constructing a 3D Scene from a Single Image
+- DecoRec: Decomposed 3D Scene Reconstruction From Single-View Images via Object-Level Diffusion
+- DimensionX: Create Any 3D and 4D Scenes from a Single Image with Controllable Video Diffusion
+- Direct and Explicit 3D Generation from a Single Image
+- DreamHOI: Subject-Driven Generation of 3D Human-Object Interactions with Diffusion Priors
+- Edify 3D: Scalable High-Quality 3D Asset Generation
+- ExScene: Free-View 3D Scene Reconstruction with Gaussian Splatting from a Single Image
+- Eye2Eye: A Simple Approach for Monocular-to-Stereo Video Synthesis
+- FlashWorld: High-quality 3D Scene Generation within Seconds
+- GAE: Learning a Geometry-Native Latent Space for 3D-Consistent World Generation
+- GenRecon: Bridging Generative Priors for Multi-View 3D Scene Reconstruction
+- GeoFace: Consistent Multi-View Face Generation with Geometry-Constrained Diffusion
+- GeoFix: Repairing Sparse-View 3DGS Renders with Multi-View Geometric Diffusion
+- Geometry-Aware Diffusion Models for Multiview Scene Inpainting
+- LatentSurflo: Generative Model of Consistent 3D Surface Flows
+- Lyra 2.0: Explorable Generative 3D Worlds
+- Lyra: Generative 3D Scene Reconstruction via Video Diffusion Model Self-Distillation
+- M3GD: Multi-Modal Multi-View Geometric Diffusion for Camera--LiDAR Novel View Synthesis
+- MVPaint: Synchronized Multi-View Diffusion for Painting Anything 3D
+- MeshFormer: High-Quality Mesh Generation with 3D-Guided Reconstruction Model
+- Meta 3D Gen
+- MoWorld-1.5: A Reconstruction-Native World Model for Navigable 3D Worlds
+- NavCrafter: Exploring 3D Scenes from a Single Image
+- Ouroboros3D: Image-to-3D Generation via 3D-aware Recursive Diffusion
+- PRISM: Feed-Forward Single-Image 3D Reconstruction via Geometric Warp-Residual Modeling
+- PixGR: Pixel-Space Generative Decoding for Fast Feed-Forward 3D Reconstruction
+- RealRecon: Learning 3D Reconstruction on Real-World Data
+- RealmDreamer: Text-Driven 3D Scene Generation with Inpainting and Depth Diffusion
+- ReconSplat: Generalizable 3D Scene Reconstruction Beyond Observed Views
+- Reflection-aware Generative Novel View Synthesis
+- SF3D: Stable Fast 3D Mesh Reconstruction with UV-unwrapping and Illumination Disentanglement
+- SPATIALGEN: Layout-Guided 3D Indoor Scene Generation
+- Spackle: Completing Large View Single Image NVS with Adaptive Gaussians
+- Splatting the Invisible: Geometry and Appearance Scene Completion from Sparse Views
+- Stable Virtual Camera: Generative View Synthesis with Diffusion Models
+- Thinking in Blender: Staged Executable Inverse Graphics with Vision-Language Models
+- VolFill: Single-View Amodal 3D Scene Reconstruction with Volumetric Flow Matching
+- WonderWorld: Interactive 3D Scene Generation from a Single Image
+- Wonderland: Navigating 3D Scenes From a Single Image
+- WorldGen: From Text to Traversable and Interactive 3D Worlds
+- WorldWithin: Native 3D Scene Generation in World Space with Video Diffusion Priors
+
 <a id="s2-26c22380282a00166273038bc5ba785d845d61ad"></a>
 ## Instruct-NeRF2NeRF: Editing 3D Scenes with Instructions
 
@@ -3228,60 +3286,6 @@ Generated 2026-12-19 from the Semantic Scholar reference graph. Counts include o
 - Wonder3D++: Cross-Domain Diffusion for High-Fidelity 3D Generation From a Single Image
 - Zero-1-to-3: Zero-shot One Image to 3D Object
 
-<a id="s2-4987a76781f299be64ac43419c8b489ca1f4515b"></a>
-## CAT3D: Create Anything in 3D with Multi-View Diffusion Models
-
-**Citation count:** 48
-
-- 4DAnyone: Create Anyone in 4D from a Casual Monocular Video
-- ActionMesh: Animated 3D Mesh Generation with Temporal 3D Diffusion
-- AnchoredDream: Zero-Shot 360° Indoor Scene Generation from a Single View via Geometric Grounding
-- ArtiFixer: Enhancing and Extending 3D Reconstruction with Auto-Regressive Diffusion Models
-- Autoregressive View Model
-- Bolt3D: Generating 3D Scenes in Seconds
-- CAST: Component-Aligned 3D Scene Reconstruction from an RGB Image
-- Coloring Plato's Cave: Generative Single-View 3D Reconstruction from RGB and Two-Bounce LiDAR
-- Constructing a 3D Scene from a Single Image
-- DecoRec: Decomposed 3D Scene Reconstruction From Single-View Images via Object-Level Diffusion
-- DimensionX: Create Any 3D and 4D Scenes from a Single Image with Controllable Video Diffusion
-- Direct and Explicit 3D Generation from a Single Image
-- DreamHOI: Subject-Driven Generation of 3D Human-Object Interactions with Diffusion Priors
-- Edify 3D: Scalable High-Quality 3D Asset Generation
-- ExScene: Free-View 3D Scene Reconstruction with Gaussian Splatting from a Single Image
-- Eye2Eye: A Simple Approach for Monocular-to-Stereo Video Synthesis
-- FlashWorld: High-quality 3D Scene Generation within Seconds
-- GAE: Learning a Geometry-Native Latent Space for 3D-Consistent World Generation
-- GenRecon: Bridging Generative Priors for Multi-View 3D Scene Reconstruction
-- GeoFace: Consistent Multi-View Face Generation with Geometry-Constrained Diffusion
-- GeoFix: Repairing Sparse-View 3DGS Renders with Multi-View Geometric Diffusion
-- Geometry-Aware Diffusion Models for Multiview Scene Inpainting
-- Lyra 2.0: Explorable Generative 3D Worlds
-- Lyra: Generative 3D Scene Reconstruction via Video Diffusion Model Self-Distillation
-- M3GD: Multi-Modal Multi-View Geometric Diffusion for Camera--LiDAR Novel View Synthesis
-- MVPaint: Synchronized Multi-View Diffusion for Painting Anything 3D
-- MeshFormer: High-Quality Mesh Generation with 3D-Guided Reconstruction Model
-- Meta 3D Gen
-- MoWorld-1.5: A Reconstruction-Native World Model for Navigable 3D Worlds
-- NavCrafter: Exploring 3D Scenes from a Single Image
-- Ouroboros3D: Image-to-3D Generation via 3D-aware Recursive Diffusion
-- PRISM: Feed-Forward Single-Image 3D Reconstruction via Geometric Warp-Residual Modeling
-- PixGR: Pixel-Space Generative Decoding for Fast Feed-Forward 3D Reconstruction
-- RealRecon: Learning 3D Reconstruction on Real-World Data
-- RealmDreamer: Text-Driven 3D Scene Generation with Inpainting and Depth Diffusion
-- ReconSplat: Generalizable 3D Scene Reconstruction Beyond Observed Views
-- Reflection-aware Generative Novel View Synthesis
-- SF3D: Stable Fast 3D Mesh Reconstruction with UV-unwrapping and Illumination Disentanglement
-- SPATIALGEN: Layout-Guided 3D Indoor Scene Generation
-- Spackle: Completing Large View Single Image NVS with Adaptive Gaussians
-- Splatting the Invisible: Geometry and Appearance Scene Completion from Sparse Views
-- Stable Virtual Camera: Generative View Synthesis with Diffusion Models
-- Thinking in Blender: Staged Executable Inverse Graphics with Vision-Language Models
-- VolFill: Single-View Amodal 3D Scene Reconstruction with Volumetric Flow Matching
-- WonderWorld: Interactive 3D Scene Generation from a Single Image
-- Wonderland: Navigating 3D Scenes From a Single Image
-- WorldGen: From Text to Traversable and Interactive 3D Worlds
-- WorldWithin: Native 3D Scene Generation in World Space with Video Diffusion Priors
-
 <a id="s2-02c0b857b13030a596bd34dc0d75f499aaf4b420"></a>
 ## SDFusion: Multimodal 3D Shape Completion, Reconstruction, and Generation
 
@@ -3388,12 +3392,13 @@ Generated 2026-12-19 from the Semantic Scholar reference graph. Counts include o
 <a id="s2-ecd0d6c7e8093bd69655edc511e408216d52c7fb"></a>
 ## Native and Compact Structured Latents for 3D Generation
 
-**Citation count:** 41
+**Citation count:** 43
 
 - 3DMorph: Single-Image-Guided Local 3D Shape Editing and Morphing
 - 4DAnything: Generalizable Feed-Forward 4D Reconstruction In-The-Wild
 - ABot-Earth 0.5: Generative 3D Earth Model
 - Ani4D: Animatable 4D Mesh Reconstruction from Monocular Video
+- Bridging Scene Generation and Reconstruction through Anchor-Guided Correspondences
 - CityLift: Compositional 3D Urban Generation from a Single Image
 - Coarse3D: Controllable and Faithful Sparse Structure Generation for Image-to-3D
 - DiffGI: Differentiable Geometry Images for High-Fidelity Thin-Shell 3D Generation
@@ -3407,6 +3412,7 @@ Generated 2026-12-19 from the Semantic Scholar reference graph. Counts include o
 - Home3D 1.0: A High-Fidelity Image-to-3D Asset Generation System for Interior Design
 - Ink3D: Sculpting 3D Assets with Extremely Complex Textures via Video Generative Models
 - Instant NuRec: Feed-Forward 3D Gaussian Reconstruction for Driving Scene Simulation
+- LatentSurflo: Generative Model of Consistent 3D Surface Flows
 - Luce: Relightable Gaussians for 3D Asset Generation
 - Meshy T2: Fast Native Mesh Generation with Flow Matching
 - Mira-Scene: Pixel-Aligned Layouts for Generative 3D Scene Reconstruction
@@ -3431,6 +3437,54 @@ Generated 2026-12-19 from the Semantic Scholar reference graph. Counts include o
 - World Tracing: Generative Pixel-Aligned Geometry Beyond the Visible
 - WorldSculpt: Generating Compositional Worlds from Grounded Videos
 - \phi-RIE: From Photorealistic Reconstruction to Interactive Environments
+
+<a id="s2-cf923fb70bbad20c485cef355444a08096747f68"></a>
+## Generative Novel View Synthesis with 3D-Aware Diffusion Models
+
+**Citation count:** 42
+
+- 2L3: Lifting Imperfect Generated 2D Images into Accurate 3D
+- 3DCarGen: Scalable 3D Car Generation via 3D-consistent Multi-view Synthesis
+- 4D-fy: Text-to-4D Generation Using Hybrid Score Distillation Sampling
+- Bolt3D: Generating 3D Scenes in Seconds
+- CAT3D: Create Anything in 3D with Multi-View Diffusion Models
+- Direct and Explicit 3D Generation from a Single Image
+- DreamSparse: Escaping from Plato's Cave with 2D Frozen Diffusion Model Given Sparse Views
+- Edify 3D: Scalable High-Quality 3D Asset Generation
+- EpiDiff: Enhancing Multi-View Synthesis via Localized Epipolar-Constrained Diffusion
+- GRM: Large Gaussian Reconstruction Model for Efficient 3D Reconstruction and Generation
+- Generic 3D Diffusion Adapter Using Controlled Multi-View Editing
+- GeoFix: Repairing Sparse-View 3DGS Renders with Multi-View Geometric Diffusion
+- Geometry-Aware Diffusion Models for Multiview Scene Inpainting
+- HarmonyView: Harmonizing Consistency and Diversity in One-Image-to-3D
+- High-Quality 3D Creation From a Single Image Using Subject-Specific Knowledge Prior
+- Immediate 3D Gaussian Splat Reconstruction of Unordered Input with Global Consistency
+- Inpaint3D: 3D Scene Content Generation using 2D Inpainting Diffusion
+- LatentSurflo: Generative Model of Consistent 3D Surface Flows
+- Lyra 2.0: Explorable Generative 3D Worlds
+- Lyra: Generative 3D Scene Reconstruction via Video Diffusion Model Self-Distillation
+- M3GD: Multi-Modal Multi-View Geometric Diffusion for Camera--LiDAR Novel View Synthesis
+- MVDream: Multi-view Diffusion for 3D Generation
+- Meta 3D Gen
+- One-2-3-45++: Fast Single Image to 3D Objects with Consistent Multi-View Generation and 3D Diffusion
+- Part123: Part-aware 3D Reconstruction from a Single-view Image
+- PixGR: Pixel-Space Generative Decoding for Fast Feed-Forward 3D Reconstruction
+- RealmDreamer: Text-Driven 3D Scene Generation with Inpainting and Depth Diffusion
+- ReconSplat: Generalizable 3D Scene Reconstruction Beyond Observed Views
+- Reflection-aware Generative Novel View Synthesis
+- RichDreamer: A Generalizable Normal-Depth Diffusion Model for Detail Richness in Text-to-3D
+- SV3D: Novel Multi-view Synthesis and 3D Generation from a Single Image using Latent Video Diffusion
+- SceneCraft: Layout-Guided 3D Scene Generation
+- SweetDreamer: Aligning Geometric Priors in 2D Diffusion for Consistent Text-to-3D
+- SyncDreamer: Generating Multiview-consistent Images from a Single-view Image
+- TADA! Text to Animatable Digital Avatars
+- TC4D: Trajectory-Conditioned Text-to-4D Generation
+- TeCH: Text-Guided Reconstruction of Lifelike Clothed Humans
+- TripoSR: Fast 3D Object Reconstruction from a Single Image
+- V3D: Video Diffusion Models are Effective 3D Generators
+- Wonder3D++: Cross-Domain Diffusion for High-Fidelity 3D Generation From a Single Image
+- WonderWorld: Interactive 3D Scene Generation from a Single Image
+- Wonderland: Navigating 3D Scenes From a Single Image
 
 <a id="s2-2177967931f395f88faa630019e3cd9b1831ffc1"></a>
 ## CRM: Single Image to 3D Textured Mesh with Convolutional Reconstruction Model
@@ -3526,53 +3580,6 @@ Generated 2026-12-19 from the Semantic Scholar reference graph. Counts include o
 - Text-based Animatable 3D Avatars with Morphable Model Alignment
 - YouDream: Generating Anatomically Controllable Consistent Text-to-3D Animals
 
-<a id="s2-cf923fb70bbad20c485cef355444a08096747f68"></a>
-## Generative Novel View Synthesis with 3D-Aware Diffusion Models
-
-**Citation count:** 41
-
-- 2L3: Lifting Imperfect Generated 2D Images into Accurate 3D
-- 3DCarGen: Scalable 3D Car Generation via 3D-consistent Multi-view Synthesis
-- 4D-fy: Text-to-4D Generation Using Hybrid Score Distillation Sampling
-- Bolt3D: Generating 3D Scenes in Seconds
-- CAT3D: Create Anything in 3D with Multi-View Diffusion Models
-- Direct and Explicit 3D Generation from a Single Image
-- DreamSparse: Escaping from Plato's Cave with 2D Frozen Diffusion Model Given Sparse Views
-- Edify 3D: Scalable High-Quality 3D Asset Generation
-- EpiDiff: Enhancing Multi-View Synthesis via Localized Epipolar-Constrained Diffusion
-- GRM: Large Gaussian Reconstruction Model for Efficient 3D Reconstruction and Generation
-- Generic 3D Diffusion Adapter Using Controlled Multi-View Editing
-- GeoFix: Repairing Sparse-View 3DGS Renders with Multi-View Geometric Diffusion
-- Geometry-Aware Diffusion Models for Multiview Scene Inpainting
-- HarmonyView: Harmonizing Consistency and Diversity in One-Image-to-3D
-- High-Quality 3D Creation From a Single Image Using Subject-Specific Knowledge Prior
-- Immediate 3D Gaussian Splat Reconstruction of Unordered Input with Global Consistency
-- Inpaint3D: 3D Scene Content Generation using 2D Inpainting Diffusion
-- Lyra 2.0: Explorable Generative 3D Worlds
-- Lyra: Generative 3D Scene Reconstruction via Video Diffusion Model Self-Distillation
-- M3GD: Multi-Modal Multi-View Geometric Diffusion for Camera--LiDAR Novel View Synthesis
-- MVDream: Multi-view Diffusion for 3D Generation
-- Meta 3D Gen
-- One-2-3-45++: Fast Single Image to 3D Objects with Consistent Multi-View Generation and 3D Diffusion
-- Part123: Part-aware 3D Reconstruction from a Single-view Image
-- PixGR: Pixel-Space Generative Decoding for Fast Feed-Forward 3D Reconstruction
-- RealmDreamer: Text-Driven 3D Scene Generation with Inpainting and Depth Diffusion
-- ReconSplat: Generalizable 3D Scene Reconstruction Beyond Observed Views
-- Reflection-aware Generative Novel View Synthesis
-- RichDreamer: A Generalizable Normal-Depth Diffusion Model for Detail Richness in Text-to-3D
-- SV3D: Novel Multi-view Synthesis and 3D Generation from a Single Image using Latent Video Diffusion
-- SceneCraft: Layout-Guided 3D Scene Generation
-- SweetDreamer: Aligning Geometric Priors in 2D Diffusion for Consistent Text-to-3D
-- SyncDreamer: Generating Multiview-consistent Images from a Single-view Image
-- TADA! Text to Animatable Digital Avatars
-- TC4D: Trajectory-Conditioned Text-to-4D Generation
-- TeCH: Text-Guided Reconstruction of Lifelike Clothed Humans
-- TripoSR: Fast 3D Object Reconstruction from a Single Image
-- V3D: Video Diffusion Models are Effective 3D Generators
-- Wonder3D++: Cross-Domain Diffusion for High-Fidelity 3D Generation From a Single Image
-- WonderWorld: Interactive 3D Scene Generation from a Single Image
-- Wonderland: Navigating 3D Scenes From a Single Image
-
 <a id="s2-86b5318b0a69ccdeec17abb0120e4bd7688a4b59"></a>
 ## Text-to-3D using Gaussian Splatting
 
@@ -3663,6 +3670,50 @@ Generated 2026-12-19 from the Semantic Scholar reference graph. Counts include o
 - The More You See in 2D, the More You Perceive in 3D
 - Wonder3D++: Cross-Domain Diffusion for High-Fidelity 3D Generation From a Single Image
 - X-Dreamer: Creating High-quality 3D Content by Bridging the Domain Gap Between Text-to-2D and Text-to-3D Generation
+
+<a id="s2-06f52b5bde025a6f32ab4522b2a9c40068137603"></a>
+## TripoSG: High-Fidelity 3D Shape Synthesis using Large-Scale Rectified Flow Models
+
+**Citation count:** 38
+
+- 3DMorph: Single-Image-Guided Local 3D Shape Editing and Morphing
+- ActionMesh: Animated 3D Mesh Generation with Temporal 3D Diffusion
+- Ani4D: Animatable 4D Mesh Reconstruction from Monocular Video
+- CityLift: Compositional 3D Urban Generation from a Single Image
+- Coarse3D: Controllable and Faithful Sparse Structure Generation for Image-to-3D
+- Constructing a 3D Scene from a Single Image
+- DiffGI: Differentiable Geometry Images for High-Fidelity Thin-Shell 3D Generation
+- Direct3D-S2: Gigascale 3D Generation Made Easy with Spatial Sparse Attention
+- GenIA: Generative Reconstruction with Test-Time Input Alignment
+- GeoSAM2: Unleashing the Power of SAM2 for 3D Part Segmentation
+- Grog3D: 3D Grounded Generation of Complete Scenes from Sparse Views
+- Hunyuan3D-Buffalo 1.0: A Unified Multimodal Model for Scalable 3D Generation, Understanding, and Editing
+- Ink3D: Sculpting 3D Assets with Extremely Complex Textures via Video Generative Models
+- LatentSurflo: Generative Model of Consistent 3D Surface Flows
+- Luce: Relightable Gaussians for 3D Asset Generation
+- MV-SAM3D: Adaptive Multi-View Fusion for Layout-Aware 3D Generation
+- MeshRipple: Structured Autoregressive Generation of Artist-Meshes
+- Mira-Scene: Pixel-Aligned Layouts for Generative 3D Scene Reconstruction
+- MoCA: Mixture-of-Components Attention for Scalable Compositional 3D Generation
+- MorphAny3D: Unleashing the Power of Structured Latent in 3D Morphing
+- Mosaic4D: Ray-Anchored 4D Mesh Generation
+- MultiCube: Compositional 3D Generation With Part-Level Semantic and Spatial Control
+- NANO3D: A Training-Free Approach for Efficient 3D Editing Without Masks
+- Native and Compact Structured Latents for 3D Generation
+- PhysForge: Generating Physics-Grounded 3D Assets for Interactive Virtual World
+- ROAR-3D: Routing Arbitrary Views for High-Fidelity 3D Generation
+- Repurposing 3D Generative Model for Autoregressive Layout Generation
+- SAM 3D: 3Dfy Anything in Images
+- SceneReGen: Generative Reconstruction of 3D Scenes from a Single Image
+- Seed3D 1.0: From Images to High-Fidelity Simulation-Ready 3D Assets
+- Step1X-3D: Towards High-Fidelity and Controllable Generation of Textured 3D Assets
+- TanGO: Training-Free 3D Editing via Tangent-Space Guidance and Optimization
+- TriFold: Folding irregular 3D Gaussians into structured latents for 3D Scene Generation
+- UltraShape 1.0: High-Fidelity 3D Shape Generation via Scalable Geometric Refinement
+- VolFill: Single-View Amodal 3D Scene Reconstruction with Volumetric Flow Matching
+- WorldGen: From Text to Traversable and Interactive 3D Worlds
+- X-Part: high fidelity and structure coherent shape decomposition
+- ZeroScene: A Zero-Shot Framework for 3D Scene Generation from a Single Image and Controllable Texture Editing
 
 <a id="s2-e6cb30effd90d563bc680430ecc1317842d33b6e"></a>
 ## GRM: Large Gaussian Reconstruction Model for Efficient 3D Reconstruction and Generation
@@ -3794,49 +3845,6 @@ Generated 2026-12-19 from the Semantic Scholar reference graph. Counts include o
 - TexGen: Text-Guided 3D Texture Generation with Multi-view Sampling and Resampling
 - Texture Consolidation of Generated Multi-View Renderings
 - Turbo3D: Ultra-fast Text-to-3D Generation
-- ZeroScene: A Zero-Shot Framework for 3D Scene Generation from a Single Image and Controllable Texture Editing
-
-<a id="s2-06f52b5bde025a6f32ab4522b2a9c40068137603"></a>
-## TripoSG: High-Fidelity 3D Shape Synthesis using Large-Scale Rectified Flow Models
-
-**Citation count:** 37
-
-- 3DMorph: Single-Image-Guided Local 3D Shape Editing and Morphing
-- ActionMesh: Animated 3D Mesh Generation with Temporal 3D Diffusion
-- Ani4D: Animatable 4D Mesh Reconstruction from Monocular Video
-- CityLift: Compositional 3D Urban Generation from a Single Image
-- Coarse3D: Controllable and Faithful Sparse Structure Generation for Image-to-3D
-- Constructing a 3D Scene from a Single Image
-- DiffGI: Differentiable Geometry Images for High-Fidelity Thin-Shell 3D Generation
-- Direct3D-S2: Gigascale 3D Generation Made Easy with Spatial Sparse Attention
-- GenIA: Generative Reconstruction with Test-Time Input Alignment
-- GeoSAM2: Unleashing the Power of SAM2 for 3D Part Segmentation
-- Grog3D: 3D Grounded Generation of Complete Scenes from Sparse Views
-- Hunyuan3D-Buffalo 1.0: A Unified Multimodal Model for Scalable 3D Generation, Understanding, and Editing
-- Ink3D: Sculpting 3D Assets with Extremely Complex Textures via Video Generative Models
-- Luce: Relightable Gaussians for 3D Asset Generation
-- MV-SAM3D: Adaptive Multi-View Fusion for Layout-Aware 3D Generation
-- MeshRipple: Structured Autoregressive Generation of Artist-Meshes
-- Mira-Scene: Pixel-Aligned Layouts for Generative 3D Scene Reconstruction
-- MoCA: Mixture-of-Components Attention for Scalable Compositional 3D Generation
-- MorphAny3D: Unleashing the Power of Structured Latent in 3D Morphing
-- Mosaic4D: Ray-Anchored 4D Mesh Generation
-- MultiCube: Compositional 3D Generation With Part-Level Semantic and Spatial Control
-- NANO3D: A Training-Free Approach for Efficient 3D Editing Without Masks
-- Native and Compact Structured Latents for 3D Generation
-- PhysForge: Generating Physics-Grounded 3D Assets for Interactive Virtual World
-- ROAR-3D: Routing Arbitrary Views for High-Fidelity 3D Generation
-- Repurposing 3D Generative Model for Autoregressive Layout Generation
-- SAM 3D: 3Dfy Anything in Images
-- SceneReGen: Generative Reconstruction of 3D Scenes from a Single Image
-- Seed3D 1.0: From Images to High-Fidelity Simulation-Ready 3D Assets
-- Step1X-3D: Towards High-Fidelity and Controllable Generation of Textured 3D Assets
-- TanGO: Training-Free 3D Editing via Tangent-Space Guidance and Optimization
-- TriFold: Folding irregular 3D Gaussians into structured latents for 3D Scene Generation
-- UltraShape 1.0: High-Fidelity 3D Shape Generation via Scalable Geometric Refinement
-- VolFill: Single-View Amodal 3D Scene Reconstruction with Volumetric Flow Matching
-- WorldGen: From Text to Traversable and Interactive 3D Worlds
-- X-Part: high fidelity and structure coherent shape decomposition
 - ZeroScene: A Zero-Shot Framework for 3D Scene Generation from a Single Image and Controllable Texture Editing
 
 <a id="s2-0c4d8df762be5d5cfe9ba81fd733f109c5abbbb6"></a>
@@ -4367,7 +4375,7 @@ Generated 2026-12-19 from the Semantic Scholar reference graph. Counts include o
 <a id="s2-830ed65d226a337088d6d97c3c3b068155bf10ec"></a>
 ## Conditional 3D Shape Generation based on Shape-Image-Text Aligned Latent Representation
 
-**Citation count:** 27
+**Citation count:** 28
 
 - 3DTopia-XL: Scaling High-quality 3D Asset Generation via Primitive Diffusion
 - Bridging Geometry-Coherent Text-to-3D Generation with Multi-View Diffusion Priors and Gaussian Splatting
@@ -4377,6 +4385,7 @@ Generated 2026-12-19 from the Semantic Scholar reference graph. Counts include o
 - Hunyuan3D Studio: End-to-End AI Pipeline for Game-Ready 3D Asset Generation
 - Hunyuan3D-Buffalo 1.0: A Unified Multimodal Model for Scalable 3D Generation, Understanding, and Editing
 - LGM: Large Multi-View Gaussian Model for High-Resolution 3D Content Creation
+- LatentSurflo: Generative Model of Consistent 3D Surface Flows
 - MagicArticulate: Make Your 3D Models Articulation-Ready
 - Make-Your-3D: Fast and Consistent Subject-Driven 3D Content Generation
 - MeshCraft: Exploring Efficient and Controllable Mesh Generation with Flow-based DiTs
@@ -4823,6 +4832,33 @@ Generated 2026-12-19 from the Semantic Scholar reference graph. Counts include o
 - V3D: Video Diffusion Models are Effective 3D Generators
 - X-Dreamer: Creating High-quality 3D Content by Bridging the Domain Gap Between Text-to-2D and Text-to-3D Generation
 
+<a id="s2-03ebe0fb80d3253a5231d0f1cbac7f3f20fa3aec"></a>
+## Direct3D-S2: Gigascale 3D Generation Made Easy with Spatial Sparse Attention
+
+**Citation count:** 21
+
+- Appearance-Preserving Refinement of Generated 3D Assets for Monochromatic Fabrication
+- Are We Ready for RL in Text-to-3D Generation? A Progressive Investigation
+- Bridging Scene Generation and Reconstruction through Anchor-Guided Correspondences
+- Coarse3D: Controllable and Faithful Sparse Structure Generation for Image-to-3D
+- Direct3D-V3: Latent-Free Diffusion Transformers in the Native Voxel Domain
+- Grog3D: 3D Grounded Generation of Complete Scenes from Sparse Views
+- Ink3D: Sculpting 3D Assets with Extremely Complex Textures via Video Generative Models
+- LatentSurflo: Generative Model of Consistent 3D Surface Flows
+- MeshRipple: Structured Autoregressive Generation of Artist-Meshes
+- MoCA: Mixture-of-Components Attention for Scalable Compositional 3D Generation
+- MorphAny3D: Unleashing the Power of Structured Latent in 3D Morphing
+- Mosaic4D: Ray-Anchored 4D Mesh Generation
+- MultiCube: Compositional 3D Generation With Part-Level Semantic and Spatial Control
+- Native and Compact Structured Latents for 3D Generation
+- Pixal3D: Pixel-Aligned 3D Generation from Images
+- Repurposing 3D Generative Model for Autoregressive Layout Generation
+- SAM 3D: 3Dfy Anything in Images
+- Seed3D 1.0: From Images to High-Fidelity Simulation-Ready 3D Assets
+- TexVerse: A Universe of 3D Objects with High-Resolution Textures
+- UltraShape 1.0: High-Fidelity 3D Shape Generation via Scalable Geometric Refinement
+- ZeroScene: A Zero-Shot Framework for 3D Scene Generation from a Single Image and Controllable Texture Editing
+
 <a id="s2-213a14d426acebf2f04709eea722a887a1f5f051"></a>
 ## Text2NeRF: Text-Driven 3D Scene Generation with Neural Radiance Fields
 
@@ -4953,31 +4989,6 @@ Generated 2026-12-19 from the Semantic Scholar reference graph. Counts include o
 - SweetDreamer: Aligning Geometric Priors in 2D Diffusion for Consistent Text-to-3D
 - Text-to-3D with Classifier Score Distillation
 - Turbo3D: Ultra-fast Text-to-3D Generation
-
-<a id="s2-03ebe0fb80d3253a5231d0f1cbac7f3f20fa3aec"></a>
-## Direct3D-S2: Gigascale 3D Generation Made Easy with Spatial Sparse Attention
-
-**Citation count:** 19
-
-- Appearance-Preserving Refinement of Generated 3D Assets for Monochromatic Fabrication
-- Are We Ready for RL in Text-to-3D Generation? A Progressive Investigation
-- Coarse3D: Controllable and Faithful Sparse Structure Generation for Image-to-3D
-- Direct3D-V3: Latent-Free Diffusion Transformers in the Native Voxel Domain
-- Grog3D: 3D Grounded Generation of Complete Scenes from Sparse Views
-- Ink3D: Sculpting 3D Assets with Extremely Complex Textures via Video Generative Models
-- MeshRipple: Structured Autoregressive Generation of Artist-Meshes
-- MoCA: Mixture-of-Components Attention for Scalable Compositional 3D Generation
-- MorphAny3D: Unleashing the Power of Structured Latent in 3D Morphing
-- Mosaic4D: Ray-Anchored 4D Mesh Generation
-- MultiCube: Compositional 3D Generation With Part-Level Semantic and Spatial Control
-- Native and Compact Structured Latents for 3D Generation
-- Pixal3D: Pixel-Aligned 3D Generation from Images
-- Repurposing 3D Generative Model for Autoregressive Layout Generation
-- SAM 3D: 3Dfy Anything in Images
-- Seed3D 1.0: From Images to High-Fidelity Simulation-Ready 3D Assets
-- TexVerse: A Universe of 3D Objects with High-Resolution Textures
-- UltraShape 1.0: High-Fidelity 3D Shape Generation via Scalable Geometric Refinement
-- ZeroScene: A Zero-Shot Framework for 3D Scene Generation from a Single Image and Controllable Texture Editing
 
 <a id="s2-c43fde4e5edcc52d2612d3f96374190e8a5376e6"></a>
 ## AutoDecoding Latent 3D Diffusion Models
@@ -5264,6 +5275,26 @@ Generated 2026-12-19 from the Semantic Scholar reference graph. Counts include o
 - Text2NeRF: Text-Driven 3D Scene Generation With Neural Radiance Fields
 - Text2Room: Extracting Textured 3D Meshes from 2D Text-to-Image Models
 
+<a id="s2-c7398e15b3eb8247ff235ce4d58d94c548e67404"></a>
+## Bolt3D: Generating 3D Scenes in Seconds
+
+**Citation count:** 14
+
+- DecoRec: Decomposed 3D Scene Reconstruction From Single-View Images via Object-Level Diffusion
+- FlashWorld: High-quality 3D Scene Generation within Seconds
+- LatentSurflo: Generative Model of Consistent 3D Surface Flows
+- Lyra 2.0: Explorable Generative 3D Worlds
+- Lyra: Generative 3D Scene Reconstruction via Video Diffusion Model Self-Distillation
+- PRISM: Feed-Forward Single-Image 3D Reconstruction via Geometric Warp-Residual Modeling
+- PixGR: Pixel-Space Generative Decoding for Fast Feed-Forward 3D Reconstruction
+- Pixal3D: Pixel-Aligned 3D Generation from Images
+- ReconSplat: Generalizable 3D Scene Reconstruction Beyond Observed Views
+- SPATIALGEN: Layout-Guided 3D Indoor Scene Generation
+- Spackle: Completing Large View Single Image NVS with Adaptive Gaussians
+- Splatting the Invisible: Geometry and Appearance Scene Completion from Sparse Views
+- Wonderland: Navigating 3D Scenes From a Single Image
+- WorldGen: From Text to Traversable and Interactive 3D Worlds
+
 <a id="s2-6c6e7588391dd6d4bc5459e56634f3eac105011a"></a>
 ## Stable Virtual Camera: Generative View Synthesis with Diffusion Models
 
@@ -5344,25 +5375,6 @@ Generated 2026-12-19 from the Semantic Scholar reference graph. Counts include o
 - Text-Conditioned Generative Model of 3D Strand-Based Human Hairstyles
 - WonderHuman: Hallucinating Unseen Parts in Dynamic 3D Human Reconstruction
 
-<a id="s2-c7398e15b3eb8247ff235ce4d58d94c548e67404"></a>
-## Bolt3D: Generating 3D Scenes in Seconds
-
-**Citation count:** 13
-
-- DecoRec: Decomposed 3D Scene Reconstruction From Single-View Images via Object-Level Diffusion
-- FlashWorld: High-quality 3D Scene Generation within Seconds
-- Lyra 2.0: Explorable Generative 3D Worlds
-- Lyra: Generative 3D Scene Reconstruction via Video Diffusion Model Self-Distillation
-- PRISM: Feed-Forward Single-Image 3D Reconstruction via Geometric Warp-Residual Modeling
-- PixGR: Pixel-Space Generative Decoding for Fast Feed-Forward 3D Reconstruction
-- Pixal3D: Pixel-Aligned 3D Generation from Images
-- ReconSplat: Generalizable 3D Scene Reconstruction Beyond Observed Views
-- SPATIALGEN: Layout-Guided 3D Indoor Scene Generation
-- Spackle: Completing Large View Single Image NVS with Adaptive Gaussians
-- Splatting the Invisible: Geometry and Appearance Scene Completion from Sparse Views
-- Wonderland: Navigating 3D Scenes From a Single Image
-- WorldGen: From Text to Traversable and Interactive 3D Worlds
-
 <a id="s2-0ae390462f72ec4b7ea2e66fd0d43922667c7ca8"></a>
 ## IM-3D: : Iterative Multiview Diffusion and Reconstruction for High-Quality 3D Generation
 
@@ -5400,6 +5412,24 @@ Generated 2026-12-19 from the Semantic Scholar reference graph. Counts include o
 - SC4D: Sparse-Controlled Video-to-4D Generation and Motion Transfer
 - TC4D: Trajectory-Conditioned Text-to-4D Generation
 - Zero123++: a Single Image to Consistent Multi-view Diffusion Base Model
+
+<a id="s2-1f7b8b462af062f7f80cbcda4bb80e097e3f8e1f"></a>
+## CAST: Component-Aligned 3D Scene Reconstruction from an RGB Image
+
+**Citation count:** 12
+
+- Bridging Scene Generation and Reconstruction through Anchor-Guided Correspondences
+- CityLift: Compositional 3D Urban Generation from a Single Image
+- Easy-3Dfy: Object-Level Geometric Composition for Single-Image 3D Scene Construction
+- GenRecon: Bridging Generative Priors for Multi-View 3D Scene Reconstruction
+- HoloScene: Simulation-Ready Interactive 3D Worlds from a Single Video
+- Mira-Scene: Pixel-Aligned Layouts for Generative 3D Scene Reconstruction
+- MoCA: Mixture-of-Components Attention for Scalable Compositional 3D Generation
+- REST3D: Reconstructing Physically Stable 3D Scenes from a Single Image
+- SAM 3D: 3Dfy Anything in Images
+- SceneReGen: Generative Reconstruction of 3D Scenes from a Single Image
+- WorldClaw: Agentic 3D Open-World Generation at Scale
+- ZeroScene: A Zero-Shot Framework for 3D Scene Generation from a Single Image and Controllable Texture Editing
 
 <a id="s2-7e26a8e75512251befc9a7956aebbb35d235998b"></a>
 ## Era3D: High-Resolution Multiview Diffusion using Efficient Row-wise Attention
@@ -5455,6 +5485,23 @@ Generated 2026-12-19 from the Semantic Scholar reference graph. Counts include o
 - Wonder3D++: Cross-Domain Diffusion for High-Fidelity 3D Generation From a Single Image
 - WorldGen: From Text to Traversable and Interactive 3D Worlds
 
+<a id="s2-f6942b91a072028b07981dc843c8ccda9e06a094"></a>
+## Pixal3D: Pixel-Aligned 3D Generation from Images
+
+**Citation count:** 11
+
+- Bridging Scene Generation and Reconstruction through Anchor-Guided Correspondences
+- Coarse3D: Controllable and Faithful Sparse Structure Generation for Image-to-3D
+- Direct3D-V3: Latent-Free Diffusion Transformers in the Native Voxel Domain
+- Faithful Observation-Grounded 3D Mesh Generation via Latent Forcing
+- GenIA: Generative Reconstruction with Test-Time Input Alignment
+- GenRecon: Bridging Generative Priors for Multi-View 3D Scene Reconstruction
+- Mosaic4D: Ray-Anchored 4D Mesh Generation
+- RealRecon: Learning 3D Reconstruction on Real-World Data
+- ReconPlusGen: Injecting Reconstruction Prior into Multi-view 3D Generation through Noise Inversion and Modulation
+- T3lescope: Arbitrary-Resolution High-Fidelity Generative Surface Reconstruction from Images
+- WorldSculpt: Generating Compositional Worlds from Grounded Videos
+
 <a id="s2-6da84f798de781b6dfa6308abffa00a5168099bc"></a>
 ## Step1X-3D: Towards High-Fidelity and Controllable Generation of Textured 3D Assets
 
@@ -5471,23 +5518,6 @@ Generated 2026-12-19 from the Semantic Scholar reference graph. Counts include o
 - Seed3D 1.0: From Images to High-Fidelity Simulation-Ready 3D Assets
 - TexSpot: 3D Texture Enhancement with Spatially-uniform Point Latent Representation
 - UltraShape 1.0: High-Fidelity 3D Shape Generation via Scalable Geometric Refinement
-
-<a id="s2-1f7b8b462af062f7f80cbcda4bb80e097e3f8e1f"></a>
-## CAST: Component-Aligned 3D Scene Reconstruction from an RGB Image
-
-**Citation count:** 11
-
-- CityLift: Compositional 3D Urban Generation from a Single Image
-- Easy-3Dfy: Object-Level Geometric Composition for Single-Image 3D Scene Construction
-- GenRecon: Bridging Generative Priors for Multi-View 3D Scene Reconstruction
-- HoloScene: Simulation-Ready Interactive 3D Worlds from a Single Video
-- Mira-Scene: Pixel-Aligned Layouts for Generative 3D Scene Reconstruction
-- MoCA: Mixture-of-Components Attention for Scalable Compositional 3D Generation
-- REST3D: Reconstructing Physically Stable 3D Scenes from a Single Image
-- SAM 3D: 3Dfy Anything in Images
-- SceneReGen: Generative Reconstruction of 3D Scenes from a Single Image
-- WorldClaw: Agentic 3D Open-World Generation at Scale
-- ZeroScene: A Zero-Shot Framework for 3D Scene Generation from a Single Image and Controllable Texture Editing
 
 <a id="s2-0d56fef3f3c2fbcd8212d4389a1123f58865dfc8"></a>
 ## LATTE3D: Large-scale Amortized Text-To-Enhanced3D Synthesis
@@ -5624,22 +5654,6 @@ Generated 2026-12-19 from the Semantic Scholar reference graph. Counts include o
 - PointInfinity: Resolution-Invariant Point Diffusion Models
 - SPAR3D: Stable Point-Aware Reconstruction of 3D Objects from Single Images
 - Topology-Aware Latent Diffusion for 3D Shape Generation
-
-<a id="s2-f6942b91a072028b07981dc843c8ccda9e06a094"></a>
-## Pixal3D: Pixel-Aligned 3D Generation from Images
-
-**Citation count:** 10
-
-- Coarse3D: Controllable and Faithful Sparse Structure Generation for Image-to-3D
-- Direct3D-V3: Latent-Free Diffusion Transformers in the Native Voxel Domain
-- Faithful Observation-Grounded 3D Mesh Generation via Latent Forcing
-- GenIA: Generative Reconstruction with Test-Time Input Alignment
-- GenRecon: Bridging Generative Priors for Multi-View 3D Scene Reconstruction
-- Mosaic4D: Ray-Anchored 4D Mesh Generation
-- RealRecon: Learning 3D Reconstruction on Real-World Data
-- ReconPlusGen: Injecting Reconstruction Prior into Multi-view 3D Generation through Noise Inversion and Modulation
-- T3lescope: Arbitrary-Resolution High-Fidelity Generative Surface Reconstruction from Images
-- WorldSculpt: Generating Compositional Worlds from Grounded Videos
 
 <a id="s2-02c762ee0da8295e1dcf856782d84ed24331e6e5"></a>
 ## TexVerse: A Universe of 3D Objects with High-Resolution Textures
@@ -6128,6 +6142,18 @@ Generated 2026-12-19 from the Semantic Scholar reference graph. Counts include o
 - One-shot Implicit Animatable Avatars with Model-based Priors
 - Text2Room: Extracting Textured 3D Meshes from 2D Text-to-Image Models
 
+<a id="s2-957304867a36e15ec6181d67e37a7b40058bd5a4"></a>
+## GenRecon: Bridging Generative Priors for Multi-View 3D Scene Reconstruction
+
+**Citation count:** 6
+
+- Bridging Scene Generation and Reconstruction through Anchor-Guided Correspondences
+- Enabling VGGT for Pose-Free Sparse-View 3D Gaussian Splatting
+- Grog3D: 3D Grounded Generation of Complete Scenes from Sparse Views
+- LatentSurflo: Generative Model of Consistent 3D Surface Flows
+- Mosaic4D: Ray-Anchored 4D Mesh Generation
+- WorldSculpt: Generating Compositional Worlds from Grounded Videos
+
 <a id="s2-b05dfae80f8c07e15b701381e2bce91bb3f69d1d"></a>
 ## ActionMesh: Animated 3D Mesh Generation with Temporal 3D Diffusion
 
@@ -6291,6 +6317,17 @@ Generated 2026-12-19 from the Semantic Scholar reference graph. Counts include o
 - Hunyuan3D Studio: End-to-End AI Pipeline for Game-Ready 3D Asset Generation
 - PhysX-Omni: Unified Simulation-Ready Physical 3D Generation for Rigid, Deformable, and Articulated Objects
 - Stroke3D: Lifting 2D strokes into rigged 3D model via latent diffusion models
+
+<a id="s2-7526847635f6c717c5e4ef016bb67f1ebf39ff13"></a>
+## SPAR3D: Stable Point-Aware Reconstruction of 3D Objects from Single Images
+
+**Citation count:** 5
+
+- 3D-RE-GEN: 3D Reconstruction of Indoor Scenes with a Generative Framework
+- LatentSurflo: Generative Model of Consistent 3D Surface Flows
+- MV-SAM3D: Adaptive Multi-View Fusion for Layout-Aware 3D Generation
+- SceneReGen: Generative Reconstruction of 3D Scenes from a Single Image
+- ShapeLLM-Omni: A Native Multimodal LLM for 3D Generation and Understanding
 
 <a id="s2-0f6d5df23da508163655df4e1ac19a1bc90e5feb"></a>
 ## GaussianAnything: Interactive Point Cloud Latent Diffusion for 3D Generation
@@ -6456,16 +6493,6 @@ Generated 2026-12-19 from the Semantic Scholar reference graph. Counts include o
 - From Pixels to States: Rethinking Interactive World Models as Game Engines
 - WorldCrafter: Consistent Video World Model with Implicit 3D-aware Memory
 
-<a id="s2-957304867a36e15ec6181d67e37a7b40058bd5a4"></a>
-## GenRecon: Bridging Generative Priors for Multi-View 3D Scene Reconstruction
-
-**Citation count:** 4
-
-- Enabling VGGT for Pose-Free Sparse-View 3D Gaussian Splatting
-- Grog3D: 3D Grounded Generation of Complete Scenes from Sparse Views
-- Mosaic4D: Ray-Anchored 4D Mesh Generation
-- WorldSculpt: Generating Compositional Worlds from Grounded Videos
-
 <a id="s2-1f50fb9fffe17d660c8eaceb5f0fac8fd8bc071d"></a>
 ## MV-SAM3D: Adaptive Multi-View Fusion for Layout-Aware 3D Generation
 
@@ -6485,16 +6512,6 @@ Generated 2026-12-19 from the Semantic Scholar reference graph. Counts include o
 - Home3D 1.0: A High-Fidelity Image-to-3D Asset Generation System for Interior Design
 - Hunyuan3D-Buffalo 1.0: A Unified Multimodal Model for Scalable 3D Generation, Understanding, and Editing
 - MultiCube: Compositional 3D Generation With Part-Level Semantic and Spatial Control
-
-<a id="s2-7526847635f6c717c5e4ef016bb67f1ebf39ff13"></a>
-## SPAR3D: Stable Point-Aware Reconstruction of 3D Objects from Single Images
-
-**Citation count:** 4
-
-- 3D-RE-GEN: 3D Reconstruction of Indoor Scenes with a Generative Framework
-- MV-SAM3D: Adaptive Multi-View Fusion for Layout-Aware 3D Generation
-- SceneReGen: Generative Reconstruction of 3D Scenes from a Single Image
-- ShapeLLM-Omni: A Native Multimodal LLM for 3D Generation and Understanding
 
 <a id="s2-f220a751a573ff74b97e26624f36873080d4a3a9"></a>
 ## Material Anything: Generating Materials for Any 3D Object via Diffusion
@@ -6605,6 +6622,15 @@ Generated 2026-12-19 from the Semantic Scholar reference graph. Counts include o
 - MeshCoder: LLM-Powered Structured Mesh Code Generation from Point Clouds
 - SAMPart3D: Segment Any Part in 3D Objects
 - X-Part: high fidelity and structure coherent shape decomposition
+
+<a id="s2-e2507bac701d3bdfa4c9655b1d54f1d7f4b2b9e5"></a>
+## VolFill: Single-View Amodal 3D Scene Reconstruction with Volumetric Flow Matching
+
+**Citation count:** 3
+
+- Grog3D: 3D Grounded Generation of Complete Scenes from Sparse Views
+- LatentSurflo: Generative Model of Consistent 3D Surface Flows
+- TriFold: Folding irregular 3D Gaussians into structured latents for 3D Scene Generation
 
 <a id="s2-ab0f990ec3558feffe59e05c2c8073416141a1f5"></a>
 ## ArtiFixer: Enhancing and Extending 3D Reconstruction with Auto-Regressive Diffusion Models
@@ -6858,6 +6884,14 @@ Generated 2026-12-19 from the Semantic Scholar reference graph. Counts include o
 - InstructP2P: Learning to Edit 3D Point Clouds with Text Instructions
 - MeshFormer: High-Quality Mesh Generation with 3D-Guided Reconstruction Model
 
+<a id="s2-63958b8b74bb6e1cc40e07634a74c12011b32715"></a>
+## T3lescope: Arbitrary-Resolution High-Fidelity Generative Surface Reconstruction from Images
+
+**Citation count:** 2
+
+- LatentSurflo: Generative Model of Consistent 3D Surface Flows
+- RealRecon: Learning 3D Reconstruction on Real-World Data
+
 <a id="s2-f25a8c4b795c7194916098baebf28eec5f1d591a"></a>
 ## FixAnything: 3D-Consistent Rendering Refinement via Video Generative Priors
 
@@ -6905,14 +6939,6 @@ Generated 2026-12-19 from the Semantic Scholar reference graph. Counts include o
 
 - Beyond Appearance: Evidence-Guided Programmatic 3D Scene Reconstruction with Agentic Lighting Reasoning
 - LEGO-Anything: Coding Agents for 3D Scene Reconstruction
-
-<a id="s2-e2507bac701d3bdfa4c9655b1d54f1d7f4b2b9e5"></a>
-## VolFill: Single-View Amodal 3D Scene Reconstruction with Volumetric Flow Matching
-
-**Citation count:** 2
-
-- Grog3D: 3D Grounded Generation of Complete Scenes from Sparse Views
-- TriFold: Folding irregular 3D Gaussians into structured latents for 3D Scene Generation
 
 <a id="s2-8a897f463dc951bf35baf62681d9bdc9e3e9f416"></a>
 ## REST3D: Reconstructing Physically Stable 3D Scenes from a Single Image
@@ -7178,19 +7204,19 @@ Generated 2026-12-19 from the Semantic Scholar reference graph. Counts include o
 - Isotropic3D: Image-to-3D Generation Based on a Single CLIP Embedding
 - PODIA-3D: Domain Adaptation of 3D Generative Model Across Large Domain Gap Using Pose-Preserved Text-to-Image Diffusion
 
+<a id="s2-d7643b20b4889c3b7011f1c620fc3fad3e566fa6"></a>
+## Grog3D: 3D Grounded Generation of Complete Scenes from Sparse Views
+
+**Citation count:** 1
+
+- LatentSurflo: Generative Model of Consistent 3D Surface Flows
+
 <a id="s2-b068f56f94c74340160a15caa9e0d2f0c72ffb79"></a>
 ## GenIA: Generative Reconstruction with Test-Time Input Alignment
 
 **Citation count:** 1
 
 - 4DAnything: Generalizable Feed-Forward 4D Reconstruction In-The-Wild
-
-<a id="s2-63958b8b74bb6e1cc40e07634a74c12011b32715"></a>
-## T3lescope: Arbitrary-Resolution High-Fidelity Generative Surface Reconstruction from Images
-
-**Citation count:** 1
-
-- RealRecon: Learning 3D Reconstruction on Real-World Data
 
 <a id="s2-4378f319c75116868dc535a92462c3e0e9c79f89"></a>
 ## Code Plans, Diffusion Renders: Open-Ended Generative World Modeling
@@ -7206,6 +7232,13 @@ Generated 2026-12-19 from the Semantic Scholar reference graph. Counts include o
 
 - Autoregressive View Model
 
+<a id="s2-dc16b64e4055570dbd8c32dc2da8f1c4a2dc5fb6"></a>
+## Mira-Scene: Pixel-Aligned Layouts for Generative 3D Scene Reconstruction
+
+**Citation count:** 1
+
+- Bridging Scene Generation and Reconstruction through Anchor-Guided Correspondences
+
 <a id="s2-fd84ff9fc88bdfb8f683b789b37a3bdef1833c95"></a>
 ## ReconSplat: Generalizable 3D Scene Reconstruction Beyond Observed Views
 
@@ -7219,6 +7252,13 @@ Generated 2026-12-19 from the Semantic Scholar reference graph. Counts include o
 **Citation count:** 1
 
 - TSIR: Ray-Traced Triangle Splats for Inverse Rendering
+
+<a id="s2-d6fd9910db4d81f240c0f227e1d3f93de4c6e94d"></a>
+## SceneReGen: Generative Reconstruction of 3D Scenes from a Single Image
+
+**Citation count:** 1
+
+- Bridging Scene Generation and Reconstruction through Anchor-Guided Correspondences
 
 <a id="s2-59c88e1de06653a2afde582862591aebb3ba0df3"></a>
 ## 4DAnyone: Create Anyone in 4D from a Casual Monocular Video
@@ -7591,6 +7631,20 @@ Generated 2026-12-19 from the Semantic Scholar reference graph. Counts include o
 
 - One-shot Implicit Animatable Avatars with Model-based Priors
 
+<a id="s2-6f42a660f2c36cc0a73ff8b2aaf929007235f9ba"></a>
+## Bridging Scene Generation and Reconstruction through Anchor-Guided Correspondences
+
+**Citation count:** 0
+
+No other indexed papers cite this paper.
+
+<a id="s2-d0bb8229cd2183a9a9bce6edbc2e73517a4bffae"></a>
+## LatentSurflo: Generative Model of Consistent 3D Surface Flows
+
+**Citation count:** 0
+
+No other indexed papers cite this paper.
+
 <a id="s2-6a91e4c0d0595690c693e4a09c390c5d978d7998"></a>
 ## RigiTree: Pose-Free 4D Reconstruction of Dynamic Urban Scenes from a Moving Camera Rig
 
@@ -7691,13 +7745,6 @@ No other indexed papers cite this paper.
 
 <a id="s2-54432e68bbdaa55062af4834ed85c756defec1b4"></a>
 ## Mosaic4D: Ray-Anchored 4D Mesh Generation
-
-**Citation count:** 0
-
-No other indexed papers cite this paper.
-
-<a id="s2-d7643b20b4889c3b7011f1c620fc3fad3e566fa6"></a>
-## Grog3D: 3D Grounded Generation of Complete Scenes from Sparse Views
 
 **Citation count:** 0
 
@@ -8354,13 +8401,6 @@ No other indexed papers cite this paper.
 
 No other indexed papers cite this paper.
 
-<a id="s2-dc16b64e4055570dbd8c32dc2da8f1c4a2dc5fb6"></a>
-## Mira-Scene: Pixel-Aligned Layouts for Generative 3D Scene Reconstruction
-
-**Citation count:** 0
-
-No other indexed papers cite this paper.
-
 <a id="s2-74faec43cac0ae40bc2d71e23a13b295b616032f"></a>
 ## 4DGS-Fixer: Generative Sparse-View 4D Gaussian Splatting with Iterative Refinement Guided by Video Diffusion Priors
 
@@ -8615,13 +8655,6 @@ No other indexed papers cite this paper.
 
 <a id="s2-96cfd37ec098eb68a1f978de16e45b82ff13589f"></a>
 ## NeoWorld-Pro: Programming Interactive Scenes from Monocular Images for Embodied Simulation
-
-**Citation count:** 0
-
-No other indexed papers cite this paper.
-
-<a id="s2-d6fd9910db4d81f240c0f227e1d3f93de4c6e94d"></a>
-## SceneReGen: Generative Reconstruction of 3D Scenes from a Single Image
 
 **Citation count:** 0
 
