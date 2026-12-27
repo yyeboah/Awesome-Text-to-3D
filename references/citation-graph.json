@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T16:29:50.631Z",
+  "generatedAt": "2026-12-27T15:40:10.259Z",
   "source": "Semantic Scholar Academic Graph API",
   "direction": "source cites target",
   "nodes": [
@@ -165,6 +165,16 @@
       "citationCount": 0
     },
     {
+      "id": "031322e07548d7e8aa3e9a3461dfe22aabd34ce0",
+      "title": "Adaptive Multi-Primitive Splatting for 3D Scene Reconstruction",
+      "externalIds": {
+        "ArXiv": "2612.40857",
+        "CorpusId": 298620245
+      },
+      "publicationDate": "2026-12-24",
+      "citationCount": 0
+    },
+    {
       "id": "0376776299019daccbc091896e5997f908d73998",
       "title": "UVFaceFusion: Fast Multi-view Topologically Consistent Face Reconstruction in the Wild via UV-space Neural Fusion",
       "externalIds": {
@@ -316,7 +326,7 @@
         "CorpusId": 281393957
       },
       "publicationDate": "2025-09-18",
-      "citationCount": 2
+      "citationCount": 3
     },
     {
       "id": "0779e185d2b59942305a4d37f72edaa00d6e2cde",
@@ -726,7 +736,7 @@
         "CorpusId": 270440501
       },
       "publicationDate": "2024-06-13",
-      "citationCount": 25
+      "citationCount": 26
     },
     {
       "id": "186c2b2386799fa599e2d77bc6945f7da66e5fab",
@@ -875,7 +885,7 @@
         "CorpusId": 287074045
       },
       "publicationDate": "2026-04-02",
-      "citationCount": 1
+      "citationCount": 2
     },
     {
       "id": "1e8403af2e1e7a8f803d8df9e8daac584f99c2a0",
@@ -2273,7 +2283,7 @@
         "CorpusId": 290212848
       },
       "publicationDate": "2026-07-15",
-      "citationCount": 0
+      "citationCount": 1
     },
     {
       "id": "55bd2aae818996443d388eb46e45db9710d8b3da",
@@ -2621,6 +2631,17 @@
       },
       "publicationDate": "2023-10-26",
       "citationCount": 3
+    },
+    {
+      "id": "660434650d8f2b3503bb24764a94d801f713ae05",
+      "title": "WorldZero: Mastering Camera Control from Its Own Dreams",
+      "externalIds": {
+        "ArXiv": "2612.31390",
+        "DOI": "10.48550/arxiv.2612.31390",
+        "CorpusId": 298386942
+      },
+      "publicationDate": "2026-12-18",
+      "citationCount": 0
     },
     {
       "id": "66dcc6ec983fe0447b440c44a3f631bea418ba3d",
@@ -3129,6 +3150,16 @@
         "CorpusId": 297714259
       },
       "publicationDate": "2026-12-15",
+      "citationCount": 0
+    },
+    {
+      "id": "77453ea870997024da7435db127d508c12b27aae",
+      "title": "On-Demand Feed-Forward 4D Gaussian Splatting",
+      "externalIds": {
+        "ArXiv": "2612.32778",
+        "CorpusId": 298385854
+      },
+      "publicationDate": "2026-12-20",
       "citationCount": 0
     },
     {
@@ -3677,7 +3708,7 @@
         "CorpusId": 290788668
       },
       "publicationDate": "2026-07-30",
-      "citationCount": 2
+      "citationCount": 3
     },
     {
       "id": "8941e477b2f39eb92712f04400412da60d349ec1",
@@ -4033,7 +4064,7 @@
         "CorpusId": 287472529
       },
       "publicationDate": "2026-04-14",
-      "citationCount": 7
+      "citationCount": 8
     },
     {
       "id": "953376636504b88239d881704a567552fed466f4",
@@ -4501,6 +4532,17 @@
         "CorpusId": 296004196
       },
       "publicationDate": "2026-11-18",
+      "citationCount": 0
+    },
+    {
+      "id": "a54f08a03b02d28b5b8ad5d69dcce1e2c7726439",
+      "title": "Caladan: Multimodal 3D World Generation",
+      "externalIds": {
+        "ArXiv": "2612.32502",
+        "DOI": "10.48550/arxiv.2612.32502",
+        "CorpusId": 298387094
+      },
+      "publicationDate": "2026-12-19",
       "citationCount": 0
     },
     {
@@ -5555,7 +5597,7 @@
         "CorpusId": 263131552
       },
       "publicationDate": "2023-09-28",
-      "citationCount": 96
+      "citationCount": 97
     },
     {
       "id": "cc6c64b4fec00e5371b38d7c4dfa10a1b23c76fe",
@@ -5750,6 +5792,16 @@
       },
       "publicationDate": "2023-10-18",
       "citationCount": 12
+    },
+    {
+      "id": "d20ee732f2273daac6393605a24973f6dcef8604",
+      "title": "PixRenderer: VAE-Free Streaming Generative Reference Rendering",
+      "externalIds": {
+        "ArXiv": "2612.41443",
+        "CorpusId": 298617313
+      },
+      "publicationDate": "2026-12-24",
+      "citationCount": 0
     },
     {
       "id": "d26652a5781f78c210d04f8e3d9038f3fcf28fa3",
@@ -6529,6 +6581,17 @@
       "citationCount": 0
     },
     {
+      "id": "eb0b839b9296d194b472d0df81a64f2ebf96ee12",
+      "title": "NeuRender: Photorealistic Generative Rendering from Engine Signals",
+      "externalIds": {
+        "ArXiv": "2612.31579",
+        "DOI": "10.48550/arxiv.2612.31579",
+        "CorpusId": 298386409
+      },
+      "publicationDate": "2026-12-18",
+      "citationCount": 0
+    },
+    {
       "id": "eb2cbd12f749f14716296f7f415e921562c9079b",
       "title": "LRM: Large Reconstruction Model for Single Image to 3D",
       "externalIds": {
@@ -6560,7 +6623,7 @@
         "CorpusId": 281496574
       },
       "publicationDate": "2025-09-23",
-      "citationCount": 9
+      "citationCount": 10
     },
     {
       "id": "ec97a7f4a0e1378341ec9f4f95905f81af67e671",
@@ -7698,6 +7761,10 @@
     {
       "source": "030f0ee82f4b713cb941497f50e9e6760c581f50",
       "target": "611e2100a3f8ed02b2583d4e53fd27a12d223b4c"
+    },
+    {
+      "source": "031322e07548d7e8aa3e9a3461dfe22aabd34ce0",
+      "target": "cc1a674bb164d09a060cf5b26fe518c02fae0ddc"
     },
     {
       "source": "03e1c3b5fdad9b21bbed3d13af7e8d6c73cbcfa6",
@@ -16576,6 +16643,10 @@
       "target": "f6942b91a072028b07981dc843c8ccda9e06a094"
     },
     {
+      "source": "77453ea870997024da7435db127d508c12b27aae",
+      "target": "eb6ca77d28285c95ac370052deda4a53f65e05e6"
+    },
+    {
       "source": "775f71214e71ea3a86a26b6e1b6e1c3190dbf470",
       "target": "e44a11954715bb36df0303e25783968e5f3bd610"
     },
@@ -20806,6 +20877,22 @@
     {
       "source": "a46fcfaec5197c9941c0e99805742fcd2407ef97",
       "target": "e44a11954715bb36df0303e25783968e5f3bd610"
+    },
+    {
+      "source": "a54f08a03b02d28b5b8ad5d69dcce1e2c7726439",
+      "target": "07271f1f0c239848db1ec58e708b7647753c05a2"
+    },
+    {
+      "source": "a54f08a03b02d28b5b8ad5d69dcce1e2c7726439",
+      "target": "1806ae222b5d5941eb621f8e366e2ebdbf96afa7"
+    },
+    {
+      "source": "a54f08a03b02d28b5b8ad5d69dcce1e2c7726439",
+      "target": "553fd3891aaa51991b277a175aeff3e363508aab"
+    },
+    {
+      "source": "a54f08a03b02d28b5b8ad5d69dcce1e2c7726439",
+      "target": "94cb7880f208d15b5c7daf82b8fa8425c2cfebe2"
     },
     {
       "source": "a55de8fa62869389ee3e84a10c4f9476d38d640b",
@@ -25632,6 +25719,10 @@
       "target": "fc011ed5ee986332523a62d2783adee1179dc1ed"
     },
     {
+      "source": "d20ee732f2273daac6393605a24973f6dcef8604",
+      "target": "8936adb389719e1f3f47766e918d0f4e4dc7a140"
+    },
+    {
       "source": "d26652a5781f78c210d04f8e3d9038f3fcf28fa3",
       "target": "2c70684973bc4d7b6f8404a647b8031c4d3c8383"
     },
@@ -27942,6 +28033,10 @@
     {
       "source": "ea39730491904a07a6aefb5695067078363999d4",
       "target": "fcd0de4066d93fa3822a14898008fa2dd99f7be6"
+    },
+    {
+      "source": "eb0b839b9296d194b472d0df81a64f2ebf96ee12",
+      "target": "1dabc19f769acb4c2aa2789539eac985563a0afd"
     },
     {
       "source": "eb2cbd12f749f14716296f7f415e921562c9079b",

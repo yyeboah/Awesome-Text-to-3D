@@ -1,12 +1,23 @@
 {
   "source": "Semantic Scholar Academic Graph API",
   "sourceUrl": "https://api.semanticscholar.org/api-docs/graphs",
-  "generatedAt": "2026-12-22T16:29:50.631Z",
+  "generatedAt": "2026-12-27T15:40:10.259Z",
   "definition": "Distinct resolved papers in this README whose Semantic Scholar reference lists include the target paper.",
-  "resolvedRows": 638,
-  "citationBackedRows": 643,
-  "distinctResolvedWorks": 632,
+  "resolvedRows": 644,
+  "citationBackedRows": 645,
+  "distinctResolvedWorks": 638,
   "entries": [
+    {
+      "title": "Adaptive Multi-Primitive Splatting for 3D Scene Reconstruction",
+      "section": "X-to-3D",
+      "identifier": "ARXIV:2612.40857",
+      "semanticScholarPaperId": "031322e07548d7e8aa3e9a3461dfe22aabd34ce0",
+      "semanticScholarTitle": "Adaptive Multi-Primitive Splatting for 3D Scene Reconstruction",
+      "publicationDate": "2026-12-24",
+      "internalCitationCount": 0,
+      "citedBy": [],
+      "citedByIds": []
+    },
     {
       "title": "Bridging Scene Generation and Reconstruction through Anchor-Guided Correspondences",
       "section": "X-to-3D",
@@ -1852,13 +1863,14 @@
       "semanticScholarPaperId": "eb6ca77d28285c95ac370052deda4a53f65e05e6",
       "semanticScholarTitle": "Lyra: Generative 3D Scene Reconstruction via Video Diffusion Model Self-Distillation",
       "publicationDate": "2025-09-23",
-      "internalCitationCount": 9,
+      "internalCitationCount": 10,
       "citedBy": [
         "Autoregressive View Model",
         "Code Plans, Diffusion Renders: Open-Ended Generative World Modeling",
         "Coloring Plato's Cave: Generative Single-View 3D Reconstruction from RGB and Two-Bounce LiDAR",
         "Lyra 2.0: Explorable Generative 3D Worlds",
         "Mono4D: Lifting Single-Image 3D Gaussian Reconstruction to Coherent 4D Scenes from Monocular Videos",
+        "On-Demand Feed-Forward 4D Gaussian Splatting",
         "ReconSplat: Generalizable 3D Scene Reconstruction Beyond Observed Views",
         "Spackle: Completing Large View Single Image NVS with Adaptive Gaussians",
         "World in World: Explore the World with World Models",
@@ -1867,6 +1879,7 @@
       "citedByIds": [
         "4378f319c75116868dc535a92462c3e0e9c79f89",
         "5b1e44472d359db3ee0ec9be2f4d6402fa474f39",
+        "77453ea870997024da7435db127d508c12b27aae",
         "94cb7880f208d15b5c7daf82b8fa8425c2cfebe2",
         "9b78b7446452c99915cd9a21650a2f8d04b50bcf",
         "c2768bb042df122cd018701315f28b3035100225",
@@ -3264,11 +3277,12 @@
       "semanticScholarPaperId": "1806ae222b5d5941eb621f8e366e2ebdbf96afa7",
       "semanticScholarTitle": "WonderWorld: Interactive 3D Scene Generation from a Single Image",
       "publicationDate": "2024-06-13",
-      "internalCitationCount": 25,
+      "internalCitationCount": 26,
       "citedBy": [
         "ABot-3DWorld 0: A Universal World Model to Explore Any 3D Space",
         "ArtiScene: Language-Driven Artistic 3D Scene Generation Through Image Intermediary",
         "Bolt3D: Generating 3D Scenes in Seconds",
+        "Caladan: Multimodal 3D World Generation",
         "Code Plans, Diffusion Renders: Open-Ended Generative World Modeling",
         "Coloring Plato's Cave: Generative Single-View 3D Reconstruction from RGB and Two-Bounce LiDAR",
         "Constructing a 3D Scene from a Single Image",
@@ -3310,6 +3324,7 @@
         "7fdb2462ccca8648b9d4d558e776c3aa8be32db9",
         "9b78b7446452c99915cd9a21650a2f8d04b50bcf",
         "9d4de53b20c0cccb1372f22a4c43c8cfd5da3e94",
+        "a54f08a03b02d28b5b8ad5d69dcce1e2c7726439",
         "b1c1ced6819be8cf2005fb38015184a3a3bbe542",
         "b2ad47b08e4cb35ea5c045101151035bd2a79ffc",
         "b41944dbf5833dd4e6db4aee05ab4fbd60398397",
@@ -6331,11 +6346,12 @@
       "semanticScholarPaperId": "cc1a674bb164d09a060cf5b26fe518c02fae0ddc",
       "semanticScholarTitle": "DreamGaussian: Generative Gaussian Splatting for Efficient 3D Content Creation",
       "publicationDate": "2023-09-28",
-      "internalCitationCount": 96,
+      "internalCitationCount": 97,
       "citedBy": [
         "3DTopia-XL: Scaling High-quality 3D Asset Generation via Primitive Diffusion",
         "A General Framework to Boost 3D GS Initialization for Text-to-3D Generation by Lexical Richness",
         "AGG: Amortized Generative 3D Gaussians for Single Image to 3D",
+        "Adaptive Multi-Primitive Splatting for 3D Scene Reconstruction",
         "Appearance-Preserving Refinement of Generated 3D Assets for Monochromatic Fabrication",
         "Bridging Geometry-Coherent Text-to-3D Generation with Multi-View Diffusion Priors and Gaussian Splatting",
         "BrightDreamer: Generic 3D Gaussian Generative Framework for Fast Text-to-3D Synthesis",
@@ -6434,6 +6450,7 @@
         "00587707f75d14eb634b36f32df2b1c65f3d7759",
         "007ff8016347c37b7f8388aa9f0045b584bcf72d",
         "029106878f77aa39bb1248ddc12dab6c4078c42a",
+        "031322e07548d7e8aa3e9a3461dfe22aabd34ce0",
         "03e2cfa44b64489fb98f09dfbd940043fbef90ad",
         "04d9cc34fdd128ae94819a5a0bcbc99cc16e1f38",
         "05782b157d5468c08de9dbde9635ee9902f40b60",
@@ -16270,14 +16287,16 @@
       "semanticScholarPaperId": "07271f1f0c239848db1ec58e708b7647753c05a2",
       "semanticScholarTitle": "SPATIALGEN: Layout-Guided 3D Indoor Scene Generation",
       "publicationDate": "2025-09-18",
-      "internalCitationCount": 2,
+      "internalCitationCount": 3,
       "citedBy": [
+        "Caladan: Multimodal 3D World Generation",
         "PanoWorld 2.0: Closing the Loop for Whole-House Reconstruction and Generation",
         "SpatialCrafter: Single Image World Modeling with Generative 3D Proxies"
       ],
       "citedByIds": [
         "118d45c80fff8d97bc41e685d22ccc47d9ac3b34",
-        "5f82990bfede910a100185f536605e912d0245c1"
+        "5f82990bfede910a100185f536605e912d0245c1",
+        "a54f08a03b02d28b5b8ad5d69dcce1e2c7726439"
       ]
     },
     {
@@ -17351,24 +17370,13 @@
       ]
     },
     {
-      "title": "NeuRender: Photorealistic Generative Rendering from Engine Signals",
+      "title": "PixRenderer: VAE-Free Streaming Generative Reference Rendering",
       "section": "Dynamic Content Generation",
-      "identifier": "ARXIV:2612.31579",
-      "semanticScholarPaperId": null,
-      "semanticScholarTitle": null,
-      "publicationDate": "2026-12-01",
-      "internalCitationCount": null,
-      "citedBy": [],
-      "citedByIds": []
-    },
-    {
-      "title": "On-Demand Feed-Forward 4D Gaussian Splatting",
-      "section": "Dynamic Content Generation",
-      "identifier": "ARXIV:2612.32778",
-      "semanticScholarPaperId": null,
-      "semanticScholarTitle": null,
-      "publicationDate": "2026-12-01",
-      "internalCitationCount": null,
+      "identifier": "ARXIV:2612.41443",
+      "semanticScholarPaperId": "d20ee732f2273daac6393605a24973f6dcef8604",
+      "semanticScholarTitle": "PixRenderer: VAE-Free Streaming Generative Reference Rendering",
+      "publicationDate": "2026-12-24",
+      "internalCitationCount": 0,
       "citedBy": [],
       "citedByIds": []
     },
@@ -17456,6 +17464,28 @@
       "semanticScholarPaperId": "dccc8cad710916322b5e8b3004fa581dc40e5254",
       "semanticScholarTitle": "GeoDYN: 4D Geometry-Grounded Video Diffusion for Dynamic View Synthesis",
       "publicationDate": "2026-12-02",
+      "internalCitationCount": 0,
+      "citedBy": [],
+      "citedByIds": []
+    },
+    {
+      "title": "NeuRender: Photorealistic Generative Rendering from Engine Signals",
+      "section": "Dynamic Content Generation",
+      "identifier": "ARXIV:2612.31579",
+      "semanticScholarPaperId": "eb0b839b9296d194b472d0df81a64f2ebf96ee12",
+      "semanticScholarTitle": "NeuRender: Photorealistic Generative Rendering from Engine Signals",
+      "publicationDate": "2026-12-18",
+      "internalCitationCount": 0,
+      "citedBy": [],
+      "citedByIds": []
+    },
+    {
+      "title": "On-Demand Feed-Forward 4D Gaussian Splatting",
+      "section": "Dynamic Content Generation",
+      "identifier": "ARXIV:2612.32778",
+      "semanticScholarPaperId": "77453ea870997024da7435db127d508c12b27aae",
+      "semanticScholarTitle": "On-Demand Feed-Forward 4D Gaussian Splatting",
+      "publicationDate": "2026-12-20",
       "internalCitationCount": 0,
       "citedBy": [],
       "citedByIds": []
@@ -17669,14 +17699,16 @@
       "semanticScholarPaperId": "8936adb389719e1f3f47766e918d0f4e4dc7a140",
       "semanticScholarTitle": "Video Models as Native 4D Renderers: World-Grounded Conditioning from Animated Mesh",
       "publicationDate": "2026-07-30",
-      "internalCitationCount": 2,
+      "internalCitationCount": 3,
       "citedBy": [
         "Code Plans, Diffusion Renders: Open-Ended Generative World Modeling",
+        "PixRenderer: VAE-Free Streaming Generative Reference Rendering",
         "PlayRender: Streaming Neural Rendering for Interactive Worlds"
       ],
       "citedByIds": [
         "4378f319c75116868dc535a92462c3e0e9c79f89",
-        "b7ac0dff74702a5e4614500d1fd9bdd480740fae"
+        "b7ac0dff74702a5e4614500d1fd9bdd480740fae",
+        "d20ee732f2273daac6393605a24973f6dcef8604"
       ]
     },
     {
@@ -17928,28 +17960,6 @@
       ]
     },
     {
-      "title": "Caladan: Multimodal 3D World Generation",
-      "section": "World Models",
-      "identifier": "ARXIV:2612.32502",
-      "semanticScholarPaperId": null,
-      "semanticScholarTitle": null,
-      "publicationDate": "2026-12-01",
-      "internalCitationCount": null,
-      "citedBy": [],
-      "citedByIds": []
-    },
-    {
-      "title": "WorldZero: Mastering Camera Control from Its Own Dreams",
-      "section": "World Models",
-      "identifier": "ARXIV:2612.31390",
-      "semanticScholarPaperId": null,
-      "semanticScholarTitle": null,
-      "publicationDate": "2026-12-01",
-      "internalCitationCount": null,
-      "citedBy": [],
-      "citedByIds": []
-    },
-    {
       "title": "MoWorld-1.5: A Reconstruction-Native World Model for Navigable 3D Worlds",
       "section": "World Models",
       "identifier": "ARXIV:2612.27264",
@@ -18000,6 +18010,28 @@
       "semanticScholarPaperId": "c4837273fd75f2e7008e5841e9e13548bc610199",
       "semanticScholarTitle": "UnboundRun: Real-Time Endless Parkour Worlds with 3D Visibility-Guided Memory",
       "publicationDate": "2026-12-02",
+      "internalCitationCount": 0,
+      "citedBy": [],
+      "citedByIds": []
+    },
+    {
+      "title": "Caladan: Multimodal 3D World Generation",
+      "section": "World Models",
+      "identifier": "ARXIV:2612.32502",
+      "semanticScholarPaperId": "a54f08a03b02d28b5b8ad5d69dcce1e2c7726439",
+      "semanticScholarTitle": "Caladan: Multimodal 3D World Generation",
+      "publicationDate": "2026-12-19",
+      "internalCitationCount": 0,
+      "citedBy": [],
+      "citedByIds": []
+    },
+    {
+      "title": "WorldZero: Mastering Camera Control from Its Own Dreams",
+      "section": "World Models",
+      "identifier": "ARXIV:2612.31390",
+      "semanticScholarPaperId": "660434650d8f2b3503bb24764a94d801f713ae05",
+      "semanticScholarTitle": "WorldZero: Mastering Camera Control from Its Own Dreams",
+      "publicationDate": "2026-12-18",
       "internalCitationCount": 0,
       "citedBy": [],
       "citedByIds": []
@@ -18245,9 +18277,13 @@
       "semanticScholarPaperId": "553fd3891aaa51991b277a175aeff3e363508aab",
       "semanticScholarTitle": "Instant NuRec: Feed-Forward 3D Gaussian Reconstruction for Driving Scene Simulation",
       "publicationDate": "2026-07-15",
-      "internalCitationCount": 0,
-      "citedBy": [],
-      "citedByIds": []
+      "internalCitationCount": 1,
+      "citedBy": [
+        "Caladan: Multimodal 3D World Generation"
+      ],
+      "citedByIds": [
+        "a54f08a03b02d28b5b8ad5d69dcce1e2c7726439"
+      ]
     },
     {
       "title": "WanToFight: Real-Time Generative Game Engine for Multi-Player Combat Interaction",
@@ -18428,9 +18464,10 @@
       "semanticScholarPaperId": "94cb7880f208d15b5c7daf82b8fa8425c2cfebe2",
       "semanticScholarTitle": "Lyra 2.0: Explorable Generative 3D Worlds",
       "publicationDate": "2026-04-14",
-      "internalCitationCount": 7,
+      "internalCitationCount": 8,
       "citedBy": [
         "Autoregressive View Model",
+        "Caladan: Multimodal 3D World Generation",
         "Code Plans, Diffusion Renders: Open-Ended Generative World Modeling",
         "MoWorld-1.5: A Reconstruction-Native World Model for Navigable 3D Worlds",
         "Ref-Renderer: Beyond Geometric Proxies for Appearance-Aware Video Worlds",
@@ -18444,6 +18481,7 @@
         "3acf83e38d7783ae90dd3e6c58661537e449ee99",
         "4378f319c75116868dc535a92462c3e0e9c79f89",
         "5b1e44472d359db3ee0ec9be2f4d6402fa474f39",
+        "a54f08a03b02d28b5b8ad5d69dcce1e2c7726439",
         "b2ad47b08e4cb35ea5c045101151035bd2a79ffc",
         "d63823f2afce025934011e59d7895863d2614aad"
       ]
@@ -18470,12 +18508,14 @@
       "semanticScholarPaperId": "1dabc19f769acb4c2aa2789539eac985563a0afd",
       "semanticScholarTitle": "Generative World Renderer",
       "publicationDate": "2026-04-02",
-      "internalCitationCount": 1,
+      "internalCitationCount": 2,
       "citedBy": [
+        "NeuRender: Photorealistic Generative Rendering from Engine Signals",
         "PlayRender: Streaming Neural Rendering for Interactive Worlds"
       ],
       "citedByIds": [
-        "b7ac0dff74702a5e4614500d1fd9bdd480740fae"
+        "b7ac0dff74702a5e4614500d1fd9bdd480740fae",
+        "eb0b839b9296d194b472d0df81a64f2ebf96ee12"
       ]
     },
     {
