@@ -1,6 +1,6 @@
 # Citation counts
 
-Generated 2026-12-22 from the Semantic Scholar reference graph. Counts include only distinct papers indexed in this repository.
+Generated 2026-12-27 from the Semantic Scholar reference graph. Counts include only distinct papers indexed in this repository.
 
 <a id="s2-4c94d04afa4309ec2f06bdd0fe3781f91461b362"></a>
 ## DreamFusion: Text-to-3D using 2D Diffusion
@@ -1925,11 +1925,12 @@ Generated 2026-12-22 from the Semantic Scholar reference graph. Counts include o
 <a id="s2-cc1a674bb164d09a060cf5b26fe518c02fae0ddc"></a>
 ## DreamGaussian: Generative Gaussian Splatting for Efficient 3D Content Creation
 
-**Citation count:** 96
+**Citation count:** 97
 
 - 3DTopia-XL: Scaling High-quality 3D Asset Generation via Primitive Diffusion
 - A General Framework to Boost 3D GS Initialization for Text-to-3D Generation by Lexical Richness
 - AGG: Amortized Generative 3D Gaussians for Single Image to 3D
+- Adaptive Multi-Primitive Splatting for 3D Scene Reconstruction
 - Appearance-Preserving Refinement of Generated 3D Assets for Monochromatic Fabrication
 - Bridging Geometry-Coherent Text-to-3D Generation with Multi-View Diffusion Priors and Gaussian Splatting
 - BrightDreamer: Generic 3D Gaussian Generative Framework for Fast Text-to-3D Synthesis
@@ -4538,6 +4539,38 @@ Generated 2026-12-22 from the Semantic Scholar reference graph. Counts include o
 - Topology-Aware Latent Diffusion for 3D Shape Generation
 - ZeroAvatar: Zero-shot 3D Avatar Generation from a Single Image
 
+<a id="s2-1806ae222b5d5941eb621f8e366e2ebdbf96afa7"></a>
+## WonderWorld: Interactive 3D Scene Generation from a Single Image
+
+**Citation count:** 26
+
+- ABot-3DWorld 0: A Universal World Model to Explore Any 3D Space
+- ArtiScene: Language-Driven Artistic 3D Scene Generation Through Image Intermediary
+- Bolt3D: Generating 3D Scenes in Seconds
+- Caladan: Multimodal 3D World Generation
+- Code Plans, Diffusion Renders: Open-Ended Generative World Modeling
+- Coloring Plato's Cave: Generative Single-View 3D Reconstruction from RGB and Two-Bounce LiDAR
+- Constructing a 3D Scene from a Single Image
+- FlashWorld: High-quality 3D Scene Generation within Seconds
+- GTA: Advancing Image-to-3D World Generation via Geometry Then Appearance Video Diffusion
+- Generating 360° Video is What You Need For a 3D Scene
+- I2V3D: Controllable Image-to-Video Generation with 3D Guidance
+- LivingWorld: Interactive 4D World Generation with Environmental Dynamics
+- MoWorld-1.5: A Reconstruction-Native World Model for Navigable 3D Worlds
+- NavCrafter: Exploring 3D Scenes from a Single Image
+- PixGR: Pixel-Space Generative Decoding for Fast Feed-Forward 3D Reconstruction
+- Ref-Renderer: Beyond Geometric Proxies for Appearance-Aware Video Worlds
+- RoamScene3D: Immersive Text-to-3D Scene Generation via Adaptive Object-aware Roaming
+- SimWorld Studio: Automatic Environment Generation with Evolving Coding Agent for Embodied Agent Learning
+- Spackle: Completing Large View Single Image NVS with Adaptive Gaussians
+- SpatialCrafter: Single Image World Modeling with Generative 3D Proxies
+- TesserAct: Learning 4D Embodied World Models
+- Wonderland: Navigating 3D Scenes From a Single Image
+- World in World: Explore the World with World Models
+- WorldClaw: Agentic 3D Open-World Generation at Scale
+- WorldGen: From Text to Traversable and Interactive 3D Worlds
+- WorldWithin: Native 3D Scene Generation in World Space with Video Diffusion Priors
+
 <a id="s2-ef19e75521087bda065b33ed78c3b358285ce18e"></a>
 ## SAM 3D: 3Dfy Anything in Images
 
@@ -4568,37 +4601,6 @@ Generated 2026-12-22 from the Semantic Scholar reference graph. Counts include o
 - WorldClaw: Agentic 3D Open-World Generation at Scale
 - WorldSculpt: Generating Compositional Worlds from Grounded Videos
 - \phi-RIE: From Photorealistic Reconstruction to Interactive Environments
-
-<a id="s2-1806ae222b5d5941eb621f8e366e2ebdbf96afa7"></a>
-## WonderWorld: Interactive 3D Scene Generation from a Single Image
-
-**Citation count:** 25
-
-- ABot-3DWorld 0: A Universal World Model to Explore Any 3D Space
-- ArtiScene: Language-Driven Artistic 3D Scene Generation Through Image Intermediary
-- Bolt3D: Generating 3D Scenes in Seconds
-- Code Plans, Diffusion Renders: Open-Ended Generative World Modeling
-- Coloring Plato's Cave: Generative Single-View 3D Reconstruction from RGB and Two-Bounce LiDAR
-- Constructing a 3D Scene from a Single Image
-- FlashWorld: High-quality 3D Scene Generation within Seconds
-- GTA: Advancing Image-to-3D World Generation via Geometry Then Appearance Video Diffusion
-- Generating 360° Video is What You Need For a 3D Scene
-- I2V3D: Controllable Image-to-Video Generation with 3D Guidance
-- LivingWorld: Interactive 4D World Generation with Environmental Dynamics
-- MoWorld-1.5: A Reconstruction-Native World Model for Navigable 3D Worlds
-- NavCrafter: Exploring 3D Scenes from a Single Image
-- PixGR: Pixel-Space Generative Decoding for Fast Feed-Forward 3D Reconstruction
-- Ref-Renderer: Beyond Geometric Proxies for Appearance-Aware Video Worlds
-- RoamScene3D: Immersive Text-to-3D Scene Generation via Adaptive Object-aware Roaming
-- SimWorld Studio: Automatic Environment Generation with Evolving Coding Agent for Embodied Agent Learning
-- Spackle: Completing Large View Single Image NVS with Adaptive Gaussians
-- SpatialCrafter: Single Image World Modeling with Generative 3D Proxies
-- TesserAct: Learning 4D Embodied World Models
-- Wonderland: Navigating 3D Scenes From a Single Image
-- World in World: Explore the World with World Models
-- WorldClaw: Agentic 3D Open-World Generation at Scale
-- WorldGen: From Text to Traversable and Interactive 3D Worlds
-- WorldWithin: Native 3D Scene Generation in World Space with Video Diffusion Priors
 
 <a id="s2-cf60a639add75cdea4273697269ee463024b7926"></a>
 ## RichDreamer: A Generalizable Normal-Depth Diffusion Model for Detail Richness in Text-to-3D
@@ -5655,6 +5657,22 @@ Generated 2026-12-22 from the Semantic Scholar reference graph. Counts include o
 - SPAR3D: Stable Point-Aware Reconstruction of 3D Objects from Single Images
 - Topology-Aware Latent Diffusion for 3D Shape Generation
 
+<a id="s2-eb6ca77d28285c95ac370052deda4a53f65e05e6"></a>
+## Lyra: Generative 3D Scene Reconstruction via Video Diffusion Model Self-Distillation
+
+**Citation count:** 10
+
+- Autoregressive View Model
+- Code Plans, Diffusion Renders: Open-Ended Generative World Modeling
+- Coloring Plato's Cave: Generative Single-View 3D Reconstruction from RGB and Two-Bounce LiDAR
+- Lyra 2.0: Explorable Generative 3D Worlds
+- Mono4D: Lifting Single-Image 3D Gaussian Reconstruction to Coherent 4D Scenes from Monocular Videos
+- On-Demand Feed-Forward 4D Gaussian Splatting
+- ReconSplat: Generalizable 3D Scene Reconstruction Beyond Observed Views
+- Spackle: Completing Large View Single Image NVS with Adaptive Gaussians
+- World in World: Explore the World with World Models
+- WorldGen: From Text to Traversable and Interactive 3D Worlds
+
 <a id="s2-02c762ee0da8295e1dcf856782d84ed24331e6e5"></a>
 ## TexVerse: A Universe of 3D Objects with High-Resolution Textures
 
@@ -5783,21 +5801,6 @@ Generated 2026-12-22 from the Semantic Scholar reference graph. Counts include o
 - TECA: Text-Guided Generation and Editing of Compositional 3D Avatars
 - Text-Guided 3D Face Synthesis - From Generation to Editing
 
-<a id="s2-eb6ca77d28285c95ac370052deda4a53f65e05e6"></a>
-## Lyra: Generative 3D Scene Reconstruction via Video Diffusion Model Self-Distillation
-
-**Citation count:** 9
-
-- Autoregressive View Model
-- Code Plans, Diffusion Renders: Open-Ended Generative World Modeling
-- Coloring Plato's Cave: Generative Single-View 3D Reconstruction from RGB and Two-Bounce LiDAR
-- Lyra 2.0: Explorable Generative 3D Worlds
-- Mono4D: Lifting Single-Image 3D Gaussian Reconstruction to Coherent 4D Scenes from Monocular Videos
-- ReconSplat: Generalizable 3D Scene Reconstruction Beyond Observed Views
-- Spackle: Completing Large View Single Image NVS with Adaptive Gaussians
-- World in World: Explore the World with World Models
-- WorldGen: From Text to Traversable and Interactive 3D Worlds
-
 <a id="s2-4f7af27daff614eb4e7c58461743f6405f7c265f"></a>
 ## Amodal3R: Amodal 3D Reconstruction from Occluded 2D Images
 
@@ -5903,6 +5906,20 @@ Generated 2026-12-22 from the Semantic Scholar reference graph. Counts include o
 - MatrixSplat: Matrix-Parallel and Feature-Scalable 3D Gaussian Splatting Rendering on GPUs
 - NeuMesh++: Toward Versatile and Efficient Volumetric Editing With Disentangled Neural Mesh-Based Implicit Field
 
+<a id="s2-94cb7880f208d15b5c7daf82b8fa8425c2cfebe2"></a>
+## Lyra 2.0: Explorable Generative 3D Worlds
+
+**Citation count:** 8
+
+- Autoregressive View Model
+- Caladan: Multimodal 3D World Generation
+- Code Plans, Diffusion Renders: Open-Ended Generative World Modeling
+- MoWorld-1.5: A Reconstruction-Native World Model for Navigable 3D Worlds
+- Ref-Renderer: Beyond Geometric Proxies for Appearance-Aware Video Worlds
+- Remember to be Curious: Episodic Context and Persistent Worlds for 3D Exploration
+- Spackle: Completing Large View Single Image NVS with Adaptive Gaussians
+- WorldCrafter: Consistent Video World Model with Implicit 3D-aware Memory
+
 <a id="s2-b83f69213504e1e56c4ddcd2c1393a1c168f26a7"></a>
 ## Vision-as-Inverse-Graphics Agent via Interleaved Multimodal Reasoning
 
@@ -5972,19 +5989,6 @@ Generated 2026-12-22 from the Semantic Scholar reference graph. Counts include o
 - Native3D: End-to-End 3D Scene Generation via Unified Mesh-Texture Modeling and Semantic Alignment
 - WonderWorld: Interactive 3D Scene Generation from a Single Image
 - WorldGen: From Text to Traversable and Interactive 3D Worlds
-
-<a id="s2-94cb7880f208d15b5c7daf82b8fa8425c2cfebe2"></a>
-## Lyra 2.0: Explorable Generative 3D Worlds
-
-**Citation count:** 7
-
-- Autoregressive View Model
-- Code Plans, Diffusion Renders: Open-Ended Generative World Modeling
-- MoWorld-1.5: A Reconstruction-Native World Model for Navigable 3D Worlds
-- Ref-Renderer: Beyond Geometric Proxies for Appearance-Aware Video Worlds
-- Remember to be Curious: Episodic Context and Persistent Worlds for 3D Exploration
-- Spackle: Completing Large View Single Image NVS with Adaptive Gaussians
-- WorldCrafter: Consistent Video World Model with Implicit 3D-aware Memory
 
 <a id="s2-17e2c6baf5194b554f3f124ba5be55447fe58194"></a>
 ## X-Part: high fidelity and structure coherent shape decomposition
@@ -6623,6 +6627,15 @@ Generated 2026-12-22 from the Semantic Scholar reference graph. Counts include o
 - SAMPart3D: Segment Any Part in 3D Objects
 - X-Part: high fidelity and structure coherent shape decomposition
 
+<a id="s2-8936adb389719e1f3f47766e918d0f4e4dc7a140"></a>
+## Video Models as Native 4D Renderers: World-Grounded Conditioning from Animated Mesh
+
+**Citation count:** 3
+
+- Code Plans, Diffusion Renders: Open-Ended Generative World Modeling
+- PixRenderer: VAE-Free Streaming Generative Reference Rendering
+- PlayRender: Streaming Neural Rendering for Interactive Worlds
+
 <a id="s2-e2507bac701d3bdfa4c9655b1d54f1d7f4b2b9e5"></a>
 ## VolFill: Single-View Amodal 3D Scene Reconstruction with Volumetric Flow Matching
 
@@ -6667,6 +6680,15 @@ Generated 2026-12-22 from the Semantic Scholar reference graph. Counts include o
 - FIRE3D: Feed-forward Interactive 3D Scene Reconstruction Within A Minute
 - REST3D: Reconstructing Physically Stable 3D Scenes from a Single Image
 - \phi-RIE: From Photorealistic Reconstruction to Interactive Environments
+
+<a id="s2-07271f1f0c239848db1ec58e708b7647753c05a2"></a>
+## SPATIALGEN: Layout-guided 3D Indoor Scene Generation
+
+**Citation count:** 3
+
+- Caladan: Multimodal 3D World Generation
+- PanoWorld 2.0: Closing the Loop for Whole-House Reconstruction and Generation
+- SpatialCrafter: Single Image World Modeling with Generative 3D Proxies
 
 <a id="s2-7285a63958bc8cdd4e7617f0b8b8838a01b6c8f6"></a>
 ## LangSplatV2: High-dimensional 3D Language Gaussian Splatting with 450+ FPS
@@ -6908,14 +6930,6 @@ Generated 2026-12-22 from the Semantic Scholar reference graph. Counts include o
 - GTA: Generative Tower of Agents for Scalable Holonic Scene Generation
 - Zing-1.0: A Playable World System Built on Controllable Rendering
 
-<a id="s2-8936adb389719e1f3f47766e918d0f4e4dc7a140"></a>
-## Video Models as Native 4D Renderers: World-Grounded Conditioning from Animated Mesh
-
-**Citation count:** 2
-
-- Code Plans, Diffusion Renders: Open-Ended Generative World Modeling
-- PlayRender: Streaming Neural Rendering for Interactive Worlds
-
 <a id="s2-a9a986382361845b0c753e4a3735592fe900ae6d"></a>
 ## Nexus: Native Mesh Generation with Diffusion
 
@@ -6972,6 +6986,14 @@ Generated 2026-12-22 from the Semantic Scholar reference graph. Counts include o
 - Hunyuan3D-Buffalo 1.0: A Unified Multimodal Model for Scalable 3D Generation, Understanding, and Editing
 - UniPhysGen: Unified Physical Grounding for Simulation-Ready 3D Assets
 
+<a id="s2-1dabc19f769acb4c2aa2789539eac985563a0afd"></a>
+## Generative World Renderer
+
+**Citation count:** 2
+
+- NeuRender: Photorealistic Generative Rendering from Engine Signals
+- PlayRender: Streaming Neural Rendering for Interactive Worlds
+
 <a id="s2-2f5e667e932dc5f2b1d2d11e364f80e131b834a8"></a>
 ## MonoArt: Progressive Structural Reasoning for Monocular Articulated 3D Reconstruction
 
@@ -7003,14 +7025,6 @@ Generated 2026-12-22 from the Semantic Scholar reference graph. Counts include o
 
 - Hunyuan3D-Buffalo 1.0: A Unified Multimodal Model for Scalable 3D Generation, Understanding, and Editing
 - MultiCube: Compositional 3D Generation With Part-Level Semantic and Spatial Control
-
-<a id="s2-07271f1f0c239848db1ec58e708b7647753c05a2"></a>
-## SPATIALGEN: Layout-guided 3D Indoor Scene Generation
-
-**Citation count:** 2
-
-- PanoWorld 2.0: Closing the Loop for Whole-House Reconstruction and Generation
-- SpatialCrafter: Single Image World Modeling with Generative 3D Proxies
 
 <a id="s2-f8bb83bc7c2aa11f6ac09cc6eaa7dac1a2df1110"></a>
 ## MeshCoder: LLM-Powered Structured Mesh Code Generation from Point Clouds
@@ -7295,6 +7309,13 @@ Generated 2026-12-22 from the Semantic Scholar reference graph. Counts include o
 
 - Hunyuan3D-Buffalo 1.0: A Unified Multimodal Model for Scalable 3D Generation, Understanding, and Editing
 
+<a id="s2-553fd3891aaa51991b277a175aeff3e363508aab"></a>
+## Instant NuRec: Feed-Forward 3D Gaussian Reconstruction for Driving Scene Simulation
+
+**Citation count:** 1
+
+- Caladan: Multimodal 3D World Generation
+
 <a id="s2-8b3bc8d318b5756873d929e92219cbf96d440a4d"></a>
 ## WanToFight: Real-Time Generative Game Engine for Multi-Player Combat Interaction
 
@@ -7343,13 +7364,6 @@ Generated 2026-12-22 from the Semantic Scholar reference graph. Counts include o
 **Citation count:** 1
 
 - Spackle: Completing Large View Single Image NVS with Adaptive Gaussians
-
-<a id="s2-1dabc19f769acb4c2aa2789539eac985563a0afd"></a>
-## Generative World Renderer
-
-**Citation count:** 1
-
-- PlayRender: Streaming Neural Rendering for Interactive Worlds
 
 <a id="s2-312925278eac957abec7dc8169e1bdf02249e202"></a>
 ## NavDreamer: Video Models as Zero-Shot 3D Navigators
@@ -7630,6 +7644,48 @@ Generated 2026-12-22 from the Semantic Scholar reference graph. Counts include o
 **Citation count:** 1
 
 - One-shot Implicit Animatable Avatars with Model-based Priors
+
+<a id="s2-031322e07548d7e8aa3e9a3461dfe22aabd34ce0"></a>
+## Adaptive Multi-Primitive Splatting for 3D Scene Reconstruction
+
+**Citation count:** 0
+
+No other indexed papers cite this paper.
+
+<a id="s2-d20ee732f2273daac6393605a24973f6dcef8604"></a>
+## PixRenderer: VAE-Free Streaming Generative Reference Rendering
+
+**Citation count:** 0
+
+No other indexed papers cite this paper.
+
+<a id="s2-77453ea870997024da7435db127d508c12b27aae"></a>
+## On-Demand Feed-Forward 4D Gaussian Splatting
+
+**Citation count:** 0
+
+No other indexed papers cite this paper.
+
+<a id="s2-a54f08a03b02d28b5b8ad5d69dcce1e2c7726439"></a>
+## Caladan: Multimodal 3D World Generation
+
+**Citation count:** 0
+
+No other indexed papers cite this paper.
+
+<a id="s2-eb0b839b9296d194b472d0df81a64f2ebf96ee12"></a>
+## NeuRender: Photorealistic Generative Rendering from Engine Signals
+
+**Citation count:** 0
+
+No other indexed papers cite this paper.
+
+<a id="s2-660434650d8f2b3503bb24764a94d801f713ae05"></a>
+## WorldZero: Mastering Camera Control from Its Own Dreams
+
+**Citation count:** 0
+
+No other indexed papers cite this paper.
 
 <a id="s2-6f42a660f2c36cc0a73ff8b2aaf929007235f9ba"></a>
 ## Bridging Scene Generation and Reconstruction through Anchor-Guided Correspondences
@@ -8893,13 +8949,6 @@ No other indexed papers cite this paper.
 
 <a id="s2-7db0102b2731f5b7257c35e1a2796f904d297bb0"></a>
 ## Human4K: A Large-Scale 4K Multi-View Mocap Dataset for Whole-Body 3D Human Reconstruction
-
-**Citation count:** 0
-
-No other indexed papers cite this paper.
-
-<a id="s2-553fd3891aaa51991b277a175aeff3e363508aab"></a>
-## Instant NuRec: Feed-Forward 3D Gaussian Reconstruction for Driving Scene Simulation
 
 **Citation count:** 0
 

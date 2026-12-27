@@ -606,10 +606,18 @@
     "id:ARXIV:2612.28724": "6f42a660f2c36cc0a73ff8b2aaf929007235f9ba",
     "id:ARXIV:2612.29386": "d0bb8229cd2183a9a9bce6edbc2e73517a4bffae",
     "id:d0bb8229cd2183a9a9bce6edbc2e73517a4bffae": "d0bb8229cd2183a9a9bce6edbc2e73517a4bffae",
-    "id:ARXIV:2612.31390": null,
-    "id:ARXIV:2612.31579": null,
-    "id:ARXIV:2612.32502": null,
-    "id:ARXIV:2612.32778": null,
+    "id:ARXIV:2612.31390": "660434650d8f2b3503bb24764a94d801f713ae05",
+    "id:660434650d8f2b3503bb24764a94d801f713ae05": "660434650d8f2b3503bb24764a94d801f713ae05",
+    "id:ARXIV:2612.31579": "eb0b839b9296d194b472d0df81a64f2ebf96ee12",
+    "id:eb0b839b9296d194b472d0df81a64f2ebf96ee12": "eb0b839b9296d194b472d0df81a64f2ebf96ee12",
+    "id:ARXIV:2612.32502": "a54f08a03b02d28b5b8ad5d69dcce1e2c7726439",
+    "id:a54f08a03b02d28b5b8ad5d69dcce1e2c7726439": "a54f08a03b02d28b5b8ad5d69dcce1e2c7726439",
+    "id:ARXIV:2612.32778": "77453ea870997024da7435db127d508c12b27aae",
+    "id:77453ea870997024da7435db127d508c12b27aae": "77453ea870997024da7435db127d508c12b27aae",
+    "id:ARXIV:2612.40857": "031322e07548d7e8aa3e9a3461dfe22aabd34ce0",
+    "id:031322e07548d7e8aa3e9a3461dfe22aabd34ce0": "031322e07548d7e8aa3e9a3461dfe22aabd34ce0",
+    "id:ARXIV:2612.41443": "d20ee732f2273daac6393605a24973f6dcef8604",
+    "id:d20ee732f2273daac6393605a24973f6dcef8604": "d20ee732f2273daac6393605a24973f6dcef8604",
     "id:b00da7bbf32490b6da94c4bfdf1724fb86dce0c4": "b00da7bbf32490b6da94c4bfdf1724fb86dce0c4",
     "id:b0109b3dc52ff158e25e3fb0718b13c4401354fd": "b0109b3dc52ff158e25e3fb0718b13c4401354fd",
     "id:b01e8f939c685dbf11cb38d3af7604ef1e77306f": "b01e8f939c685dbf11cb38d3af7604ef1e77306f",
@@ -778,6 +786,7 @@
     "incoming:00bc878df11dd5e29f424c70fb53fb1ad17c7ffb": "00bc878df11dd5e29f424c70fb53fb1ad17c7ffb",
     "incoming:00e60d5a0e0ac993662f3fe173792bd9fefb5f06": "00e60d5a0e0ac993662f3fe173792bd9fefb5f06",
     "incoming:0110fb0a8ddcbd35b6ac1ad00d9bb48afd559252": "0110fb0a8ddcbd35b6ac1ad00d9bb48afd559252",
+    "incoming:031322e07548d7e8aa3e9a3461dfe22aabd34ce0": "031322e07548d7e8aa3e9a3461dfe22aabd34ce0",
     "incoming:03768b4ea32a794385e6245a0c8c86f192005030": "03768b4ea32a794385e6245a0c8c86f192005030",
     "incoming:06075b84d230b4c7d54312abac2a3b87d329d9c7": "06075b84d230b4c7d54312abac2a3b87d329d9c7",
     "incoming:086eef13d7c5c7257bdd4583b0ef835d9aff291b": "086eef13d7c5c7257bdd4583b0ef835d9aff291b",
@@ -822,6 +831,7 @@
     "incoming:61db105a6c6b09e07b3a9ae001757c756d5d0ca7": "61db105a6c6b09e07b3a9ae001757c756d5d0ca7",
     "incoming:63866116b46e748a1252e6848f1e524335f6a90f": "63866116b46e748a1252e6848f1e524335f6a90f",
     "incoming:63958b8b74bb6e1cc40e07634a74c12011b32715": "63958b8b74bb6e1cc40e07634a74c12011b32715",
+    "incoming:660434650d8f2b3503bb24764a94d801f713ae05": "660434650d8f2b3503bb24764a94d801f713ae05",
     "incoming:67ba4e7c36e7a73e3d1d2348f59554f52da60061": "67ba4e7c36e7a73e3d1d2348f59554f52da60061",
     "incoming:6a91e4c0d0595690c693e4a09c390c5d978d7998": "6a91e4c0d0595690c693e4a09c390c5d978d7998",
     "incoming:6d953bb8c618fb2249cd7271f3c1372b67f5ecbc": "6d953bb8c618fb2249cd7271f3c1372b67f5ecbc",
@@ -832,6 +842,7 @@
     "incoming:7569bb6fc722694eeb267642eccc8ee4766f915d": "7569bb6fc722694eeb267642eccc8ee4766f915d",
     "incoming:76a0f6ac89fced18aefd62acf1790d93e2c61abb": "76a0f6ac89fced18aefd62acf1790d93e2c61abb",
     "incoming:76b3f46337a65f77feeebc2f9ac2a734c787eda7": "76b3f46337a65f77feeebc2f9ac2a734c787eda7",
+    "incoming:77453ea870997024da7435db127d508c12b27aae": "77453ea870997024da7435db127d508c12b27aae",
     "incoming:798d058dc271d01270ae71d3d4b018ecdfd5b1e6": "798d058dc271d01270ae71d3d4b018ecdfd5b1e6",
     "incoming:79e9d4da23aad9a158930c645f394757d048ecb6": "79e9d4da23aad9a158930c645f394757d048ecb6",
     "incoming:7ccdca1a589e50a982f8059d2fc716f94a407574": "7ccdca1a589e50a982f8059d2fc716f94a407574",
@@ -855,6 +866,7 @@
     "incoming:9fa0468874d6f5a09016576ccf66f3b61beb47ed": "9fa0468874d6f5a09016576ccf66f3b61beb47ed",
     "incoming:a217c520bf5efbc2c84c8ae69c08dbd5b13562bd": "a217c520bf5efbc2c84c8ae69c08dbd5b13562bd",
     "incoming:a4e3b22b50dd9ad00a6165649d293aa1d607be54": "a4e3b22b50dd9ad00a6165649d293aa1d607be54",
+    "incoming:a54f08a03b02d28b5b8ad5d69dcce1e2c7726439": "a54f08a03b02d28b5b8ad5d69dcce1e2c7726439",
     "incoming:a581fc404b0c0744bb5e4ee94b9ea22fdedc9df5": "a581fc404b0c0744bb5e4ee94b9ea22fdedc9df5",
     "incoming:a62306aea8df51a88e3f5cf702ddb5cd508dae27": "a62306aea8df51a88e3f5cf702ddb5cd508dae27",
     "incoming:a7a04ccb844c41ba23444743c2315aa8c0ce9de8": "a7a04ccb844c41ba23444743c2315aa8c0ce9de8",
@@ -878,6 +890,7 @@
     "incoming:cb86f1caee818d520aa59166834e23148df323f0": "cb86f1caee818d520aa59166834e23148df323f0",
     "incoming:cf872d0eb81dba74e6d2cb6a5428bbc779d2038f": "cf872d0eb81dba74e6d2cb6a5428bbc779d2038f",
     "incoming:d0bb8229cd2183a9a9bce6edbc2e73517a4bffae": "d0bb8229cd2183a9a9bce6edbc2e73517a4bffae",
+    "incoming:d20ee732f2273daac6393605a24973f6dcef8604": "d20ee732f2273daac6393605a24973f6dcef8604",
     "incoming:d63823f2afce025934011e59d7895863d2614aad": "d63823f2afce025934011e59d7895863d2614aad",
     "incoming:d73e863227f4abd70df9ff21c681ed7719e2b7df": "d73e863227f4abd70df9ff21c681ed7719e2b7df",
     "incoming:d7643b20b4889c3b7011f1c620fc3fad3e566fa6": "d7643b20b4889c3b7011f1c620fc3fad3e566fa6",
@@ -900,6 +913,7 @@
     "incoming:ea39730491904a07a6aefb5695067078363999d4": "ea39730491904a07a6aefb5695067078363999d4",
     "incoming:eab6543dfdb53a445341097dfbcf5a10ecc0215c": "eab6543dfdb53a445341097dfbcf5a10ecc0215c",
     "incoming:eabb0e3dea7c3e3309d0ce82125f0b2918436ee5": "eabb0e3dea7c3e3309d0ce82125f0b2918436ee5",
+    "incoming:eb0b839b9296d194b472d0df81a64f2ebf96ee12": "eb0b839b9296d194b472d0df81a64f2ebf96ee12",
     "incoming:f0f9e23bb1d7fa7454e84f6935ae1d650e079cb9": "f0f9e23bb1d7fa7454e84f6935ae1d650e079cb9",
     "incoming:f314062e98cc6a9988754d11d3fef20f53940106": "f314062e98cc6a9988754d11d3fef20f53940106",
     "incoming:f37d55191f8e2b60928fe8b05a6346d43bb924fd": "f37d55191f8e2b60928fe8b05a6346d43bb924fd",
@@ -964,7 +978,6 @@
     "title:brightdreamer generic 3d gaussian generative framework for fast text to 3d synthesis": "07872e982047f0f0aea7e7ae9e2deb5b248ac154",
     "title:bunraku turning a single illustration into an editable live2d character": "aaebb2f155e5bf233e1776d77f55399c610eeb26",
     "title:cad photorealistic 3d generation via adversarial distillation": "52ddf158cdb6b5d6c97357438926049c3db901f5",
-    "title:caladan multimodal 3d world generation": null,
     "title:cap3d scalable 3d captioning with pretrained models": "4279a38a098d1d359881b73c6a88a112fe93443a",
     "title:cast component aligned 3d scene reconstruction from an rgb image": "1f7b8b462af062f7f80cbcda4bb80e097e3f8e1f",
     "title:castex cascaded text to texture synthesis via explicit texture maps and physically based shading": "587b427e6e98513e33656bb91bbaa5e3b9e978f4",
@@ -1214,7 +1227,6 @@
     "title:nerfdiff single image view synthesis with nerf guided distillation from 3d aware diffusion": "a8efa7087fd6d84d5d84fd6c7c7cfb9d7ddb6dce",
     "title:neumesh towards versatile and efficient volumetric editing with disentangled neural mesh based implicit field": "53fb186998563080b1807684570d8368ef5bab49",
     "title:neurallift 360 lifting an in the wild 2d photo to a 3d object with 360 views": "e3a72cc5c29c9b245a0e589384a2adbcfa4a03c0",
-    "title:neurender photorealistic generative rendering from engine signals": null,
     "title:neuseditor from multi view images to text guided neural surface edits": "b62b63a87738f53020540639a5de164f47a84287",
     "title:nexus native mesh generation with diffusion": "a9a986382361845b0c753e4a3735592fe900ae6d",
     "title:noise free score distillation": "85a70c0a048cba4f53dcf332ee73f6032a2e53bc",
@@ -1224,7 +1236,6 @@
     "title:objaverse curated 3d object dataset with quality annotations": "bbf0c32daf7032726299156442b1782b7c1e5d18",
     "title:objaverse xl a universe of 10m 3d objects": "1b90e9e9734bed6b379ae87d688cb3b887baf597",
     "title:omnix any view and any time 4d reconstruction via feed forward trajectory fields": "fe43c79331a94295be4c71997d6537905d34d853",
-    "title:on demand feed forward 4d gaussian splatting": null,
     "title:one 2 3 45 any single image to 3d mesh in 45 seconds without per shape optimization": "c22ef963b2388cdbbfcc7a00b24f68710a7febd2",
     "title:one 2 3 45 fast single image to 3d objects with consistent multi view generation and 3d diffusion": "05782b157d5468c08de9dbde9635ee9902f40b60",
     "title:one shot implicit animatable avatars with model based priors": "67eb64096c4a0c3aca92f1a1229bdae06eaa73c4",
@@ -1404,7 +1415,6 @@
     "title:worldclaw agentic 3d open world generation at scale": "128d893ce9c71599742ceb950656cc232b1b928e",
     "title:worldgen from text to traversable and interactive 3d worlds": "c2768bb042df122cd018701315f28b3035100225",
     "title:worldsculpt generating compositional worlds from grounded videos": "961408fc53c3b1af2739e67f77256ecd2ae57b1b",
-    "title:worldzero mastering camera control from its own dreams": null,
     "title:x dreamer creating high quality 3d content by bridging the domain gap between text to 2d and text to 3d generation": "e5389acae799cc712366cd58214d8d932b731fb1",
     "title:x oscar a progressive framework for high quality text guided 3d animatable avatar generation": "f335ec0810bb6063fc8ff7b6046e68ebfa729075",
     "title:x part high fidelity and structure coherent shape decomposition": "17e2c6baf5194b554f3f124ba5be55447fe58194",
@@ -107625,6 +107635,1571 @@
       "fetchedAt": "2026-12-22T16:21:50.385Z",
       "citations": [],
       "citationsFetchedAt": "2026-12-22T16:29:50.589Z"
+    },
+    "660434650d8f2b3503bb24764a94d801f713ae05": {
+      "paperId": "660434650d8f2b3503bb24764a94d801f713ae05",
+      "externalIds": {
+        "ArXiv": "2612.31390",
+        "DOI": "10.48550/arxiv.2612.31390",
+        "CorpusId": 298386942
+      },
+      "title": "WorldZero: Mastering Camera Control from Its Own Dreams",
+      "openAccessPdf": {
+        "url": "https://arxiv.org/pdf/2612.31390",
+        "status": "GREEN",
+        "license": "CCBY",
+        "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2612.31390, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "publicationDate": "2026-12-18",
+      "authors": [
+        {
+          "authorId": "2353721798",
+          "name": "Pin-Ze Ren"
+        },
+        {
+          "authorId": "2505719838",
+          "name": "Ling-Hao Meng"
+        },
+        {
+          "authorId": "2285900645",
+          "name": "Jun-Yuan Mao"
+        },
+        {
+          "authorId": "2603274184",
+          "name": "Moayad Aloqaily"
+        },
+        {
+          "authorId": "2194471778",
+          "name": "Feng He"
+        },
+        {
+          "authorId": "2238072928",
+          "name": "Qian-Kun Li"
+        }
+      ],
+      "references": [
+        {
+          "paperId": "adbec6133099ca2f0173fbda85648922f1de60d0"
+        },
+        {
+          "paperId": "2698c1c2e31b994ce38c3f936c163ef9bb0d632c"
+        },
+        {
+          "paperId": "8f4728095ea1f12a33e112a3616ece02cef1130c"
+        },
+        {
+          "paperId": "a41bee585c82d7487f6cab23468da050002928d5"
+        },
+        {
+          "paperId": "23202659638fa4c6809e3251f7bfd520630d008b"
+        },
+        {
+          "paperId": "235b9fcd9aa62fe2bd63e5642a5aa8219db8e242"
+        },
+        {
+          "paperId": "b3dd7ab257e7d218b79ab96e1a755b84225a29c3"
+        },
+        {
+          "paperId": "95de2b28e5c977c407856bb9f75c6469275a49d5"
+        },
+        {
+          "paperId": "e2ac67ae01d196d33fc35707f280c821b59e48fa"
+        },
+        {
+          "paperId": "03a879ed2d831d605d7297fca9e5c085bfb9808b"
+        },
+        {
+          "paperId": "23fb9d2e4b2f31f293cd49fd0c3b9c487219b127"
+        },
+        {
+          "paperId": "bdc42352b968f52386fb09d1b43db9d8816fe083"
+        },
+        {
+          "paperId": "170a232300d7af70fe361e16c542b37bb56366c2"
+        },
+        {
+          "paperId": "15ccf77ecd201c5ef5bc8761b42cd3329d37c84c"
+        },
+        {
+          "paperId": "96b7b18af643fffceeac93b739d3418bd3e42645"
+        },
+        {
+          "paperId": "4f87f0845675d97d27594294e120d30d9005334f"
+        },
+        {
+          "paperId": "32015b0f0fc091207b04b11f8b96ea8f487a3d30"
+        },
+        {
+          "paperId": "82f14745d83ac621541b044f4c2965144fcb954f"
+        },
+        {
+          "paperId": "60b5fa0b0713ac46251a7781de6764d086dc0eba"
+        },
+        {
+          "paperId": "d66636f51969c47eee78ad3f3866ce07391b8e7e"
+        },
+        {
+          "paperId": "a8e2e3ff1770fd83228659e9e4d16114ddb9404b"
+        },
+        {
+          "paperId": "75738fa03e6e1225000065ac9edc3a943c1c5070"
+        },
+        {
+          "paperId": "c53fc2296f42ed59ae479148e445563aee40a088"
+        },
+        {
+          "paperId": "8877e9a5bf473404c35b758faa76905c202f0f36"
+        },
+        {
+          "paperId": "2bb2f4e3a55c19c66875ea0a84d409b6a2e16fce"
+        },
+        {
+          "paperId": "047f0dcc0c73edc222be828136e50c335137545f"
+        },
+        {
+          "paperId": "8770bc87d1d4228b567d2984d604ad6506719585"
+        },
+        {
+          "paperId": "69d4cffa5dd58677524766586bb9705a4d490056"
+        },
+        {
+          "paperId": "75d7591078a74aa6bfcdaf5bde7dbe5146a45ecd"
+        },
+        {
+          "paperId": "44f6823dbe91be099d369de43187539aca1a25a8"
+        },
+        {
+          "paperId": "603d3f90fc40f79ff51258f0295de3ec5107f73e"
+        },
+        {
+          "paperId": "40d63dc2b465c9081e4efc5a19514da151e97fe7"
+        },
+        {
+          "paperId": "02f4516502bc0d05fb8971687f37c5f319ca2704"
+        },
+        {
+          "paperId": "c064de2c71ebc5cf05493f49dc312b033c36b3b9"
+        },
+        {
+          "paperId": "ac980fe6382a89d50ebf395f626b8677541a2547"
+        },
+        {
+          "paperId": "44999d9bae3976d38e91b742c4541a21c7000260"
+        },
+        {
+          "paperId": "516a4c05883d4dc130bb7a638ad8e427b6756aac"
+        },
+        {
+          "paperId": "4e9a8141da2a8c603722b07d096109207f8e0b66"
+        },
+        {
+          "paperId": "182c7b40ff7560a5545764814338f55a2098e441"
+        },
+        {
+          "paperId": "2cc1d857e86d5152ba7fe6a8355c2a0150cc280a"
+        },
+        {
+          "paperId": "ad022cd5da75637ac3e0a8f8cc4f0d394ba5ff7a"
+        },
+        {
+          "paperId": "0d1c76d45afa012ded7ab741194baf142117c495"
+        },
+        {
+          "paperId": "e3d06054af531ee2f42270d43100b309c28546ef"
+        },
+        {
+          "paperId": "05afe403fd398f774aed4e9872a0eca1dfa21d36"
+        },
+        {
+          "paperId": "4de98c68c2d6a9f2d9ee2af1ed18e54e0435f952"
+        },
+        {
+          "paperId": "20ba55ee3229db5cb190a00e788c59f08d2a767d"
+        },
+        {
+          "paperId": "ad14227e4f51276892ffc37aa43fd8750bb5eba8"
+        },
+        {
+          "paperId": "41cca0b0a27ba363ca56e7033569aeb1922b0ac9"
+        },
+        {
+          "paperId": "d07284a6811f1b2745d91bdb06b040b57f226882"
+        },
+        {
+          "paperId": "c27db32efa8137cbf654902f8f728f338e55cd1c"
+        },
+        {
+          "paperId": "fb9b0a6e88ca6e3cef9fc6ba060b27c5303da258"
+        },
+        {
+          "paperId": "2fe874a1c85ecc9e848bf9defd76535e19d51f39"
+        },
+        {
+          "paperId": "17fa1c2a24ba8f731c8b21f1244463bc4b465681"
+        },
+        {
+          "paperId": "df137487e20ba7c6e1e2b9a1e749f2a578b5ad99"
+        },
+        {
+          "paperId": "79ab3c49903ec8cb339437ccf5cf998607fc313e"
+        },
+        {
+          "paperId": "8de174ab5419b9d3127695405efd079808e956e8"
+        },
+        {
+          "paperId": "1f869232f148ec52066fab06a49855937f84098b"
+        },
+        {
+          "paperId": "6e67e8c1f3381822725576f271a9deb21d05c0d3"
+        },
+        {
+          "paperId": "f4f924aa7c29557953990da770db466722a109b7"
+        },
+        {
+          "paperId": "9aec97a1576d6f0f4f1907ad9e9983e7b86ce986"
+        },
+        {
+          "paperId": "8ba7d6525f7f759d439e1b066789215201b010f0"
+        },
+        {
+          "paperId": "ea825c57ffebc7065f5279165e6fc261ac317691"
+        },
+        {
+          "paperId": "62d69dda7198a3836bd5e80ee21814272dbde8d5"
+        },
+        {
+          "paperId": null
+        },
+        {
+          "paperId": null
+        }
+      ],
+      "fetchedAt": "2026-12-27T15:35:53.264Z",
+      "citations": [],
+      "citationsFetchedAt": "2026-12-27T15:40:10.215Z"
+    },
+    "eb0b839b9296d194b472d0df81a64f2ebf96ee12": {
+      "paperId": "eb0b839b9296d194b472d0df81a64f2ebf96ee12",
+      "externalIds": {
+        "ArXiv": "2612.31579",
+        "DOI": "10.48550/arxiv.2612.31579",
+        "CorpusId": 298386409
+      },
+      "title": "NeuRender: Photorealistic Generative Rendering from Engine Signals",
+      "openAccessPdf": {
+        "url": "https://arxiv.org/pdf/2612.31579",
+        "status": "GREEN",
+        "license": "CCBY",
+        "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2612.31579, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "publicationDate": "2026-12-18",
+      "authors": [
+        {
+          "authorId": "2279670319",
+          "name": "M. Reddy"
+        },
+        {
+          "authorId": "1415110049",
+          "name": "Puria Azadi Moghadam"
+        },
+        {
+          "authorId": "2561360822",
+          "name": "Ramin Nakhli"
+        },
+        {
+          "authorId": "2547009113",
+          "name": "Ruan Erasmus"
+        },
+        {
+          "authorId": "2279545385",
+          "name": "Antoine Mercier"
+        },
+        {
+          "authorId": "29905643",
+          "name": "F. Porikli"
+        },
+        {
+          "authorId": "40586522",
+          "name": "Guillaume Berger"
+        }
+      ],
+      "references": [
+        {
+          "paperId": "2632fabd1699166d99318152435bd195e188eb5b"
+        },
+        {
+          "paperId": "07052846ffad35045bb86b7ef06d997ac4055154"
+        },
+        {
+          "paperId": "0e57e1a27ab6202c6ab2043ff0d78f2707a504e1"
+        },
+        {
+          "paperId": "0ccd5c4f1e50808af695430434b8ad4b2124fb62"
+        },
+        {
+          "paperId": "1763d450179e82592df0017e828071c36557082f"
+        },
+        {
+          "paperId": "5b4bab50efdad3fcf6bacd26977f8450840e220c"
+        },
+        {
+          "paperId": "7e792fa0520d5b8223af168bbecbe7938fca2cf2"
+        },
+        {
+          "paperId": "1ee0fcad94933c699442e1acbac7ff9530ee2845"
+        },
+        {
+          "paperId": "b0b603a0d096d9a6778016ecebf0cbcad09f67a1"
+        },
+        {
+          "paperId": "c79f53f255715fa5f704889cf0f3fa2301e391f1"
+        },
+        {
+          "paperId": "b2d83b4e2bafd4a5a88cdd6919c2434884a057e7"
+        },
+        {
+          "paperId": "20c67f283d6fd2fd35f248efe7ea39bf8001119c"
+        },
+        {
+          "paperId": "1dabc19f769acb4c2aa2789539eac985563a0afd"
+        },
+        {
+          "paperId": "627d1cc0563697473983b7209b7a60378017110b"
+        },
+        {
+          "paperId": "85a064a344e21feb9f7cca34857ad5f4cd3fb1ae"
+        },
+        {
+          "paperId": "604bb58d0bd539fb31e4c41fb6ee7fda5f7302db"
+        },
+        {
+          "paperId": "87d5944a3dc07b6edc073e2d1df258167ea0ee6c"
+        },
+        {
+          "paperId": "44e491575936fb1209b04143ac60fd34f10d26a6"
+        },
+        {
+          "paperId": "c5d5ba513d3b42722553a71608b5ed477e95d5d9"
+        },
+        {
+          "paperId": "0036f58b202a5528ab96b983e96eae9ceadb5664"
+        },
+        {
+          "paperId": "da5403488ab5179f4c6346ed6b6c66a74f28ec7e"
+        },
+        {
+          "paperId": "fb13d39c9dcbf90020f08a774bbc52cbc299f8c4"
+        },
+        {
+          "paperId": "177cadbc69eb91cfd45c54e35ef1333cd956022d"
+        },
+        {
+          "paperId": "9f454ef0a27e0b973002c18a2dea3f5aa55ff982"
+        },
+        {
+          "paperId": "00e9371c1b9c5839a890da454a4b8a8fa35d4836"
+        },
+        {
+          "paperId": "fc38660f092caa15895c54bbce87e139478ff235"
+        },
+        {
+          "paperId": "f129551bfd614ba7c8c62dbabc0482cbe0b745f8"
+        },
+        {
+          "paperId": "1ab4c42dd90fac23e5968ef1ff464c615e407afe"
+        },
+        {
+          "paperId": "a8e2e3ff1770fd83228659e9e4d16114ddb9404b"
+        },
+        {
+          "paperId": "d2d84d56f730f81d276a02b48d5d44db5bde0b4a"
+        },
+        {
+          "paperId": "77bfbd9259af282c8b1c5e59ed363fd03958a5cd"
+        },
+        {
+          "paperId": "8877e9a5bf473404c35b758faa76905c202f0f36"
+        },
+        {
+          "paperId": "1b9a26359584fd2eacb618f971d8e1da75ebffa4"
+        },
+        {
+          "paperId": "81a3c48930c06d8cdb6edcdeea2144412af00912"
+        },
+        {
+          "paperId": "f61cc9b5583c6295d5cd756ec0f34e4c003aab29"
+        },
+        {
+          "paperId": "b6e69395c8372104cd17f957a4f8eff31ea2e1b9"
+        },
+        {
+          "paperId": "bdefc1dbd66ab496b3ea55a0907ce96471d36cc1"
+        },
+        {
+          "paperId": "047f0dcc0c73edc222be828136e50c335137545f"
+        },
+        {
+          "paperId": "830af4785ac62dbc4679ad98f09f4751a76992a6"
+        },
+        {
+          "paperId": "40d63dc2b465c9081e4efc5a19514da151e97fe7"
+        },
+        {
+          "paperId": "030f6d32d8ab518fa27d83a1544ab6a77ea0caae"
+        },
+        {
+          "paperId": "cc6fc3c546b354abf6a0aa3b553f28a6b812489f"
+        },
+        {
+          "paperId": "7d8efac3372be83b77ef1b3950e032965036159e"
+        },
+        {
+          "paperId": "dfed4d075baa110a4bec56d9b0e7252bc794a5e7"
+        },
+        {
+          "paperId": "1036f6dfe75af06fbcdb3447dbe9be8613bf857c"
+        },
+        {
+          "paperId": "c372f6901d6b7d39774b50cf291b35c55f5829d9"
+        },
+        {
+          "paperId": "e7e7975e4d3b7d94d4f411241ab53c5cda23b3e3"
+        },
+        {
+          "paperId": "516a4c05883d4dc130bb7a638ad8e427b6756aac"
+        },
+        {
+          "paperId": "1206b05eae5a06ba662ae79fb291b50e359c4f42"
+        },
+        {
+          "paperId": "a0a79dad89857a96f8f71b14238e5237cbfc4787"
+        },
+        {
+          "paperId": "efbe97d20c4ffe356e8826c01dc550bacc405add"
+        },
+        {
+          "paperId": "af68f10ab5078bfc519caae377c90ee6d9c504e9"
+        },
+        {
+          "paperId": "244054a4254a2147e43a3dad9c124b9b7eb4a04a"
+        },
+        {
+          "paperId": "3b2a675bb617ae1a920e8e29d535cdf27826e999"
+        },
+        {
+          "paperId": "0c66b951af3704962f68d3997119a82c5a3a1ddb"
+        },
+        {
+          "paperId": "ab5e65dd1094b5efe923935bd1ca2df3d81f24c8"
+        },
+        {
+          "paperId": "e3d5ee10d0489c768e943546038e3f53e7697349"
+        },
+        {
+          "paperId": "5d3e8d704ace4d8b1bd419ea6a436d989ce3c523"
+        },
+        {
+          "paperId": "a1a19aaddf57c0546357d890d9269092ba0afb26"
+        },
+        {
+          "paperId": "c5b55f410365bb889c25a9f0354f2b86ec61c4f0"
+        },
+        {
+          "paperId": "f0a0c0f0d6a7ff53abea40a8c0c678ed570bf851"
+        },
+        {
+          "paperId": "907a90967f68da4311802247408e0515e363f930"
+        },
+        {
+          "paperId": "8acbe90d5b852dadea7810345451a99608ee54c7"
+        },
+        {
+          "paperId": "4d9d25e67ebabbfc0acd63798f1a260cb2c8a9bd"
+        },
+        {
+          "paperId": "22fd3e47b4e24beea7924b46a8920db2bc2aa000"
+        },
+        {
+          "paperId": "9903e6c9c6462b91e37cc64ec161c88f20f2ba58"
+        },
+        {
+          "paperId": "037086be4285da1e0d1f53b5ed9328ee4024f322"
+        },
+        {
+          "paperId": "11652a246836e6eb3db2de9de6bfeeb9c8825dd5"
+        },
+        {
+          "paperId": "26b9f3ebbb4a9c725b9eeb4a851a66788bab75f0"
+        },
+        {
+          "paperId": null
+        },
+        {
+          "paperId": null
+        },
+        {
+          "paperId": "bd580fad7a14f93d6d59765a5fe91974e2653281"
+        },
+        {
+          "paperId": "f1bc67cebe54e38c05c105b52f1e9a93b5c2f444"
+        },
+        {
+          "paperId": null
+        },
+        {
+          "paperId": null
+        },
+        {
+          "paperId": null
+        },
+        {
+          "paperId": null
+        }
+      ],
+      "fetchedAt": "2026-12-27T15:35:53.264Z",
+      "citations": [],
+      "citationsFetchedAt": "2026-12-27T15:39:26.437Z"
+    },
+    "a54f08a03b02d28b5b8ad5d69dcce1e2c7726439": {
+      "paperId": "a54f08a03b02d28b5b8ad5d69dcce1e2c7726439",
+      "externalIds": {
+        "ArXiv": "2612.32502",
+        "DOI": "10.48550/arxiv.2612.32502",
+        "CorpusId": 298387094
+      },
+      "title": "Caladan: Multimodal 3D World Generation",
+      "openAccessPdf": {
+        "url": "https://arxiv.org/pdf/2612.32502",
+        "status": "GREEN",
+        "license": "CCBYSA",
+        "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2612.32502, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "publicationDate": "2026-12-19",
+      "authors": [
+        {
+          "authorId": "2323517574",
+          "name": "Amogh Joshi"
+        },
+        {
+          "authorId": "2027609967",
+          "name": "Julian Ost"
+        },
+        {
+          "authorId": "49857575",
+          "name": "Felix Heide"
+        }
+      ],
+      "references": [
+        {
+          "paperId": "5b933f2bd33a785adcb7b808a209b6bb338dba17"
+        },
+        {
+          "paperId": "553fd3891aaa51991b277a175aeff3e363508aab"
+        },
+        {
+          "paperId": "3e381da585aab631ec29e97d3f7a084281247df1"
+        },
+        {
+          "paperId": "27772ef2d84d1ee25ec2d80e114ee15bce5dc0b5"
+        },
+        {
+          "paperId": "6c05107871e8d8f94d7a68d224954d0ac7b7568f"
+        },
+        {
+          "paperId": "94cb7880f208d15b5c7daf82b8fa8425c2cfebe2"
+        },
+        {
+          "paperId": "56a42d0fef9cad7d7545c630430094e03e8dd2ba"
+        },
+        {
+          "paperId": "f8808d95a4d1cd50b1211cb60b0cdc50af5fccf4"
+        },
+        {
+          "paperId": "2435f79f27215eb15973465afe3b80922036d498"
+        },
+        {
+          "paperId": "500fd94183f025effa238ee94fd6d42f7f15103c"
+        },
+        {
+          "paperId": "ffac0049de3c8b549335de958063ad5a0883b13e"
+        },
+        {
+          "paperId": "d17194de1cb805ae0569f81a9e93824a2f0e461f"
+        },
+        {
+          "paperId": "bdc42352b968f52386fb09d1b43db9d8816fe083"
+        },
+        {
+          "paperId": "699bab1518b9c69f547a2eda97c1653fd4e34bb8"
+        },
+        {
+          "paperId": "bea09ffa7e3e709ad45cd14826a890fe0d74b544"
+        },
+        {
+          "paperId": "51c0701e2daf516475fa14e595b5be01226f22b3"
+        },
+        {
+          "paperId": "a1638be22ef51846fb539cfc6dcc16c1875711cb"
+        },
+        {
+          "paperId": "80eb7f5bdd1438133fcf8366280c4d2296b1aae9"
+        },
+        {
+          "paperId": "07271f1f0c239848db1ec58e708b7647753c05a2"
+        },
+        {
+          "paperId": "2a8e3e34e607bd5836ffca09a3c3c764691f9ca2"
+        },
+        {
+          "paperId": "970029c890a6be496a0e2145de456252bdf609bf"
+        },
+        {
+          "paperId": "5bcba424f2d550a8321fa50a43bebe8751e2d2a5"
+        },
+        {
+          "paperId": "ffdc713cf2cf78ebc8ed3ad44b7e35db9f86986d"
+        },
+        {
+          "paperId": "3d86d50688fe07e5e17e0039b4dfef8c37cf0f47"
+        },
+        {
+          "paperId": "8877e9a5bf473404c35b758faa76905c202f0f36"
+        },
+        {
+          "paperId": "249804a0941fc402d2bd130c02f094dddebead00"
+        },
+        {
+          "paperId": "2b155173e9d90541d152fb3941f446a54af9b447"
+        },
+        {
+          "paperId": "ad6bee646d4071dd8e38931c408ee0feb8c9f81f"
+        },
+        {
+          "paperId": "4356b46e5dd1a4ebd579b1cd6eb3eeedddd5a65c"
+        },
+        {
+          "paperId": "c52e8c5dfeb95ea51ac8fcf55c47921df8cde771"
+        },
+        {
+          "paperId": "65b9ba3805560fc5212c7a845a43e873bd7ad0c6"
+        },
+        {
+          "paperId": "20c3d4d73dcb1be6bbb0161cb6c312e85ef70b33"
+        },
+        {
+          "paperId": "f76ae83c992356e972665e1d35bc38b34eee7647"
+        },
+        {
+          "paperId": "a29658ff5bcfaff2da059b05fe37618b65bf677b"
+        },
+        {
+          "paperId": "561e70806fe8912571bde5a3b4f9633d7b84bd40"
+        },
+        {
+          "paperId": "5666d551bc9f86e2f379ede8b8ffddbe4d1d53a8"
+        },
+        {
+          "paperId": "03539ef1235de8f2e949d32e6f17cfa6e351ecac"
+        },
+        {
+          "paperId": "5a6e213db2f41d54cfcc145bf5c9a9d520045eda"
+        },
+        {
+          "paperId": "8f4fc7832844b6002c7919123234ad99e2154670"
+        },
+        {
+          "paperId": "3d99a13d1f4a396e7857140176818ce459336179"
+        },
+        {
+          "paperId": "b47c002429a8dd0558b27cb8c565992fbb8f8495"
+        },
+        {
+          "paperId": "725f65c3b6fbbbda939e5ee2e7a3286e724de51d"
+        },
+        {
+          "paperId": "267c4df49476c8932ea1f7e7d6c3c81997450b78"
+        },
+        {
+          "paperId": "49762b74fcc9228f2aee31eed566be8fbb377a97"
+        },
+        {
+          "paperId": "7b248d78573ccf0dca6aa2cec2743d3eccaa9d1a"
+        },
+        {
+          "paperId": "2abe2406539ca8b1f3e4e4f0fab2557dd15ce60f"
+        },
+        {
+          "paperId": "2afcaa7fa2d2b19b5287b4ee8ea2b4e34b1a936d"
+        },
+        {
+          "paperId": "ae8e6f7a4b3cafd3d81edd87d7fba5bce04825f7"
+        },
+        {
+          "paperId": "1806ae222b5d5941eb621f8e366e2ebdbf96afa7"
+        },
+        {
+          "paperId": "5ca30018217fc32e6259ddda974a494a3cf0b4a6"
+        },
+        {
+          "paperId": "27cb23285f436290d4813851af607f5214ffdbc7"
+        },
+        {
+          "paperId": "f733a8280d5da71f7046460e7e6b9eae863376ac"
+        },
+        {
+          "paperId": "ece57d6dcb7ee3e88d2ee94328badb5b41098744"
+        },
+        {
+          "paperId": "55e1183253dac3e51e14e0cbc661345724ebedf9"
+        },
+        {
+          "paperId": "c78be14aaf7e48d07c554f55cd69556812d16256"
+        },
+        {
+          "paperId": "dfd94ad367094fd464944aa497ae6727700723be"
+        },
+        {
+          "paperId": "826d6027d5c5ba212226970143635855f87e0f7a"
+        },
+        {
+          "paperId": "986ac066bbb83d25f183c323dd52f56f162a44da"
+        },
+        {
+          "paperId": "01d673130daabbaf16c8fb5931f60a0dd607efdf"
+        },
+        {
+          "paperId": "df1547089aa62190981514cf8f5bd421e32cc90f"
+        },
+        {
+          "paperId": "07ada06882f4b236c2e5366d8b2c709b499c632c"
+        },
+        {
+          "paperId": "1206b05eae5a06ba662ae79fb291b50e359c4f42"
+        },
+        {
+          "paperId": "c3d14e7a319ab764297a60112ce74af201762a73"
+        },
+        {
+          "paperId": "712ac6589e5eefe480e80f16050810a28a4e3f50"
+        },
+        {
+          "paperId": "0ef8bbccbfab7e6d9c8bd09bcadfe9c5bbbff512"
+        },
+        {
+          "paperId": "9349f8b5d76fbc30ba1589918452957d9da023b9"
+        },
+        {
+          "paperId": "ddc64a5ce980b7b97e9bcad122682f289ac854ae"
+        },
+        {
+          "paperId": "fc96c4a7d4708bfd6138bfd16482229975404499"
+        },
+        {
+          "paperId": "2cc1d857e86d5152ba7fe6a8355c2a0150cc280a"
+        },
+        {
+          "paperId": "d7890d1906d95c4ae4c430b350455156d6d8aed9"
+        },
+        {
+          "paperId": "caf6ca4ccfabf903003cdf927fb7e883342fdcad"
+        },
+        {
+          "paperId": "aeaf2efc6ea2765b6a85cf3f8baf750f79b97666"
+        },
+        {
+          "paperId": "f2939143624b7104afc3c754447028db077ea31d"
+        },
+        {
+          "paperId": "048056c0321876c0d582c3bf40b1883cda9260d5"
+        },
+        {
+          "paperId": "736973165f98105fec3729b7db414ae4d80fcbeb"
+        },
+        {
+          "paperId": "9793e6f3883e5ce5dbb92c0b940df06021ece1ae"
+        },
+        {
+          "paperId": "af68f10ab5078bfc519caae377c90ee6d9c504e9"
+        },
+        {
+          "paperId": "af9f365ed86614c800f082bd8eb14be76072ad16"
+        },
+        {
+          "paperId": "3b2a675bb617ae1a920e8e29d535cdf27826e999"
+        },
+        {
+          "paperId": "f58acfeb022ba15282ec5fc047c98010311fa9da"
+        },
+        {
+          "paperId": "7c0a7419114db2209c2f386bc1537e90417cf9d4"
+        },
+        {
+          "paperId": "f671a09e3e5922e6d38cb77dda8d76d5ceac2a27"
+        },
+        {
+          "paperId": "fb8a1dd5d3bc0395b8ceb7ee73475a10e39b52fe"
+        },
+        {
+          "paperId": "ffd87206430e4d7657a77d8eff484d335ac4056c"
+        },
+        {
+          "paperId": "5c126ae3421f05768d8edd97ecd44b1364e2c99a"
+        },
+        {
+          "paperId": "428b663772dba998f5dc6a24488fff1858a0899f"
+        },
+        {
+          "paperId": "8406903fd2f0eb25349bf071ccfaae3947e2a9cd"
+        },
+        {
+          "paperId": "9e475a514f54665478aac6038c262e5a6bac5e64"
+        },
+        {
+          "paperId": "b59233aab8364186603967bc12d88af48cc0992d"
+        },
+        {
+          "paperId": "c468bbde6a22d961829e1970e6ad5795e05418d1"
+        },
+        {
+          "paperId": "d07284a6811f1b2745d91bdb06b040b57f226882"
+        },
+        {
+          "paperId": "e52e37cd91366f07df1f98e88f87010f494dd16e"
+        },
+        {
+          "paperId": "d277218265a177a8f2cdce7f88b4152fc1eda66c"
+        },
+        {
+          "paperId": "e7d0c37f4f3589a3b787f39e8307704da5ed8d6c"
+        },
+        {
+          "paperId": "de5b0fd02ea4f4d67fe3ae0d74603b9822df4e42"
+        },
+        {
+          "paperId": "3f52d4dc8fee199473625e5c50fb10cf37e3bf6d"
+        },
+        {
+          "paperId": "7d810400fdcf97cedd24afef1018e18fc0b5562c"
+        },
+        {
+          "paperId": "fca783b3f5c8e68135c8b8bd0b63a5c6e4d628f6"
+        },
+        {
+          "paperId": "d274dfd00aaac4c4f50030c489c31ea1b6169376"
+        },
+        {
+          "paperId": null
+        },
+        {
+          "paperId": null
+        },
+        {
+          "paperId": null
+        },
+        {
+          "paperId": null
+        }
+      ],
+      "fetchedAt": "2026-12-27T15:35:53.264Z",
+      "citations": [],
+      "citationsFetchedAt": "2026-12-27T15:40:09.293Z"
+    },
+    "77453ea870997024da7435db127d508c12b27aae": {
+      "paperId": "77453ea870997024da7435db127d508c12b27aae",
+      "externalIds": {
+        "ArXiv": "2612.32778",
+        "CorpusId": 298385854
+      },
+      "title": "On-Demand Feed-Forward 4D Gaussian Splatting",
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2612.32778, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "publicationDate": "2026-12-20",
+      "authors": [
+        {
+          "authorId": "2268759754",
+          "name": "R. Duan"
+        },
+        {
+          "authorId": "2281966829",
+          "name": "Daniel A. Wang"
+        },
+        {
+          "authorId": "2327212915",
+          "name": "P. Rim"
+        },
+        {
+          "authorId": "2603363401",
+          "name": "Qian Zhang"
+        },
+        {
+          "authorId": "2344981593",
+          "name": "Zhen Shen"
+        },
+        {
+          "authorId": "2061819196",
+          "name": "E. Turner"
+        },
+        {
+          "authorId": "2275248895",
+          "name": "Federico Tombari"
+        },
+        {
+          "authorId": "2258532791",
+          "name": "Alex Wong"
+        },
+        {
+          "authorId": "2263819297",
+          "name": "Dong-Xu Zhao"
+        }
+      ],
+      "references": [
+        {
+          "paperId": "223bfa74e79d942a0c2800bb6d947d622252c3d7"
+        },
+        {
+          "paperId": "2e8351532fac7b888f9ec862b1984712d1c6b90f"
+        },
+        {
+          "paperId": "0c9dfc559979dd28c24cb993e96cc225f15dffd9"
+        },
+        {
+          "paperId": "069bec712ff5ce88144c04f208271aeac6fd8230"
+        },
+        {
+          "paperId": "758c8c197cb0635b7c26bb73eadeb039f567350c"
+        },
+        {
+          "paperId": "3553d48d2b91405fe8202dcbb991bef2d7340c22"
+        },
+        {
+          "paperId": "e2a4e8b07c0e96386ea92b35eaaaaecd4fb2ca23"
+        },
+        {
+          "paperId": "4dbe341d454ddfe0be712e712d36db2a378626d3"
+        },
+        {
+          "paperId": "8abe57ba268e4828263e45bce004910cfe741bb2"
+        },
+        {
+          "paperId": "23e46bc326214c4c1a2e77a3e43f74d06eef9628"
+        },
+        {
+          "paperId": "7d16979f5a62d258bb0157ac5e409c45632f4c5c"
+        },
+        {
+          "paperId": "0263e93876bec6ed6c5f6fbd718d7edf8b25157e"
+        },
+        {
+          "paperId": "c73724072620c7a0784c8824938e083ed5277f60"
+        },
+        {
+          "paperId": "079ab3f00312034ff472f572b504fea777f83941"
+        },
+        {
+          "paperId": "f746f33072ac0ca84471843f636afbe7f69b7c6c"
+        },
+        {
+          "paperId": "2672295415b052d074227fbac8878dddbd1562cc"
+        },
+        {
+          "paperId": "4adca1f3f987cf28428cf1dcf5423a900a1bd889"
+        },
+        {
+          "paperId": "1ee06c7616c1bdbd8097ec3c345f91e91a71115c"
+        },
+        {
+          "paperId": "742d02c649852feff4be849872182eb7ae6dbdc1"
+        },
+        {
+          "paperId": "8601aae0eaefba550c21be19862ba1381ffc12aa"
+        },
+        {
+          "paperId": "cdfc8b7ca3cdfe8fab34dce9b60d33433f557dfe"
+        },
+        {
+          "paperId": "2729fb4806efc7310961801e383f34c2bfc589f6"
+        },
+        {
+          "paperId": "9e341dd3dcf9ab98020625332700f84d56760c08"
+        },
+        {
+          "paperId": "bdc42352b968f52386fb09d1b43db9d8816fe083"
+        },
+        {
+          "paperId": "9ec519b7879c5d24a21d6336ea827d4472766be4"
+        },
+        {
+          "paperId": "eb6ca77d28285c95ac370052deda4a53f65e05e6"
+        },
+        {
+          "paperId": "5bcba424f2d550a8321fa50a43bebe8751e2d2a5"
+        },
+        {
+          "paperId": "04c6fb917cc79fbed7a0cc7c856520a513330923"
+        },
+        {
+          "paperId": "17a6ae729f10afa3b0e44a65fc1e51ec8dad9e6b"
+        },
+        {
+          "paperId": "cc02ef373232c6620a9babb16ac02ddd88dfb250"
+        },
+        {
+          "paperId": "0fcbfba846c6ae3216ec793fef12f75b25247da5"
+        },
+        {
+          "paperId": "86f46aea7d4e6e18147e4403c7a4ac333ece04c4"
+        },
+        {
+          "paperId": "c94a587fc97f80ca70ada2c2e1cb37b2ad0f4e3e"
+        },
+        {
+          "paperId": "4356b46e5dd1a4ebd579b1cd6eb3eeedddd5a65c"
+        },
+        {
+          "paperId": "41cfff98f3d89f454f2d4b2b0fbbd1997714b162"
+        },
+        {
+          "paperId": "2bd7364a87e65c980d2c04c433d2d460a9cf95f5"
+        },
+        {
+          "paperId": "82c78c1fa921ac40aed0f8944b4a8ccc065bbb98"
+        },
+        {
+          "paperId": "72ee22f4973522f70c46343a4e8b1cbcb346fa52"
+        },
+        {
+          "paperId": "92a09cdfc19f3f582d89c28c1b4f386299cc69e1"
+        },
+        {
+          "paperId": "b60cd86fef2ab6cfda33c9a5c7a7c75b7e8b035b"
+        },
+        {
+          "paperId": "c157e81cd9b3b99a2102fb429d7ba20280385bcc"
+        },
+        {
+          "paperId": "fa0c7c850b6298fa49518e42e9f9e492dd4c5541"
+        },
+        {
+          "paperId": "632a4956aebedd85f61445718ec5df9589bb5843"
+        },
+        {
+          "paperId": "716754c9f228a4f63d8e6edb81e200d6f4ea0c3a"
+        },
+        {
+          "paperId": "395bfdae59f1a5fde16213cade43d2587e4565df"
+        },
+        {
+          "paperId": "6ec855b6c80a258200e41b65f118c6116ab908a6"
+        },
+        {
+          "paperId": "1ce81d64eefe5915c6ef9719915efa5f4079a6c1"
+        },
+        {
+          "paperId": "2cc1d857e86d5152ba7fe6a8355c2a0150cc280a"
+        },
+        {
+          "paperId": "27942ff872056d886977e465df90d2bf93675cf4"
+        },
+        {
+          "paperId": "048056c0321876c0d582c3bf40b1883cda9260d5"
+        },
+        {
+          "paperId": "09179234dec5fc6dea4a8b02a9d98eef712d45e9"
+        },
+        {
+          "paperId": "0314cfdc5fac4f9a9b9195c73dea9e4a1203b471"
+        },
+        {
+          "paperId": "6b0a81d050e0bc0e49010c49f51ec3fcbaab6b28"
+        },
+        {
+          "paperId": "f0597d0543b0b315e9290ec49017424aeeb8d3e5"
+        },
+        {
+          "paperId": "b44657c2e33b043374be13ff065744fd201a9a02"
+        },
+        {
+          "paperId": "0f1af3f94f4699cd70a554f68f8f9e2c8e3d53dd"
+        },
+        {
+          "paperId": "13e6c21c5d9c156400869a84e12192eb452d7483"
+        },
+        {
+          "paperId": "785eb47a72b579d7da4a99414288349afc025116"
+        },
+        {
+          "paperId": "8406903fd2f0eb25349bf071ccfaae3947e2a9cd"
+        },
+        {
+          "paperId": "9e475a514f54665478aac6038c262e5a6bac5e64"
+        },
+        {
+          "paperId": "49e8fec24cce8b73706bc5fcd2c3f681addb9982"
+        },
+        {
+          "paperId": "736baa2d935ebffca0683bdc729dff36eba15d68"
+        },
+        {
+          "paperId": "79b949d9b35c3f51dd20fb5c746cc81fc87147eb"
+        },
+        {
+          "paperId": "5eb4c55740165defacf08329beaae5314d7fbfe6"
+        },
+        {
+          "paperId": null
+        },
+        {
+          "paperId": null
+        }
+      ],
+      "fetchedAt": "2026-12-27T15:35:53.264Z",
+      "citations": [
+        {
+          "paperId": "039bf541f42f0a75a7b5e7afeb60f2b002961cb3"
+        }
+      ],
+      "citationsFetchedAt": "2026-12-27T15:40:03.325Z"
+    },
+    "031322e07548d7e8aa3e9a3461dfe22aabd34ce0": {
+      "paperId": "031322e07548d7e8aa3e9a3461dfe22aabd34ce0",
+      "externalIds": {
+        "ArXiv": "2612.40857",
+        "CorpusId": 298620245
+      },
+      "title": "Adaptive Multi-Primitive Splatting for 3D Scene Reconstruction",
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2612.40857, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "publicationDate": "2026-12-24",
+      "authors": [
+        {
+          "authorId": "2604600405",
+          "name": "Stanley Edward"
+        },
+        {
+          "authorId": "2375076478",
+          "name": "Alejandro Amat"
+        },
+        {
+          "authorId": "1406171414",
+          "name": "Albert Mosella-Montoro"
+        },
+        {
+          "authorId": "2215270113",
+          "name": "F. Carrasco"
+        },
+        {
+          "authorId": "2486772257",
+          "name": "F. de la Torre"
+        }
+      ],
+      "references": [
+        {
+          "paperId": "b81d044843b46b63ef3f9b6f0547cb15e8602946"
+        },
+        {
+          "paperId": "880a08e44fa21e6b8061c165aad2fdfdeccd24e2"
+        },
+        {
+          "paperId": "b80f7767db800c6d0112b1b69511347849deb3c2"
+        },
+        {
+          "paperId": "bdc42352b968f52386fb09d1b43db9d8816fe083"
+        },
+        {
+          "paperId": "d8da198f0481b077bfa62367035a7bc2c4aa0637"
+        },
+        {
+          "paperId": "6a8436c0fd083fde595a250489a5de0930e0ef0d"
+        },
+        {
+          "paperId": "1d95f39b6d1eee134971f32265ac966edcac9b91"
+        },
+        {
+          "paperId": "eec620ccf45809910957c070c1a472bb79f35ba9"
+        },
+        {
+          "paperId": "bd31f5cf979a407c51cd1aa55fd64de2d4f440fb"
+        },
+        {
+          "paperId": "14342217eec37148cd9b2c9560a4461162c40d29"
+        },
+        {
+          "paperId": "8505897a43df9adb99a506e5868ae2ff4871063b"
+        },
+        {
+          "paperId": "1c0985f27952302c6f44ce4083afdfd19d00ee4d"
+        },
+        {
+          "paperId": "24210c06028703f0005897c36a7e2ea3cca065b4"
+        },
+        {
+          "paperId": "37447a06775da20ea00136f5cb3d18f828f4f0b6"
+        },
+        {
+          "paperId": "f3c39ed9ba33b939901cc0f508ac411e44e87603"
+        },
+        {
+          "paperId": "a311a6d01d3cb49fc82919f92e0e8f472096df15"
+        },
+        {
+          "paperId": "ce64f99336e1f1ad5fde292e254a7fda375d4777"
+        },
+        {
+          "paperId": "6a02fcd67cdf98cefe2de6573311ec9664e1b1cd"
+        },
+        {
+          "paperId": "941ada3e24e6f54bb49cfaeff998f4f5cbac5a38"
+        },
+        {
+          "paperId": "d1166b0fc9595eed0189a16f39403870c3639da7"
+        },
+        {
+          "paperId": "9a3f16b1698d6d065bb869529f7070aa215f53f9"
+        },
+        {
+          "paperId": "c270b3a98ce40a0eb09c50cde59c614e0acb4e21"
+        },
+        {
+          "paperId": "2afcaa7fa2d2b19b5287b4ee8ea2b4e34b1a936d"
+        },
+        {
+          "paperId": "794e97730ffca6e92905f647cd4738cb5f4295c5"
+        },
+        {
+          "paperId": "3046a843ca616b00c6c11f1fec3a1585ed8fd7c9"
+        },
+        {
+          "paperId": "25c62c388b23ef7a17ebba0a72f5520c935aba2c"
+        },
+        {
+          "paperId": "f3d699b92fdc48cb8097ae697510757cf95874b0"
+        },
+        {
+          "paperId": "9c0d40f01ced7d425cb6145e9f961c6e44a478a8"
+        },
+        {
+          "paperId": "42751309b000f38ab1553f13333fa99e121e9ded"
+        },
+        {
+          "paperId": "99897ff60e1ad33592a7fef331c2b637c5e4f0e1"
+        },
+        {
+          "paperId": "835ee411f890da46ad7a69f7156559cf5328bc6a"
+        },
+        {
+          "paperId": "426b661efa193dda68cb422411d3a3a463dd847d"
+        },
+        {
+          "paperId": "95d3b6d595e0510edb535a5071c48240d4bb950a"
+        },
+        {
+          "paperId": "ec7e33597160535af56f046b8d6914ff49c66e1a"
+        },
+        {
+          "paperId": "9420a5e441125271d837983e0532ad7c4f76efa6"
+        },
+        {
+          "paperId": "951facdc297370af63da7f6c36f6b2114dd6b01f"
+        },
+        {
+          "paperId": "7e305e37b49feb8899ae94f641c4f2d0d01ef054"
+        },
+        {
+          "paperId": "c22ff0374c8ecde50d5cb252bf06133fd435fda3"
+        },
+        {
+          "paperId": "395bfdae59f1a5fde16213cade43d2587e4565df"
+        },
+        {
+          "paperId": "cc1a674bb164d09a060cf5b26fe518c02fae0ddc"
+        },
+        {
+          "paperId": "2cc1d857e86d5152ba7fe6a8355c2a0150cc280a"
+        },
+        {
+          "paperId": "9eafa581e0268d471b9c61c87db79710dab9274e"
+        },
+        {
+          "paperId": "ec90ffa017a2cc6a51342509ce42b81b478aefb3"
+        },
+        {
+          "paperId": "30453b89e7d83f8142e5010a0998175bffc56025"
+        },
+        {
+          "paperId": null
+        },
+        {
+          "paperId": null
+        },
+        {
+          "paperId": null
+        }
+      ],
+      "fetchedAt": "2026-12-27T15:35:53.261Z",
+      "citations": [],
+      "citationsFetchedAt": "2026-12-27T15:36:11.274Z"
+    },
+    "d20ee732f2273daac6393605a24973f6dcef8604": {
+      "paperId": "d20ee732f2273daac6393605a24973f6dcef8604",
+      "externalIds": {
+        "ArXiv": "2612.41443",
+        "CorpusId": 298617313
+      },
+      "title": "PixRenderer: VAE-Free Streaming Generative Reference Rendering",
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2612.41443, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "publicationDate": "2026-12-24",
+      "authors": [
+        {
+          "authorId": "2218534972",
+          "name": "Guian Fang"
+        },
+        {
+          "authorId": "2334806165",
+          "name": "Dong-Yue Lu"
+        },
+        {
+          "authorId": "2297846131",
+          "name": "Sheng-Ju Qian"
+        },
+        {
+          "authorId": "2367687604",
+          "name": "Han-Lin Chen"
+        },
+        {
+          "authorId": "2604588423",
+          "name": "Di-Xuan Lin"
+        },
+        {
+          "authorId": "2366604309",
+          "name": "Jun-Chao Huang"
+        },
+        {
+          "authorId": "2373575157",
+          "name": "Lu-Tao Jiang"
+        },
+        {
+          "authorId": "2248678348",
+          "name": "Yu-Chao Gu"
+        },
+        {
+          "authorId": "2351904317",
+          "name": "Xin Wang"
+        },
+        {
+          "authorId": "2047358650",
+          "name": "M. Shou"
+        }
+      ],
+      "references": [
+        {
+          "paperId": "ba7baade2c7bfa2637723967550fc4c989df9bac"
+        },
+        {
+          "paperId": "56b72f1c0e8d0fc653e5b1621553b728259d3674"
+        },
+        {
+          "paperId": "c9072784a9c653c55403152b509074062a285c9a"
+        },
+        {
+          "paperId": "4d525cb1481b8670ef150dc13cfa199c222bc798"
+        },
+        {
+          "paperId": "b1ca611e9e4c59dd06fcab2e8faced82bea65d7b"
+        },
+        {
+          "paperId": "b5bff9c721caeb0923514e60c8cc63f111e8066a"
+        },
+        {
+          "paperId": "5780ba7ec6dc820c2de7c1084659ad36fdb222dd"
+        },
+        {
+          "paperId": "30ea8b3a6d4e482ec788b248997a48b6a14878bc"
+        },
+        {
+          "paperId": "56b098cb14514dfa7927b3e51bfbc8dbef927409"
+        },
+        {
+          "paperId": "746e977acd931efa1ffba86e57158baeaa2bf682"
+        },
+        {
+          "paperId": "3195f2dfb33a46182a85de6ea23f8f8289ea3188"
+        },
+        {
+          "paperId": "262333c32f271a43377f2f196e6f8a7169ff640a"
+        },
+        {
+          "paperId": "933be9dc2a9997e685e4d3004adc7d3f3147ee57"
+        },
+        {
+          "paperId": "b7f7800ec17113f49a58784e3eb1e65772aa7278"
+        },
+        {
+          "paperId": "0ccd5c4f1e50808af695430434b8ad4b2124fb62"
+        },
+        {
+          "paperId": "82dc56c2e8111f51824f5cc8c49cbd0cd91803d8"
+        },
+        {
+          "paperId": "392bae2a854641a29999f64643c27157e0020a4c"
+        },
+        {
+          "paperId": "0d16e8cdc314ceababe21be097c9ae67c5e10aae"
+        },
+        {
+          "paperId": "bdf2fa01d4be51a5373b33b31d57841197cc180f"
+        },
+        {
+          "paperId": "8653bcb46f2e78e9dd02db7ba057113639573857"
+        },
+        {
+          "paperId": "ab32e3259a87453e9bab6edad85d673a6701bc96"
+        },
+        {
+          "paperId": "7e792fa0520d5b8223af168bbecbe7938fca2cf2"
+        },
+        {
+          "paperId": "8936adb389719e1f3f47766e918d0f4e4dc7a140"
+        },
+        {
+          "paperId": "d97988fb633f270f8be59ca5a2ec21ba082af641"
+        },
+        {
+          "paperId": "3baf8f770995f8f68bf43a134eaf5545fc3c3358"
+        },
+        {
+          "paperId": "7198c1d5f78ff6df8e101fc4912ab72898ce9c79"
+        },
+        {
+          "paperId": "324ab0a73dd8b53d4edccbbb138ffb47edf1501e"
+        },
+        {
+          "paperId": "062ea1a5c7a2689ecafb873f831d0ac923eb1dd6"
+        },
+        {
+          "paperId": "399714e4f0b1884cdcb145470033843401a1f7b3"
+        },
+        {
+          "paperId": "604bb58d0bd539fb31e4c41fb6ee7fda5f7302db"
+        },
+        {
+          "paperId": "44e491575936fb1209b04143ac60fd34f10d26a6"
+        },
+        {
+          "paperId": "ca3b8d734f00235f8ef88b5b8236d3c93897c892"
+        },
+        {
+          "paperId": "d5dd06d1ac60a28fb190f1be7a3792ad8876ce58"
+        },
+        {
+          "paperId": "86d1ad8e20956ff0cd6ccb3bece4389816eabbca"
+        },
+        {
+          "paperId": "497364c94782d0ae890c15da372ef1ab5d5541fe"
+        },
+        {
+          "paperId": "a8e2e3ff1770fd83228659e9e4d16114ddb9404b"
+        },
+        {
+          "paperId": "19df654b0d0f634a451564346a09af8bd348dac0"
+        },
+        {
+          "paperId": "ed3ae99e77c7daa8a8ff0655ab61649a4aa8aa56"
+        },
+        {
+          "paperId": "81a3c48930c06d8cdb6edcdeea2144412af00912"
+        },
+        {
+          "paperId": "d9da88ef8bb058610e682a39a3e5903a2978cbd1"
+        },
+        {
+          "paperId": "047f0dcc0c73edc222be828136e50c335137545f"
+        },
+        {
+          "paperId": "8e725147a29daff91d8872a699986caa2ba516bb"
+        },
+        {
+          "paperId": "f5ac95fa58815a35622a60f42a5729f518e57cdf"
+        },
+        {
+          "paperId": "516a4c05883d4dc130bb7a638ad8e427b6756aac"
+        },
+        {
+          "paperId": "fdc53c2c10742464087c0525f77e32604827a21d"
+        },
+        {
+          "paperId": "efbe97d20c4ffe356e8826c01dc550bacc405add"
+        },
+        {
+          "paperId": "625d57bd52c60cd79aa4add6c4420dc2ad3b808a"
+        },
+        {
+          "paperId": "244054a4254a2147e43a3dad9c124b9b7eb4a04a"
+        },
+        {
+          "paperId": "0f183bcfe65781c06b1a48a6f56e0f3c63e8e4a4"
+        },
+        {
+          "paperId": "66c10bf1f11bc1b2d92204d8f8391d087f6de1c4"
+        },
+        {
+          "paperId": "c468bbde6a22d961829e1970e6ad5795e05418d1"
+        },
+        {
+          "paperId": "31b41e9216652fb7587738cb47a99c36b3596499"
+        },
+        {
+          "paperId": null
+        },
+        {
+          "paperId": null
+        },
+        {
+          "paperId": null
+        },
+        {
+          "paperId": null
+        },
+        {
+          "paperId": null
+        },
+        {
+          "paperId": null
+        },
+        {
+          "paperId": null
+        },
+        {
+          "paperId": null
+        },
+        {
+          "paperId": null
+        },
+        {
+          "paperId": null
+        },
+        {
+          "paperId": null
+        },
+        {
+          "paperId": null
+        }
+      ],
+      "fetchedAt": "2026-12-27T15:35:53.264Z",
+      "citations": [],
+      "citationsFetchedAt": "2026-12-27T15:36:12.799Z"
     },
     "b00da7bbf32490b6da94c4bfdf1724fb86dce0c4": {
       "paperId": "b00da7bbf32490b6da94c4bfdf1724fb86dce0c4",
