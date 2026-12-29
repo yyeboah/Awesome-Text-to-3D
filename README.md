@@ -1207,6 +1207,10 @@ This README is intended to work as a fast research index:
 <details close>
 <summary>World Models</summary>
 
+- [WorldGPT: Geometry-Grounded Video Synthesis with Revisit Consistency and Input Fidelity](https://arxiv.org/abs/2612.41293), Man Jiang et al., Arxiv 2026 | [citation](./references/citations.bib#L4538-L4543) | [site]() | [code]() | ▲ citation count: unavailable
+
+- [World2Code: Rethinking the Role of Video Diffusion in Code World Models](https://arxiv.org/abs/2612.41084), Xuechen Wang et al., Arxiv 2026 | [citation](./references/citations.bib#L4545-L4550) | [site](https://kevinwang363.github.io/World2Code/) | [code]() | ▲ citation count: unavailable
+
 - [Caladan: Multimodal 3D World Generation](https://arxiv.org/abs/2612.32502), Amogh Joshi et al., Arxiv 2026 | [citation](./references/citations.bib#L4517-L4522) | [site]() | [code]() | <a href="./references/internal-citations.md#s2-a54f08a03b02d28b5b8ad5d69dcce1e2c7726439" title="No indexed papers cite this paper yet.">▲</a> citation count: 0
 
 - [WorldZero: Mastering Camera Control from Its Own Dreams](https://arxiv.org/abs/2612.31390), Pinze Ren et al., Arxiv 2026 | [citation](./references/citations.bib#L4496-L4501) | [site]() | [code]() | <a href="./references/internal-citations.md#s2-660434650d8f2b3503bb24764a94d801f713ae05" title="No indexed papers cite this paper yet.">▲</a> citation count: 0
