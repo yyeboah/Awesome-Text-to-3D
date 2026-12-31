@@ -31,6 +31,8 @@ This README is intended to work as a fast research index:
 <details close>
 <summary>X-to-3D</summary>
 
+- [T3ssera: Generative Low-Poly Semantic Scene Reconstruction from Images](https://arxiv.org/abs/2612.45052), Atsuhiro Noguchi et al., Arxiv 2026 | [citation](./references/citations.bib#L4573-L4578) | [site](https://pfnet-research.github.io/t3ssera/) | [code]() | ▲ citation count: unavailable
+
 - [Adaptive Multi-Primitive Splatting for 3D Scene Reconstruction](https://arxiv.org/abs/2612.40857), Stanley Edward et al., 3DV 2027 | [citation](./references/citations.bib#L4531-L4536) | [site](https://humansensinglab.github.io/amps/) | [code]() (coming soon) | <a href="./references/internal-citations.md#s2-031322e07548d7e8aa3e9a3461dfe22aabd34ce0" title="No indexed papers cite this paper yet.">▲</a> citation count: 0
 
 - [Bridging Scene Generation and Reconstruction through Anchor-Guided Correspondences](https://arxiv.org/abs/2612.28724), Jinshen Zhang et al., Arxiv 2026 | [citation](./references/citations.bib#L4482-L4487) | [site]() | [code]() | <a href="./references/internal-citations.md#s2-6f42a660f2c36cc0a73ff8b2aaf929007235f9ba" title="No indexed papers cite this paper yet.">▲</a> citation count: 0
@@ -729,6 +731,8 @@ This README is intended to work as a fast research index:
 <details close>
 <summary>3D Editing, Decomposition & Stylization</summary>
 
+- [SemChartGS: Semantic Chart-Conditioned Reconstruction of Textured Mesh Assets from Gaussian Splatting](https://arxiv.org/abs/2612.44729), Junyi Zhang et al., AAAI 2027 | [citation](./references/citations.bib#L4566-L4571) | [site]() | [code]() | ▲ citation count: unavailable
+
 - [View-Consistent 3D Material Editing with Physically Based Inverse Rendering](https://arxiv.org/abs/2612.25265), Wen Cao et al., Arxiv 2026 | [citation](./references/citations.bib#L4454-L4459) | [site]() | [code]() | <a href="./references/internal-citations.md#s2-9fa0468874d6f5a09016576ccf66f3b61beb47ed" title="No indexed papers cite this paper yet.">▲</a> citation count: 0
 
 - [IntrinsicGrid: Fast Material-Aware 3D Intrinsic Decomposition and Editing on Sparse Voxel Grids](https://arxiv.org/abs/2612.10270), Zihang Zhang and Fumihiko Ino, NeurIPS 2026 | [citation](./references/citations.bib#L4281-L4286) | [site](https://www.zihangzh.com/igrid) | [code]() | <a href="./references/internal-citations.md#s2-f9cc8a91e03571c20d451e2e8da6127f87f8fda8" title="No indexed papers cite this paper yet.">▲</a> citation count: 0
@@ -962,6 +966,8 @@ This README is intended to work as a fast research index:
 <a id="avatar-generation-and-manupilation"></a>
 <details close>
 <summary>Avatar Generation and Manupilation</summary>
+
+- [RenderSync: Streaming FLAME-to-Gaussian Avatars with Renderer-Guided Audio-Driven Motion](https://arxiv.org/abs/2612.42936), Mu-Ruei Tseng et al., Arxiv 2026 | [citation](./references/citations.bib#L4559-L4564) | [site](https://morris88826.github.io/RenderSync/) | [code](https://github.com/Morris88826/RenderSync) | ▲ citation count: unavailable
 
 - [RASplat: Reliability-Aware Gaussian Splatting for Generalizable Human Novel View Synthesis](https://arxiv.org/abs/2612.26485), Tao Wang et al., AAAI 2027 | [citation](./references/citations.bib#L4440-L4445) | [site]() | [code](https://github.com/polarisgithu/rasplat) | <a href="./references/internal-citations.md#s2-e90fb7d33d39ebf47416a4583f2bc9bf2b2073f6" title="No indexed papers cite this paper yet.">▲</a> citation count: 0
 
@@ -1206,6 +1212,8 @@ This README is intended to work as a fast research index:
 <a id="world-models"></a>
 <details close>
 <summary>World Models</summary>
+
+- [TerraWeld: Persistent 3D Worlds from Imperfect Generated Views](https://arxiv.org/abs/2612.42213), Yuning Gong et al., Arxiv 2026 | [citation](./references/citations.bib#L4552-L4557) | [site](https://ealicesora.github.io/TerraWeld/) | [code]() | ▲ citation count: unavailable
 
 - [WorldGPT: Geometry-Grounded Video Synthesis with Revisit Consistency and Input Fidelity](https://arxiv.org/abs/2612.41293), Man Jiang et al., Arxiv 2026 | [citation](./references/citations.bib#L4538-L4543) | [site]() | [code]() | ▲ citation count: unavailable
 
