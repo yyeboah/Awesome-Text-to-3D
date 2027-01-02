@@ -31,6 +31,8 @@ This README is intended to work as a fast research index:
 <details close>
 <summary>X-to-3D</summary>
 
+- [RealArt: Bridging Generation and Reconstruction for Articulated 3D Objects](https://arxiv.org/abs/2612.34728), Yuxin Yao et al., Arxiv 2026 | [citation](./references/citations.bib#L4601-L4606) | [site]() | [code]() | ▲ citation count: unavailable
+
 - [T3ssera: Generative Low-Poly Semantic Scene Reconstruction from Images](https://arxiv.org/abs/2612.45052), Atsuhiro Noguchi et al., Arxiv 2026 | [citation](./references/citations.bib#L4573-L4578) | [site](https://pfnet-research.github.io/t3ssera/) | [code]() | ▲ citation count: unavailable
 
 - [Adaptive Multi-Primitive Splatting for 3D Scene Reconstruction](https://arxiv.org/abs/2612.40857), Stanley Edward et al., 3DV 2027 | [citation](./references/citations.bib#L4531-L4536) | [site](https://humansensinglab.github.io/amps/) | [code]() (coming soon) | <a href="./references/internal-citations.md#s2-031322e07548d7e8aa3e9a3461dfe22aabd34ce0" title="No indexed papers cite this paper yet.">▲</a> citation count: 0
@@ -967,6 +969,8 @@ This README is intended to work as a fast research index:
 <details close>
 <summary>Avatar Generation and Manupilation</summary>
 
+- [GRIT: Geometry-Regularized In-Context Transfer of Character and Camera Motion](https://arxiv.org/abs/2612.30594), Zeming Liu et al., Arxiv 2026 | [citation](./references/citations.bib#L4594-L4599) | [site](https://orange-3dv-team.github.io/GRIT/) | [code]() | ▲ citation count: unavailable
+
 - [RenderSync: Streaming FLAME-to-Gaussian Avatars with Renderer-Guided Audio-Driven Motion](https://arxiv.org/abs/2612.42936), Mu-Ruei Tseng et al., Arxiv 2026 | [citation](./references/citations.bib#L4559-L4564) | [site](https://morris88826.github.io/RenderSync/) | [code](https://github.com/Morris88826/RenderSync) | ▲ citation count: unavailable
 
 - [RASplat: Reliability-Aware Gaussian Splatting for Generalizable Human Novel View Synthesis](https://arxiv.org/abs/2612.26485), Tao Wang et al., AAAI 2027 | [citation](./references/citations.bib#L4440-L4445) | [site]() | [code](https://github.com/polarisgithu/rasplat) | <a href="./references/internal-citations.md#s2-e90fb7d33d39ebf47416a4583f2bc9bf2b2073f6" title="No indexed papers cite this paper yet.">▲</a> citation count: 0
@@ -1134,6 +1138,10 @@ This README is intended to work as a fast research index:
 <details close>
 <summary>Dynamic Content Generation</summary>
 
+- [Flash4DGS: Fast and Compact 4D Gaussian Splatting for Dynamic Scene Rendering](https://arxiv.org/abs/2612.30011), Guoxi Huang et al., ICLR 2027 | [citation](./references/citations.bib#L4580-L4585) | [site](https://bincver.github.io/Flash4DGS/) | [code](https://github.com/BinCVER/Flash4DGS) | ▲ citation count: unavailable
+
+- [C4RT: Complete 4D Reconstruction and Tracking, No Surface Left Behind](https://arxiv.org/abs/2612.29812), Tuan Duc Ngo et al., Arxiv 2026 | [citation](./references/citations.bib#L4587-L4592) | [site](https://c4rt-project.github.io/) | [code]() | ▲ citation count: unavailable
+
 - [PixRenderer: VAE-Free Streaming Generative Reference Rendering](https://arxiv.org/abs/2612.41443), Guian Fang et al., Arxiv 2026 | [citation](./references/citations.bib#L4524-L4529) | [site](https://enderfga.cn/PixRenderer/) | [code](https://github.com/Enderfga/PixRenderer) | <a href="./references/internal-citations.md#s2-d20ee732f2273daac6393605a24973f6dcef8604" title="No indexed papers cite this paper yet.">▲</a> citation count: 0
 
 - [On-Demand Feed-Forward 4D Gaussian Splatting](https://arxiv.org/abs/2612.32778), Ruxiao Duan et al., Arxiv 2026 | [citation](./references/citations.bib#L4503-L4508) | [site]() | [code]() | <a href="./references/internal-citations.md#s2-77453ea870997024da7435db127d508c12b27aae" title="No indexed papers cite this paper yet.">▲</a> citation count: 0
@@ -1212,6 +1220,8 @@ This README is intended to work as a fast research index:
 <a id="world-models"></a>
 <details close>
 <summary>World Models</summary>
+
+- [StreamRender-H3: Interactive Coding Worlds with Real-time Streaming Diffusion Render](https://arxiv.org/abs/2612.39090), Yanzuo Lu et al., Arxiv 2026 | [citation](./references/citations.bib#L4608-L4613) | [site](https://nvlabs.github.io/Sana/Sol-Engine/StreamRender-H3/) | [code]() | ▲ citation count: unavailable
 
 - [TerraWeld: Persistent 3D Worlds from Imperfect Generated Views](https://arxiv.org/abs/2612.42213), Yuning Gong et al., Arxiv 2026 | [citation](./references/citations.bib#L4552-L4557) | [site](https://ealicesora.github.io/TerraWeld/) | [code]() | ▲ citation count: unavailable
 
